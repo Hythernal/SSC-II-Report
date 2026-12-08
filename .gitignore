@@ -1,0 +1,29 @@
+# Local controls and credentials
+AGENTS.md
+.codex/
+.agents/
+.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+BackUp/
+# Editor files and LaTeX build intermediates
+~$*
+*.tmp
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bcf
+*.run.xml
+*.blg
+__pycache__/
+desktop.ini
+Thumbs.db
+.DS_Store
