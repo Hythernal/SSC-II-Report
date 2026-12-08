@@ -70,7 +70,7 @@
 % Insert images
 \usepackage{graphicx}
 
-% Control figure placement
+% Keep figures and tables in the report's reading order.
 \usepackage{float}
 
 % Improved captions
@@ -140,8 +140,6 @@
 
 \usepackage{xurl}
 \urlstyle{same}
-\usepackage[section]{placeins}
-
 % Keep chemical subscripts readable in PDF bookmarks.
 \pdfstringdefDisableCommands{%
   \def\textsubscript#1{#1}%
@@ -186,8 +184,14 @@
 \tableofcontents
 \clearpage
 
+% ============================================================
+% 1 Crystal Chemistry of Hydrogen Storage Materials
+% ============================================================
 \section{Crystal Chemistry of Hydrogen Storage Materials}\label{sec:1}
 
+% ============================================================
+% 1.1 Hydrogen Storage and the Role of Crystal Structure
+% ============================================================
 \subsection{Hydrogen Storage and the Role of Crystal Structure}\label{sec:1-1}
 
 The increasing use of renewable energy sources creates a need for efficient energy storage systems.
@@ -210,6 +214,9 @@ Understanding their crystal chemistry is important because hydrogen incorporatio
 release are influenced by the arrangement of atoms, available crystallographic sites and structural
 defects.
 
+% ============================================================
+% 1.2 Crystal Structure and Hydrogen Incorporation in LaNi5
+% ============================================================
 \subsection{Crystal Structure and Hydrogen Incorporation in LaNi\textsubscript{5}}\label{sec:1-2}
 
 LaNi\textsubscript{5} is an intermetallic compound that crystallises in a hexagonal
@@ -249,7 +256,7 @@ relatively fast hydrogen storage kinetics. However, the repeated expansion and c
 lattice can generate structural defects and affect long-term stability~\cite{joubert2002,cerny2000}.
 LaNi\textsubscript{5} also has a relatively low hydrogen storage capacity of approximately 1.4 wt\%.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \begin{minipage}[t]{0.43\linewidth}
     \centering
@@ -265,6 +272,9 @@ LaNi\textsubscript{5} also has a relatively low hydrogen storage capacity of app
   \label{fig:lani5-crystal}
 \end{figure}
 
+% ============================================================
+% 1.3 Crystal Structure and Phase Transformation of Mg/MgH2
+% ============================================================
 \subsection{Crystal Structure and Phase Transformation of Mg/MgH\textsubscript{2}}\label{sec:1-3}
 
 Magnesium is a lightweight metal with a hexagonal close-packed crystal structure and the space group
@@ -304,13 +314,16 @@ LaNi\textsubscript{5}H\textsubscript{x}~\cite{sakintuna2007,zaluska1999}. Howeve
 bonding and structural transformation contribute to slower hydrogen absorption and desorption under
 moderate operating conditions.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.65\linewidth,height=.65\textheight,keepaspectratio]{Images/magnesium-deuteride-structures.png}
   \caption{\ensuremath{\gamma}-MgD\textsubscript{2} (left) and \ensuremath{\alpha}-MgD\textsubscript{2} (right) structures shown as MgD\textsubscript{6} octahedra. Reproduced from~\cite{bortz1999}.}
   \label{fig:mgh2-crystal}
 \end{figure}
 
+% ============================================================
+% 1.4 Crystal Structure and Bonding in NaAlH4
+% ============================================================
 \subsection{Crystal Structure and Bonding in NaAlH\textsubscript{4}}\label{sec:1-4}
 
 Sodium alanate (NaAlH\textsubscript{4}) is a complex hydride with a tetragonal crystal structure and
@@ -359,20 +372,23 @@ The need for structural rearrangement and material transport contributes to the 
 of NaAlH\textsubscript{4}. Catalysts, particularly titanium-based additives, can improve its
 hydrogen absorption and desorption behaviour~\cite{bogdanovic1997}.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.56\linewidth,height=.65\textheight,keepaspectratio]{Images/sodium-alanate-crystal.png}
   \caption{Crystal structure of NaAlD\textsubscript{4} showing Na atoms and isolated [AlD\textsubscript{4}]\textsuperscript{\ensuremath{-}} tetrahedra. Reproduced from~\cite{hauback2003}.}
   \label{fig:naalh4-crystal}
 \end{figure}
 
+% ============================================================
+% 1.5 Comparison of Crystal Chemistry
+% ============================================================
 \subsection{Comparison of Crystal Chemistry}\label{sec:1-5}
 
 Table~\ref{tab:crystal-comparison} summarises the three storage mechanisms: interstitial hydrogen in
 a metallic framework (LaNi\textsubscript{5}), a new ionic hydride lattice (MgH\textsubscript{2}) and
 hydrogen bound in complex anions (NaAlH\textsubscript{4})~\cite{thompson1986,bortz1999,hauback2003}.
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -407,11 +423,17 @@ bar~\cite{nogita2015} and is studied for stationary and thermal energy storage~\
 and Ti-doped NaAlH\textsubscript{4} is considered suitable for on-board fuel-cell
 storage~\cite{gross2002}.
 
+% ============================================================
+% 1.6 Structural Defects in Hydrogen Storage Materials
+% ============================================================
 \subsection{Structural Defects in Hydrogen Storage Materials}\label{sec:1-6}
 
 Vacancies, dislocations, grain boundaries, and lattice strain are particularly important in hydrogen
 storage materials because they affect hydrogen mobility and phase transformations~\cite{pundt2006}.
 
+% ============================================================
+% 1.6.1 Vacancies and Point Defects
+% ============================================================
 \subsubsection{Vacancies and Point Defects}\label{sec:1-6-1}
 
 In LaNi\textsubscript{5}-based materials, compositional changes and atomic substitutions can modify
@@ -426,6 +448,9 @@ In NaAlH\textsubscript{4}, theoretical studies have suggested that vacancies ass
 chemical species such as AlH\textsubscript{3} and NaH may participate in material transport during
 decomposition~\cite{gunaydin2008}
 
+% ============================================================
+% 1.6.2 Dislocations
+% ============================================================
 \subsubsection{Dislocations}\label{sec:1-6-2}
 
 In LaNi\textsubscript{5}, dislocations can form during hydrogen absorption and desorption because of
@@ -439,6 +464,9 @@ In magnesium-based materials, mechanical treatments such as ball milling introdu
 other structural defects. These defects can provide additional nucleation sites for hydride
 formation and influence hydrogen absorption kinetics~\cite{sakintuna2007,huot1999}.
 
+% ============================================================
+% 1.6.3 Grain Boundaries
+% ============================================================
 \subsubsection{Grain Boundaries}\label{sec:1-6-3}
 
 In LaNi\textsubscript{5} and Mg-based materials, grain boundaries can provide additional pathways
@@ -448,6 +476,9 @@ the distance that hydrogen must travel through the material~\cite{zaluska1999}.
 In NaAlH\textsubscript{4}, interfaces between the several solid reaction products may also matter,
 as their distribution affects how far chemical species must move.
 
+% ============================================================
+% 1.6.4 Lattice Strain
+% ============================================================
 \subsubsection{Lattice Strain}\label{sec:1-6-4}
 
 In hydrogen storage materials, strain develops because the hydrogenated and non-hydrogenated phases
@@ -463,6 +494,9 @@ lattice~\cite{ronnebro2000,bogdanovic1997}.
 Excessive strain can contribute to the formation of additional defects, particle cracking and
 structural degradation~\cite{joubert2002,nogita2015}.
 
+% ============================================================
+% 1.7 Effects of Structural Defects on Hydrogen Storage
+% ============================================================
 \subsection{Effects of Structural Defects on Hydrogen Storage}\label{sec:1-7}
 
 Firstly, defects can promote hydrogen diffusion. Grain boundaries and dislocations may provide
@@ -481,6 +515,9 @@ the microstructure may negatively affect hydrogen storage
 performance~\cite{joubert2002,dehouche2000}. More defects are therefore not always better, faster
 hydrogen transport must be balanced against structural stability.
 
+% ============================================================
+% 1.8 Structural Changes During Hydrogen Cycling
+% ============================================================
 \subsection{Structural Changes During Hydrogen Cycling}\label{sec:1-8}
 
 In LaNi\textsubscript{5}, repeated expansion and contraction lead to particle fragmentation, known
@@ -498,8 +535,14 @@ Overall, hydrogen storage performance depends not only on capacity but also on c
 bonding, defects and microstructural stability. These features form the basis for the defect
 chemistry and diffusion mechanisms discussed in the following sections.
 
+% ============================================================
+% 2 Hydrogen Transport and Defect Chemistry
+% ============================================================
 \section{Hydrogen Transport and Defect Chemistry}\label{sec:2}
 
+% ============================================================
+% 2.1 Introduction to Hydrogen Transport and Defect Chemistry
+% ============================================================
 \subsection{Introduction to Hydrogen Transport and Defect Chemistry}\label{sec:2-1}
 
 Hydrogen absorption and desorption in solid-state storage materials involve several interconnected
@@ -517,6 +560,9 @@ LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsubscript{2} and NaAlH\textsubs
 defect formation, migration energetics and phase transformations influencing the processes that
 control their overall reaction rates~\cite{pundt2006,park2009,michel2014}.
 
+% ============================================================
+% 2.2 Hydrogen Species and Migration Pathways in Hydride Materials
+% ============================================================
 \subsection{Hydrogen Species and Migration Pathways in Hydride Materials}\label{sec:2-2}
 
 Hydrogen transport differs between intermetallic, metal and complex hydrides, with distinct
@@ -549,6 +595,9 @@ from overall decomposition kinetics~\cite{voss2007}.
 These differences highlight why identifying a mobile species or energetically favourable pathway
 alone is insufficient to establish the processes controlling hydrogen absorption and desorption.
 
+% ============================================================
+% 2.3 Influence of Defects on Hydrogen Mobility and Trapping
+% ============================================================
 \subsection{Influence of Defects on Hydrogen Mobility and Trapping}\label{sec:2-3}
 
 Structural defects influence hydrogen transport through their effects on migration pathways, local
@@ -586,20 +635,23 @@ nucleation can influence overall reaction kinetics through distinct mechanisms. 
 importance must therefore be considered when interpreting changes in hydrogen transport and storage
 performance.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.60\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-residual-hydrogen.png}
   \caption{Temperature-programmed desorption spectrum showing residual hydrogen release from LaNi\textsubscript{5} following the first hydrogen absorption--desorption cycle. The principal release peak occurs near 530 K, with an additional broader release region around 700 K. Reproduced from Sakaki et al.~\cite{sakaki2002}.}
   \label{fig:lani5-residual-hydrogen}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.84\linewidth,height=.65\textheight,keepaspectratio]{Images/mg-hydride-propagation.png}
   \caption{Time-resolved nanoscale images showing the formation and propagation of MgH\textsubscript{2} (red) within a magnesium thin film (blue) during hydrogen exposure. Grain boundaries are indicated by black lines. Karst et al.~\cite{karst2020}.}
   \label{fig:mgh2-propagation}
 \end{figure}
 
+% ============================================================
+% 2.4 Defect Equilibria and Kröger--Vink Notation
+% ============================================================
 \subsection{Defect Equilibria and Kröger--Vink Notation}\label{sec:2-4}
 
 The concentration of point defects in hydride materials is governed by their formation free energy,
@@ -671,6 +723,9 @@ ionic hydrides cannot be directly applied to LaNi\textsubscript{5}H\textsubscrip
 transport must also account for interstitial diffusion, trapping and cycling-induced microstructural
 changes.
 
+% ============================================================
+% 2.5 Migration Energetics and the Influence of Temperature and Hydrogen Pressure
+% ============================================================
 \subsection{Migration Energetics and the Influence of Temperature and Hydrogen Pressure}\label{sec:2-5}
 
 Hydrogen diffusivity depends on both the concentration of mobile defects and the energy required for
@@ -719,6 +774,9 @@ changes in intrinsic migration barriers.
 Therefore, the temperature and pressure dependence of hydrogen transport must be interpreted through
 both defect thermodynamics and migration kinetics, rather than considering either independently.
 
+% ============================================================
+% 2.6 Diffusion Models and Rate-Limiting Mechanisms
+% ============================================================
 \subsection{Diffusion Models and Rate-Limiting Mechanisms}\label{sec:2-6}
 
 The kinetics of hydrogen absorption and desorption depend on several interconnected processes,
@@ -729,6 +787,9 @@ of describing these processes and extracting kinetic or thermodynamic parameters
 measurements. However, the physical assumptions underlying each model must be considered before
 using the fitted parameters to identify a controlling mechanism~\cite{pang2016,li2021}.
 
+% ============================================================
+% 2.6.1 Fickian Diffusion and Hydrogen Transport
+% ============================================================
 \subsubsection{Fickian Diffusion and Hydrogen Transport}\label{sec:2-6-1}
 
 Atomic diffusion describes the redistribution of hydrogen within a material in response to a
@@ -765,6 +826,9 @@ and concentration profiles during hydrogenation. Consequently, simple Fickian mo
 individual transport processes without fully representing the overall absorption or desorption
 reaction~\cite{li2021}.
 
+% ============================================================
+% 2.6.2 Diffusion-Controlled Hydride Growth
+% ============================================================
 \subsubsection{Diffusion-Controlled Hydride Growth}\label{sec:2-6-2}
 
 During Mg hydrogenation, the formation of an MgH\textsubscript{2} product layer increases the
@@ -784,6 +848,9 @@ diffusion-controlled reactions while accounting for particle geometry and the pr
 reaction interface~\cite{pang2016}. However, these idealised models may not fully represent hydride
 systems undergoing significant volume expansion, cracking or nonuniform phase growth.
 
+% ============================================================
+% 2.6.3 Johnson--Mehl--Avrami--Kolmogorov (JMAK) Kinetic Model
+% ============================================================
 \subsubsection{Johnson--Mehl--Avrami--Kolmogorov (JMAK) Kinetic Model}\label{sec:2-6-3}
 
 While diffusion models describe transport-controlled processes, hydrogen absorption and desorption
@@ -847,6 +914,9 @@ Nevertheless, improved fitting does not necessarily confirm that surface diffusi
 rate-limiting mechanism, since an additional adjustable parameter may improve agreement without
 uniquely establishing the physical origin of the observed kinetic behaviour.
 
+% ============================================================
+% 2.6.4 Temperature Dependence and Apparent Activation Energy
+% ============================================================
 \subsubsection{Temperature Dependence and Apparent Activation Energy}\label{sec:2-6-4}
 
 The kinetic rate constant obtained from isothermal measurements can be examined as a function of
@@ -882,6 +952,9 @@ growth, interfacial reactions and diffusion. It should therefore not be directly
 atomistic hydrogen migration barrier obtained from first-principles
 calculations~\cite{pang2016,huang2023}.
 
+% ============================================================
+% 2.6.5 Van't Hoff Analysis and Thermodynamic Equilibrium
+% ============================================================
 \subsubsection{Van't Hoff Analysis and Thermodynamic Equilibrium}\label{sec:2-6-5}
 
 In contrast to kinetic models, van't Hoff analysis describes the temperature dependence of
@@ -918,6 +991,9 @@ hydrogen release while remaining kinetically limited by diffusion, phase growth 
 reactions. Van't Hoff and JMAK analyses therefore provide complementary information, but neither
 directly determines the concentration or migration barrier of an individual defect.
 
+% ============================================================
+% 2.6.6 Limitations and Identification of Rate-Controlling Processes
+% ============================================================
 \subsubsection{Limitations and Identification of Rate-Controlling Processes}\label{sec:2-6-6}
 
 The interpretation of hydrogen storage kinetics requires recognition that several mathematical
@@ -949,11 +1025,17 @@ Having established the theoretical background, the following sections focus on t
 kinetic analysis of three hydrogen storage materials: LaNi\textsubscript{5}H\textsubscript{x},
 MgH\textsubscript{2}, and NaAlH\textsubscript{4}.
 
+% ============================================================
+% 3 Effect of Hydrogen Cycling on LaNi5Hx
+% ============================================================
 \section{Effect of Hydrogen Cycling on LaNi\textsubscript{5}H\textsubscript{x}}\label{sec:3}
 
 All the results and discussions will be focused on a specific device application: low-temperature
 stationary hydrogen storage in metal hydride tanks coupled to PEM fuel cells.
 
+% ============================================================
+% 3.1 Objective and hypothesis
+% ============================================================
 \subsection{Objective and hypothesis}\label{sec:3-1}
 
 Building on the crystal chemistry, hydrogen transport mechanisms and theoretical models discussed in
@@ -966,6 +1048,9 @@ accessibility may partially compensate for this reduction. Experimental data fro
 analyzed using thermodynamic and kinetic models to evaluate this hypothesis and assess the
 implications for hydrogen storage performance.
 
+% ============================================================
+% 3.2 Thermodynamic analysis
+% ============================================================
 \subsection{Thermodynamic analysis}\label{sec:3-2}
 
 The influence of activation was first investigated using the pressure--composition--temperature
@@ -985,7 +1070,7 @@ Mean pressure hysteresis decreased from 1173 to 497 mbar, corresponding to a red
 The mean logarithmic hysteresis index also decreased from 0.543 to 0.269
 (Figure~\ref{fig:lani5-pct-hysteresis}).
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-pct-hysteresis.png}
   \caption{(a) PCT isotherms from Millet et al.~\cite{millet2008} and (b) calculated pressure hysteresis of LaNi\textsubscript{5}H\textsubscript{x} for the first and tenth cycles at 298 K.}
@@ -1019,14 +1104,14 @@ Determining these thermodynamic parameters is important for evaluating hydride s
 equilibrium pressures at different temperatures, and understanding the thermal requirements of
 hydrogen storage.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.92\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-van-t-hoff.png}
   \caption{(a) PCT isotherms from Luo et al.~\cite{luo2013} adapted and (b) calculated van't Hoff plots for hydrogen absorption and desorption in LaNi\textsubscript{5}.}
   \label{fig:lani5-van-t-hoff}
 \end{figure}
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1071,8 +1156,14 @@ The influence of cycling-induced microstructural changes on hydrogen transport a
 kinetics was investigated using the Arrhenius equation, Fick's second law, and the JMAK model
 introduced in Section~\ref{sec:2}.
 
+% ============================================================
+% 3.3 Hydrogen diffusion and sorption kinetics
+% ============================================================
 \subsection{Hydrogen diffusion and sorption kinetics}\label{sec:3-3}
 
+% ============================================================
+% 3.3.1 JMAK kinetic modeling
+% ============================================================
 \subsubsection{JMAK kinetic modeling}\label{sec:3-3-1}
 
 While the Fickian model focuses on hydrogen diffusion within the particles, the JMAK model was
@@ -1090,7 +1181,7 @@ where C(t), C\textsubscript{0}, and C\ensuremath{\infty} are the instantaneous, 
 hydrogen contents, respectively. This expression allows the reaction fraction to increase from zero
 to unity for both absorption and desorption.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-sorption-curves.png}
   \caption{Experimental hydrogen (a) absorption and (b) desorption curves from Borzone et al.~\cite{borzone2014} and corresponding normalized curves (c, d) for the first, tenth, and thousandth cycles.}
@@ -1102,7 +1193,7 @@ regression (Equation~\eqref{eq:jmak-linear}) of
 ln[\ensuremath{-}ln(1\ensuremath{-}\ensuremath{\alpha})] against ln(t), using intermediate
 conversion values to avoid endpoint singularities.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-linearized-jmak.png}
   \caption{Linearized JMAK plots for hydrogen (a) absorption and (b) desorption for the first, tenth, and thousandth cycles.}
@@ -1122,7 +1213,7 @@ The fitting of the curves for the 1\textsuperscript{st}, 10\textsuperscript{th} 
 1000\textsuperscript{th} cycles for the absorption and desorption cases are shown in the
 Figure~\ref{fig:lani5-jmak-fits}.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-jmak-fits.png}
   \caption{Experimental data and JMAK fits for hydrogen absorption (a--c) and desorption (d--f) during the 1st, 10th, and 1000th cycles of LaNi\textsubscript{5}H\textsubscript{x}.}
@@ -1137,7 +1228,7 @@ Goodness of fit was assessed using the coefficient of determination (R\textsuper
 
 The parameters obtained the JMAK model are presented in the Table~\ref{tab:lani5-jmak}.
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1168,6 +1259,9 @@ To further investigate the influence of cycling on hydrogen sorption kinetics, t
 times obtained from the JMAK model were compared with those predicted by the Fickian diffusion
 model.
 
+% ============================================================
+% 3.3.2 Fickian diffusion modeling
+% ============================================================
 \subsubsection{Fickian diffusion modeling}\label{sec:3-3-2}
 
 The effective hydrogen diffusion coefficients reported by Millet et al.~\cite{millet2008} were used
@@ -1175,7 +1269,7 @@ to investigate the influence of cycling on hydrogen transport. The coefficients 
 hydrogen composition of H/M \ensuremath{\approx} 1 and a temperature of 298 K
 (Figure~\ref{fig:lani5-diffusivity}).
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.80\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-diffusivity.png}
   \caption{Effective hydrogen diffusion coefficient as a function of hydrogen content during the first and tenth hydrogenation cycles. Source: Millet et al.~\cite{millet2008}.}
@@ -1203,7 +1297,7 @@ were extrapolated from 298 to 316 K using the Arrhenius equation
 The input parameters used in the Fickian diffusion model are summarized in
 Table~\ref{tab:lani5-fickian-inputs}.
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1223,7 +1317,7 @@ Table~\ref{tab:lani5-fickian-inputs}.
 
 The diffusion coefficients obtained are as follows:
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.63\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-diffusivity-temperature.png}
   \caption{Calculated temperature dependence of the effective hydrogen diffusivity during absorption and desorption for the first and tenth cycles.}
@@ -1234,7 +1328,7 @@ Using the calculated diffusion coefficients at 316 K and the parameters listed i
 Table~\ref{tab:lani5-fickian-inputs}, hydrogen absorption and desorption were simulated for the
 first and tenth cycles.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \begin{minipage}[t]{0.48\linewidth}
     \centering
@@ -1254,6 +1348,9 @@ The characteristic times required to reach 50\% and 90\% of hydrogen sorption (t
 and t\textsubscript{90}) were determined from the simulated curves. These values will be compared
 with those obtained from the JMAK model in Section~\ref{sec:3-3-3}.
 
+% ============================================================
+% 3.3.3 Comparison of characteristic sorption times for both models
+% ============================================================
 \subsubsection{Comparison of characteristic sorption times for both models}\label{sec:3-3-3}
 
 To establish a common basis for comparison, both models were evaluated at 316 K for the first and
@@ -1262,7 +1359,7 @@ hydrogen sorption (t\textsubscript{50} and t\textsubscript{90}) were compared to
 extent hydrogen diffusion can explain the overall sorption kinetics. The relative differences were
 calculated with respect to the JMAK values (Table~\ref{tab:lani5-characteristic-times}).
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1297,6 +1394,9 @@ and phase growth, as well as differences in the original experimental conditions
 From a device perspective, the relatively small changes in desorption kinetics during activation are
 favorable for maintaining a stable hydrogen supply to the PEM fuel cell.
 
+% ============================================================
+% 3.4 Implications for hydrogen storage performance
+% ============================================================
 \subsection{Implications for hydrogen storage performance}\label{sec:3-4}
 
 For low-temperature stationary hydrogen storage coupled to PEM fuel cells, cycling-induced
@@ -1318,6 +1418,9 @@ strategies for balancing sorption kinetics, energy efficiency, reversible storag
 device lifetime. However, the individual contribution of dislocations cannot be isolated from other
 cycling-induced microstructural changes.
 
+% ============================================================
+% 4 MgH2 Hydrogen Storage with Several Modifications
+% ============================================================
 \section{MgH\textsubscript{2} Hydrogen Storage with Several Modifications}\label{sec:4}
 
 MgH\textsubscript{2} theoretically can have a hydrogen gravimetric capacity reaching 7.6 wt\%,
@@ -1339,6 +1442,9 @@ link
 (\href{https://drive.google.com/drive/folders/1SDfrsV6-4kLHMDsBN0bJR6UM0T5x8-yz?usp=sharing}{MgH
 PCTs and Kinetics Data}).
 
+% ============================================================
+% 4.1 Thermodynamics of MgH2 Hydrogen Storage
+% ============================================================
 \subsection{Thermodynamics of MgH\textsubscript{2} Hydrogen Storage}\label{sec:4-1}
 
 Thermodynamics are calculated from the experiment PCT data with van't hoff in
@@ -1351,14 +1457,14 @@ resulting in different thermodynamics variables between those reactions. The Van
 the thermodynamics result can bee seen in the figure~\ref{fig:mgh2-van-t-hoff} and
 table~\ref{tab:mgh2-van-t-hoff}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-van-t-hoff.png}
   \caption{Van't Hoff Linear Fitting (a) Adsorption (b) Desorption}
   \label{fig:mgh2-van-t-hoff}
 \end{figure}
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1411,7 +1517,7 @@ to that of pure MgH\textsubscript{2}, this can be attributed to the modest reduc
 magnitude to particle refinement during ball milling and linked faster sorption to oxygen vacancies
 and in situ formation of Mg\textsubscript{6}Ni and Mg\textsubscript{6}Pd~\cite{xu2024}.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.75\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-pct-hysteresis.png}
   \caption{PCT Hysteresis in Various Material}
@@ -1431,6 +1537,9 @@ R\textsuperscript{2} of 0.8953, and any error in the absorption pressure would d
 hysteresis calculation, which requires both absorption and desorption pressures at the same
 temperature and hydrogen content.
 
+% ============================================================
+% 4.2 Kinetics of MgH2 Hydrogen Storage
+% ============================================================
 \subsection{Kinetics of MgH\textsubscript{2} Hydrogen Storage}\label{sec:4-2}
 
 The kinetics analysis used isothermal hydrogen uptake and release curves, with pure
@@ -1446,21 +1555,21 @@ Avrami exponent for, the growth and nucleation parameters in solid reaction with
 diffusion-controlled model, the R\textsuperscript{2} in conversion space to evaluate the fitting,
 and the maximum measured hydrogen content for comparison of materials and temperature.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-jmak-fits.png}
   \caption{Kinetics JMAK Fitting (a) Adsorption (b) Desorption}
   \label{fig:mgh2-jmak-fits}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-avrami-fits.png}
   \caption{JMAK n Fitting (a) Adsorption (b) Desorption}
   \label{fig:mgh2-avrami}
 \end{figure}
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \scriptsize
   \setlength{\tabcolsep}{.26em}
@@ -1525,14 +1634,14 @@ MgH\textsubscript{2} benchmark and both Ni-milled series used two temperatures p
 direction, therefore their slopes are two-point estimates, and the displayed R\textsuperscript{2} =
 1.0000 gives no check of linearity.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-activation-energy.png}
   \caption{Ea From Fitting JMAK k (a) Adsorption (b) Desorption}
   \label{fig:mgh2-activation-energy}
 \end{figure}
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1579,6 +1688,9 @@ diffusion and surface recombination. Absorption releases heat as Mg--H bonds for
 thermal activation for H\textsubscript{2} dissociation, diffusion, and hydride
 nucleation~\cite{li2021}.
 
+% ============================================================
+% 5 NaAlH4
+% ============================================================
 \section{NaAlH\textsubscript{4}}\label{sec:5}
 
 This section analyses the thermodynamics and kinetics of Ti-doped NaAlH\textsubscript{4} from
@@ -1593,6 +1705,9 @@ re-hydrogenation, making this material impractical for hydrogen storage. Additio
 creates Ti-Al phase, which catalyzes the reaction by lowering the activation energy, making this
 material promising for hydrogen storage~\cite{bogdanovic2000}.
 
+% ============================================================
+% 5.1 Thermodynamics of Ti-doped NaAlH4
+% ============================================================
 \subsection{Thermodynamics of Ti-doped NaAlH\textsubscript{4}}\label{sec:5-1}
 
 For calculations of the thermodynamic data for the Ti-doped NaAlH\textsubscript{4}
@@ -1600,7 +1715,7 @@ Pressure--Composition--Temperature (PCT) absorption and desorption isotherms wer
 't Hoff method utilized for enthalpy and entropy calculations. The data was obtained from
 Figure~\ref{fig:naalh4-pct}~\cite{bogdanovic2000}.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \begin{minipage}[t]{0.34\linewidth}
     \centering
@@ -1627,14 +1742,14 @@ table~\ref{tab:naalh4-pct-first}
   \ce{NaAlH4 <=> 1/3 Na3AlH6 + 2/3 Al + H2}
 \]
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/naalh4-van-t-hoff-first-step.png}
   \caption{linear fit for Van t' Hoff approximation for the first step of reaction, (a) all data points, (b) 199 \textdegree{}C excluded}
   \label{fig:naalh4-van-t-hoff-first}
 \end{figure}
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1670,7 +1785,7 @@ On table~\ref{tab:naalh4-pct-second}, the retrieved data, 1000/T, and ln(P/P\tex
 given. The graphs were plotted as a 1000/T vs Ln (P\textsubscript{des}/P\textsubscript{0})/ Ln
 (P\textsubscript{abs}/P\textsubscript{0}), then the slopes for each graph were calculated.
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1691,7 +1806,7 @@ given. The graphs were plotted as a 1000/T vs Ln (P\textsubscript{des}/P\textsub
   \end{tabularx}
 \end{table}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/naalh4-van-t-hoff-second-step.png}
   \caption{Van't Hoff plots for hydrogen absorption and desorption in NaAlH\textsubscript{4}}
@@ -1704,7 +1819,7 @@ Figure~\ref{fig:naalh4-van-t-hoff-second} shows fitted data and linear fit. \ens
 (Section~\ref{sec:2-6-5}), with P\textsubscript{0} = 1 bar, values per mol H\textsubscript{2} and R
 = 8.314 (J/mol K).
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1747,7 +1862,7 @@ energy calculation. Summary for different hydrogen content at 443.15 K is given 
 \]
 
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1766,7 +1881,7 @@ energy calculation. Summary for different hydrogen content at 443.15 K is given 
   \end{tabularx}
 \end{table}
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1785,6 +1900,9 @@ energy calculation. Summary for different hydrogen content at 443.15 K is given 
   \end{tabularx}
 \end{table}
 
+% ============================================================
+% 5.2 Kinetics of the materials for hydrogen storage
+% ============================================================
 \subsection{Kinetics of the materials for hydrogen storage}\label{sec:5-2}
 
 To evaluate the solid-state reaction kinetics of Ti-doped NaAlH\textsubscript{4}, experimental
@@ -1810,7 +1928,7 @@ Equation~\eqref{eq:jmak-surface-barrier} subject to physical constraints; both t
 end up positive numbers. Table~\ref{tab:naalh4-jmak} shows nonlinear approximation of K, n,
 R\textsuperscript{2}, and (SSE). The accuracy of found parameters is found by SSE and R-squared.
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1836,7 +1954,7 @@ energy kinetic constants at 160 \textdegree{}C and 180 \textdegree{}C were calcu
 H\textsubscript{2}. Values and fit are summarized in table~\ref{tab:naalh4-jmak-activation} and
 figure~\ref{fig:naalh4-kinetics} respectively.
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.26em}
@@ -1854,16 +1972,19 @@ figure~\ref{fig:naalh4-kinetics} respectively.
   \end{tabularx}
 \end{table}
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/naalh4-kinetics.png}
   \caption{(a) Nonlinear fits at different temperatures for desorption in NaAlH\textsubscript{4} (b) Arrhenius Plot for full range and step 1 of the reaction.}
   \label{fig:naalh4-kinetics}
 \end{figure}
 
+% ============================================================
+% 6 Material comparison
+% ============================================================
 \section{Material comparison}\label{sec:6}
 
-\begin{table}[!htbp]
+\begin{table}[H]
   \centering
   \small
   \setlength{\tabcolsep}{.40em}
@@ -1881,10 +2002,19 @@ figure~\ref{fig:naalh4-kinetics} respectively.
   \end{tabularx}
 \end{table}
 
+% ============================================================
+% 7 Engineering analysis of the materials
+% ============================================================
 \section{Engineering analysis of the materials}\label{sec:7}
 
+% ============================================================
+% 7.1 Influence of diffusion on device performance
+% ============================================================
 \subsection{Influence of diffusion on device performance}\label{sec:7-1}
 
+% ============================================================
+% LaNi5Hx
+% ============================================================
 \subsubsection*{LaNi\textsubscript{5}H\textsubscript{x}}
 
 The Fickian model shows that, despite a 150-fold decrease in absorption diffusivity during
@@ -1902,6 +2032,9 @@ the storage tank.
 
 % The Word draft has an unfinished MgH₂ passage here. From the JMAK model we
 
+% ============================================================
+% NaAlH4
+% ============================================================
 \subsubsection*{NaAlH\textsubscript{4}}
 
 Hydrogen release from NaAlH\textsubscript{4} works differently from previous materials, it does not
@@ -1933,8 +2066,14 @@ wt\%~\cite{bogdanovic2000}, which would shorten the driving range of the device.
 NaAlH\textsubscript{4} and its decomposition products react with air and moisture, so tank sealing
 and how the system responds to a leak are critical design points.
 
+% ============================================================
+% 7.2 Proposed engineering improvement
+% ============================================================
 \subsection{Proposed engineering improvement}\label{sec:7-2}
 
+% ============================================================
+% LaNi5Hx
+% ============================================================
 \subsubsection*{LaNi\textsubscript{5}H\textsubscript{x}}
 
 Controlled activation and particle size optimization are proposed to improve hydrogen transport
@@ -1951,6 +2090,9 @@ efficiency, and long-term stability.
 
 % The Word draft has an unfinished MgH₂ passage here.
 
+% ============================================================
+% NaAlH4
+% ============================================================
 \subsubsection*{NaAlH\textsubscript{4}}
 
 We propose Ti/Fe co-doping combined with particle size control to speed up the metal-species
@@ -1967,6 +2109,9 @@ H\textsubscript{2}, while 50 \ensuremath{\mu}m crystals released less than 1 wt\
 % Preserve sources listed in Word without an in-text callout.
 \nocite{pundt2024}
 
+% ============================================================
+% References
+% ============================================================
 \printbibliography[heading=bibintoc,title={References}]
 
 \end{document}
