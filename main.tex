@@ -1,0 +1,925 @@
+% ============================================================
+% LABORATORY REPORT TEMPLATE
+% Laboratory
+% Warsaw University of Technology
+
+
+% ============================================================
+% 1. DOCUMENT CLASS AND PAGE LAYOUT
+% ============================================================
+
+\documentclass[12pt,a4paper]{article}
+
+% Page margins
+\usepackage[a4paper, margin=1.0in]{geometry}
+
+% Times-like font for text and mathematics
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+
+
+% ============================================================
+% 2. LANGUAGE AND TEXT FORMATTING
+% ============================================================
+
+% English language settings
+% Automatically translates "Contents", "Figure", etc.
+\usepackage[english]{babel}
+
+% UTF-8 character encoding
+\usepackage[utf8]{inputenc}
+
+% Proper quotation marks
+\usepackage{csquotes}
+
+% Better text formatting
+\usepackage{microtype}
+
+% Paragraph spacing
+\setlength{\parskip}{1.5ex plus 0.5ex minus 0.5ex}
+\setlength{\parindent}{0em}
+
+
+% ============================================================
+% 3. MATHEMATICS AND PHYSICS
+% ============================================================
+
+% Mathematical environments and symbols
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+% Dirac notation for quantum mechanics
+\usepackage{braket}
+
+% SI units and physical quantities
+\usepackage{siunitx}
+
+% Configure SI units
+\sisetup{
+    per-mode = symbol,
+    separate-uncertainty = true
+}
+
+
+% ============================================================
+% 4. FIGURES AND TABLES
+% ============================================================
+
+% Insert images
+\usepackage{graphicx}
+
+% Control figure placement
+\usepackage{float}
+
+% Improved captions
+\usepackage[
+    format=hang,
+    labelfont=bf
+]{caption}
+
+% Professional tables
+\usepackage{booktabs}
+
+% Tables with adjustable column widths
+\usepackage{tabularx}
+
+
+% ============================================================
+% 5. ADDITIONAL PACKAGES
+% ============================================================
+
+% Colors
+\usepackage[dvipsnames]{xcolor}
+
+% Lists
+\usepackage{enumitem}
+
+% Code listings
+\usepackage{listings}
+
+% Include PDF documents
+\usepackage{pdfpages}
+
+% Date formatting
+\usepackage[nodayofweek]{datetime}
+
+% Appendix
+\usepackage[toc]{appendix}
+
+% Section formatting
+\usepackage{titlesec}
+
+% Chemistry
+\usepackage[version=4]{mhchem}
+% ============================================================
+% 6. BIBLIOGRAPHY
+% ============================================================
+
+% Bibliography management
+\usepackage[
+    backend=biber,
+    style=numeric,
+    sorting=none
+]{biblatex}
+
+% Bibliography file
+\addbibresource{sample.bib}
+
+
+% ============================================================
+% 7. HYPERLINKS
+% ============================================================
+
+% Hyperlinks should be loaded near the end of the preamble
+\usepackage[
+    colorlinks=true,
+    allcolors=blue
+]{hyperref}
+
+% ============================================================
+% BEGIN DOCUMENT
+% ============================================================
+
+\begin{document}
+
+
+% ============================================================
+% TITLE PAGE
+% ============================================================
+
+\begin{titlepage}
+\begin{figure}[t]
+ \centering
+ \includegraphics[width=5.0cm]{Logo/logopw.png}
+\end{figure}
+\begin{figure}[t]
+ \centering
+ \includegraphics[width=7.0cm]{Logo/iMESC_logo.png}
+\end{figure}
+  \centering
+  \vspace{5cm}
+{\scshape\LARGE  TU7 LABORATORY PRACTICE\par}
+  \vspace{1.5cm}
+  {\Huge\bfseries Batteries I\par}
+  \vspace{2cm}
+  % Autor
+  {\Large\itshape Report made by\par}
+  {\Large\itshape Max León Haustein\\Fabio Jimmy Encinas Gómez\\Treepat Chantaurai\\Aze Ilgin Gundogdu\\Klarenza Prashidradruya\par}
+  \vfill
+  \vspace{1cm}
+   {\large Day of the experiment 2.10.2026}
+   \vfill
+
+  Supervised by\par
+ Dr. Supervisor\\ % Betreuer
+Email supervisor
+  \par
+  \vfill
+
+  \vspace{2cm}
+
+  {\large \today\par}
+\end{titlepage}
+
+
+% ============================================================
+% TABLE OF CONTENTS
+% ============================================================
+
+\tableofcontents
+
+\newpage
+
+
+% ============================================================
+% ABSTRACT
+% ============================================================
+
+\section{Abstract}
+
+% Write a short summary of the experiment.
+%
+% Include:
+% - Aim of the experiment
+% - Experimental method
+% - Most important results
+% - Main conclusion
+
+This experiment investigates the electrical properties
+of a battery.
+
+The voltage and current \textbf{are measured under different
+experimental conditions.}
+
+\section{test}
+
+The results are compared with theoretical predictions.
+
+
+% ============================================================
+% INTRODUCTION
+% ============================================================
+
+\section{Introduction}
+
+% Explain:
+% - Scientific motivation
+% - Purpose of the experiment
+% - Relevant physical concepts
+
+The aim of this experiment is to investigate the
+electrical characteristics of a battery.
+
+Electrical energy storage is important for many
+technological applications.
+
+The following sections introduce the theoretical
+background, describe the experimental setup,
+and discuss the results.
+
+
+% ============================================================
+% THEORETICAL BACKGROUND
+% ============================================================
+
+\section{Theoretical Background}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 1: TEXT FORMATTING
+% ------------------------------------------------------------
+m
+\subsection{Text Formatting}
+\subsubsection{vizvizvizzzzz}
+% These commands are useful for emphasizing text.
+
+This is normal text.
+
+\textbf{This text is bold.}
+
+\textit{This text is italic.}
+
+\emph{This text is emphasized.}
+
+% Quotation marks
+\enquote{This is a correctly formatted quotation.}
+
+% Special characters:
+%
+% %  -> \%
+% &  -> \&
+% _  -> \_
+% #  -> \#
+% $  -> \$
+%
+% Example:
+
+The efficiency of the system is approximately 85\%.
+
+
+% ------------------------------------------------------------
+% EXAMPLE 2: INLINE MATHEMATICS
+% ------------------------------------------------------------
+
+\subsection{Inline Mathematics}
+
+% Use $ ... $ for equations inside a sentence.
+
+Ohm's law is given by $U = RI$, where $U$ is the voltage,
+$R$ is the resistance, and $I$ is the current.
+
+% Greek letters:
+% \alpha, \beta, \gamma, \Delta, \omega, \Omega
+
+The angular frequency is $\omega = 2\pi f$.
+
+$F=a \times m \cdot \sqrt{5}$
+% ------------------------------------------------------------
+% EXAMPLE 3: NUMBERED EQUATIONS
+% ------------------------------------------------------------
+
+\subsection{Numbered Equations}
+
+% Use the equation environment for numbered equations.
+% The label allows you to reference the equation later.
+
+\begin{equation}
+    U = R I
+    \label{eq:ohms_law}
+\end{equation}
+\begin{equation}
+    F=m\cdot a
+    \label{einstein's law}
+\end{equation}
+% Reference an equation using \eqref{...}
+
+According to Equation~\eqref{eq:ohms_law},
+the voltage is proportional to the current. Einsteins law is found here \eqref{einstein's law}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 4: FRACTIONS, POWERS AND ROOTS
+% ------------------------------------------------------------
+
+\subsection{Mathematical Expressions}
+
+% Fractions
+
+\begin{equation}
+    R = \frac{U}{I}    
+\end{equation}
+\begin{equation}
+    F =  \frac{m_{electron}\cdot q_{electron}}{a} \\
+\end{equation}
+% Powers and square roots
+\begin{center}
+ $a*b$   
+\end{center}
+
+
+$b*a$
+\begin{equation}
+    E = mc^2
+\end{equation}
+
+\begin{equation}
+    v = \sqrt{\frac{2E}{m}}
+\end{equation}
+
+% Subscripts
+
+\begin{equation}
+    U_{\mathrm{total}} = U_1 + U_2
+\end{equation}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 5: MULTILINE EQUATIONS
+% ------------------------------------------------------------
+
+\subsection{Multiline Equations}
+
+% Use align to align equations at the equals sign.
+
+\begin{align}
+    P &= UI \\
+      &= RI^2 \\
+      &= \frac{U^2}{R}
+\end{align}
+
+% Use align* if you do not want equation numbers.
+
+\begin{align*}
+    a &= b + c \\
+    d &= e + f
+\end{align*}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 6: INTEGRALS AND SUMS
+% ------------------------------------------------------------
+
+\subsection{Integrals and Sums}
+
+\begin{equation}
+    W = \int_{t_0}^{t_1} P(t)\,\mathrm{d}t
+\end{equation}
+
+\begin{equation}
+    S = \sum_{i=1}^{N} x_i
+\end{equation}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 7: MATRICES
+% ------------------------------------------------------------
+
+\subsection{Matrices}
+
+\begin{equation}
+    A =
+    \begin{pmatrix}
+        1 & 2 \\
+        3 & 4
+    \end{pmatrix}
+\end{equation}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 8: SI UNITS
+% ------------------------------------------------------------
+
+\subsection{Physical Quantities and Units}
+
+% Use \qty{number}{unit} for quantities.
+% Use \unit{unit} for units without a number.
+%
+% The siunitx package automatically formats units.
+
+The measured voltage is
+
+\begin{equation}
+    U = \qty{3.7}{\volt}.
+\end{equation}
+
+The current is
+
+\begin{equation}
+    I = \qty{250}{\milli\ampere}.
+\end{equation}
+
+The resistance is
+
+\begin{equation}
+    R = \qty{14.8}{\ohm}.
+\end{equation}
+
+% Compound units
+
+The velocity is \qty{12.5}{\metre\per\second}.
+
+% Scientific notation
+
+The elementary charge is approximately
+
+\begin{equation}
+    e = \qty{1.602e-19}{\coulomb}.
+\end{equation}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 9: MEASUREMENT UNCERTAINTIES
+% ------------------------------------------------------------
+
+\subsection{Measurement Uncertainties}
+
+% Uncertainties can be written using \pm.
+
+\begin{equation}
+    U = (\num{3.70} \pm \num{0.05})\,\unit{\volt}
+\end{equation}
+
+% Alternatively, siunitx can format uncertainties.
+
+\begin{equation}
+    U = \qty{3.70(5)}{\volt}
+\end{equation}
+
+% Example of Gaussian uncertainty propagation
+
+For a quantity $f(x,y)$, the combined uncertainty
+for independent input quantities is
+
+\begin{equation}
+    \sigma_f =
+    \sqrt{
+        \left(
+            \frac{\partial f}{\partial x}
+            \sigma_x
+        \right)^2
+        +
+        \left(
+            \frac{\partial f}{\partial y}
+            \sigma_y
+        \right)^2
+    }.
+\end{equation}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 10: DIRAC NOTATION
+% ------------------------------------------------------------
+
+\subsection{Dirac Notation}
+
+% Useful for quantum mechanics.
+
+A quantum state can be written as
+
+\begin{equation}
+    \ket{\psi}
+\end{equation}
+
+The scalar product is
+
+\begin{equation}
+    \braket{\phi|\psi}
+\end{equation}
+
+The expectation value of an operator is
+
+\begin{equation}
+    \bra{\psi}\hat{H}\ket{\psi}.
+\end{equation}
+
+
+% ============================================================
+% EXPERIMENTAL SETUP
+% ============================================================
+
+\section{Experimental Setup}
+
+% Describe:
+% - Equipment
+% - Measurement instruments
+% - Experimental procedure
+% - Measurement conditions
+
+
+% ------------------------------------------------------------
+% EXAMPLE 11: FIGURES
+% ------------------------------------------------------------
+
+\subsection{Figures}
+
+% To insert your own figure:
+%
+% 1. Upload an image to Overleaf.
+% 2. Replace example-image with its filename.
+% 3. Change the caption.
+%
+% Example:
+% \includegraphics[width=0.7\textwidth]{setup.png}
+%
+% IMPORTANT:
+% The following example uses a placeholder image provided
+% by the mwe package.
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{Logo/iMESC_logo.png}
+    \caption{Enter Caption}
+    \label{fig:placeholder}
+\end{figure}
+\begin{figure}[H]
+    \centering
+
+    \includegraphics[
+        width=0.7\textwidth
+    ]{Logo/logopw2.png}
+
+    \caption{
+        Example of an experimental setup.
+        Replace this image with your own photograph
+        or schematic.
+    }
+
+    \label{fig:setup}
+
+\end{figure}
+
+% Reference a figure using \ref{...}
+
+The experimental setup is shown in
+Figure~\ref{fig:setup}.
+
+
+% ------------------------------------------------------------
+% EXAMPLE 12: TABLES
+% ------------------------------------------------------------
+
+\subsection{Tables}
+
+% Use booktabs for professional-looking tables.
+%
+% \toprule    = upper horizontal line
+% \midrule    = middle horizontal line
+% \bottomrule = lower horizontal line
+%
+% Avoid unnecessary vertical lines.
+
+\begin{table}[H]
+
+    \centering
+
+    \caption{
+        Example measurement data for a battery.
+    }
+
+    \label{tab:measurements}
+
+    \begin{tabular}{ccc}
+
+        \toprule
+
+        Measurement &
+        Voltage ($V$) &
+        Current (\unit{\ampere}) \\
+
+        \midrule
+
+        1 & 3.70 & 0.10 \\
+        \midrule
+        2 & 3.65 & 0.20 \\
+        3 & 3.60 & 0.30 \\
+        4 & 3.55 & 0.40 \\
+
+        \bottomrule
+
+    \end{tabular}
+
+\end{table}
+
+\begin{table}
+    \centering
+    \begin{tabular}{cccc}
+        1 & 2 & 3 & 4\\
+        \midrule
+        aze & max & treepat  & fabio \\
+        \midrule
+         &  &  & \\
+         &  &  & \\
+         &  &  & \\
+         &  &  & \\
+         &  &  & \\
+         &  &  & \\
+    \end{tabular}
+    \caption{Caption}
+    \label{tab:placeholder}
+\end{table}
+The measurement results are summarized in
+Table~\ref{tab:measurements}.
+
+
+% ------------------------------------------------------------
+% EXAMPLE 13: TABLES WITH ADJUSTABLE WIDTH
+% ------------------------------------------------------------
+
+\subsection{Tables with Text}
+
+% tabularx automatically adjusts the width of X columns.
+
+\begin{table}[H]
+
+    \centering
+
+    \caption{Example equipment list.}
+
+    \label{tab:equipment}
+
+    \begin{tabularx}{\textwidth}{lX}
+
+        \toprule
+
+        Equipment & Description \\
+
+        \midrule
+
+        Multimeter &
+        Used to measure voltage and current. \\
+
+        Power supply &
+        Provides a controlled electrical voltage. \\
+
+        Resistor &
+        Used to control the electrical current. \\
+
+        \bottomrule
+
+    \end{tabularx}
+
+\end{table}
+
+
+% ------------------------------------------------------------
+% EXAMPLE 14: LISTS
+% ------------------------------------------------------------
+
+\subsection{Lists}
+
+% Bullet-point list
+
+The experiment requires the following equipment:
+
+\begin{itemize}
+    \item Battery
+    \item Multimeter
+    \item Resistors
+    \item Connecting cables
+\end{itemize}
+
+% Numbered list
+
+The experimental procedure consists of:
+
+\begin{enumerate}
+    \item Connect the electrical circuit.
+    \item Measure the voltage.
+    \item Measure the current.
+    \item Record the data.
+    \item Repeat the measurement.
+\end{enumerate}
+
+
+% ============================================================
+% EXPERIMENTAL PROCEDURE
+% ============================================================
+
+\section{Experimental Procedure}
+
+Describe the measurement procedure in sufficient
+detail to allow another person to reproduce the experiment.
+
+The voltage was measured using a digital multimeter.
+
+The electrical load was changed systematically,
+and the corresponding current was recorded.
+
+
+% ============================================================
+% RESULTS
+% ============================================================
+
+\section{Results}
+
+% Present your experimental data.
+%
+% Include:
+% - Tables
+% - Graphs
+% - Calculated quantities
+% - Measurement uncertainties
+%
+% Avoid detailed interpretation in this section.
+
+The measured voltage decreases as the electrical
+current increases.
+
+An example of a calculated quantity is the electrical
+power:
+
+\begin{equation}
+    P = UI.
+    \label{eq:power}
+\end{equation}
+
+For a voltage of \qty{3.7}{\volt} and a current of
+\qty{0.2}{\ampere}, the power is
+
+\begin{equation}
+    P =
+    \qty{3.7}{\volt}
+    \cdot
+    \qty{0.2}{\ampere}
+    =
+    \qty{0.74}{\watt}.
+\end{equation}
+
+
+% ============================================================
+% DISCUSSION
+% ============================================================
+
+\section{Discussion}
+
+% Discuss:
+% - Agreement with theoretical predictions
+% - Sources of uncertainty
+% - Systematic errors
+% - Limitations of the experiment
+
+The experimental results show the expected
+qualitative behavior.
+
+Possible sources of uncertainty include the
+limited accuracy of the measuring instruments
+and variations in the experimental conditions.
+
+
+% ============================================================
+% CONCLUSION
+% ============================================================
+
+\section{Conclusion}
+
+% Summarize:
+% - Main findings
+% - Agreement with theory
+% - Most important uncertainties
+
+The experiment demonstrated the relationship
+between voltage, current, and electrical power.
+
+The measured values were consistent with
+the expected physical behavior within the
+experimental uncertainties.
+
+
+% ============================================================
+% REFERENCES AND CITATIONS
+% ============================================================
+
+\section{Citations and References}
+% Cite one source
+
+The uncertainty analysis follows Taylor \cite{examplebook}.
+% Cite multiple sources
+The theoretical background is described in
+\cite{griffiths,examplearticle}.
+
+\section{Chemical equations}
+\begin{equation}
+    \ce{Li+ + e- -> Li}
+\end{equation}
+
+The electrolyte contains \ce{LiPF6}.
+
+\begin{equation}
+    \vec{F} = q(\vec{E} + \vec{v} \times \vec{B})
+\end{equation}
+
+\begin{equation}
+    \boldsymbol{\vec{F}} = m\vec{\boldsymbol{a}}
+\end{equation}
+
+\begin{equation}
+    f(x) =
+    \begin{cases}
+        x^2, & x < 0 \\
+        x,   & x \geq 0
+    \end{cases}
+\end{equation}
+
+
+
+% Cite a source using \cite{citationkey}.
+%
+% The citation key must exist in references.bib.
+%
+% Example:
+%
+% Ohm's law is discussed in \cite{examplebook}.
+%
+% Multiple references:
+%
+% \cite{examplebook,examplearticle}
+%
+% A bibliography is automatically generated below.
+
+% Uncomment this line after adding examplebook
+% to references.bib:
+%
+% The theoretical model follows \cite{examplebook}.
+
+
+% ============================================================
+% BIBLIOGRAPHY
+% ============================================================
+
+\newpage
+
+\printbibliography[
+    heading=bibintoc,
+    title={References}
+]
+
+
+% ============================================================
+% APPENDIX
+% ============================================================
+
+\newpage
+
+\begin{appendices}
+
+\section{Additional Measurement Data}
+
+% Additional tables, calculations, or graphs
+% can be placed here.
+
+This appendix contains supplementary information
+that is not essential to the main discussion.
+
+\cite{KOECH2024321}
+\section{Additional Calculations}
+
+An example calculation is
+
+\begin{equation}
+    R = \frac{U}{I}
+      = \frac{\qty{3.7}{\volt}}
+             {\qty{0.2}{\ampere}}
+      = \qty{18.5}{\ohm}.
+\end{equation}
+
+
+% ============================================================
+% EXAMPLE: INCLUDE AN EXTERNAL PDF
+% ============================================================
+
+% To include a complete PDF document:
+%
+% \includepdf[pages=-]{additional_document.pdf}
+%
+% To include only the first page:
+%
+% \includepdf[pages=1]{additional_document.pdf}
+
+
+\end{appendices}
+
+
+% ============================================================
+% END DOCUMENT
+% ============================================================
+
+\end{document}
