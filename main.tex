@@ -1554,7 +1554,7 @@ and in situ formation of Mg\textsubscript{6}Ni and Mg\textsubscript{6}Pd~\cite{x
 Averaging the three points at 1, 3, and 5 wt\% H in Figure~\ref{fig:mgh2-hysteresis} gives
 dimensionless pressure hysteresis values of 0.718 for pure MgH\textsubscript{2}, 0.214 for
 MgH\textsubscript{2}/Ni, 0.737 for MgH\textsubscript{2}/CaTiO\textsubscript{3}, 0.231 for
-ECAP-processed ZK60, and 0.179 for MgH\textsubscript{2}/NiPd/CeO\textsubscript{2}. Grain and
+ECAP-processed, and 0.179 for MgH\textsubscript{2}/NiPd/CeO\textsubscript{2}. Grain and
 particle refinement can lower the barrier to hydride nucleation and reduce the deformation needed to
 accommodate hydride expansion~\cite{skripnyuk2004,rabkin2003}. In the Ni-containing samples, faster
 hydrogen transport and reaction rates may also reduce the pressure gap caused by slow
@@ -1731,18 +1731,20 @@ nucleation~\cite{li2021}.
 % ============================================================
 \subsection{Influence of Diffusion on Device Performance}\label{sec:4-3}
 
-Under the diffusion-controlled interpretation of the JMAK fits, the modified samples generally
-absorbed and released hydrogen faster than pure MgH\textsubscript{2} under the plotted conditions.
-Avrami exponents can show different kinetics process and rate limiting step that may occur, despite
-several modified samples had Avrami exponents close to those of pure MgH\textsubscript{2} which
-suggest that faster conversion can occur with a similar curve shape. All modified samples had lower
-apparent activation energies for absorption and desorption indicate defects and material
-modification role in the hydrogen diffusion process. Grain refinement shortens the distance hydrogen
-must travel, and grain boundaries and dislocations can provide faster diffusion paths through the
-material although, excessive milling can offset this benefit when defects bind hydrogen strongly
-enough to trap it temporarily, slowing net diffusion. In a storage device, these changes can shorten
-charging and discharging times and support hydrogen delivery at lower bed
-temperatures~\cite{xu2024,eleskandarany2016,pang2016,mahmoudi2026,li2021}
+Under the plotted conditions, the modified samples generally absorbed and
+released hydrogen faster than pure MgH\textsubscript{2}
+(Figure~\ref{fig:mgh2-jmak-fits}). Several modified samples had Avrami exponents
+close to those of pure MgH\textsubscript{2}, showing that faster conversion can
+occur with a similar curve shape. Interpreting the Avrami exponent in terms of
+the rate-limiting step requires considering the nucleation and growth mechanisms
+assumed in the JMAK model~\cite{pang2016}. The modified samples had lower
+apparent activation energies for absorption, while the desorption results
+varied with treatment (Table~\ref{tab:mgh2-activation-energy}). Grain refinement
+can shorten hydrogen diffusion distances, and grain boundaries and dislocations
+can provide faster transport paths although, excessive milling can offset this benefit when defects bind hydrogen strongly enough to trap it temporarily, slowing net diffusion~\cite{mahmoudi2026,li2021}. Adding a catalyst such as NiPd/CeO\textsubscript{2} catalyst can aid hydrogen transport through Mg\textsubscript{6}Ni and Mg\textsubscript{6}Pd
+phases that form in situ and provide pathways for hydrogen
+atoms~\cite{xu2024}. In a storage device, these changes could shorten charging
+and discharging times and support hydrogen delivery at lower bed temperatures.
 
 % ============================================================
 % 4.4 Proposed Engineering Improvement
@@ -1750,19 +1752,8 @@ temperatures~\cite{xu2024,eleskandarany2016,pang2016,mahmoudi2026,li2021}
 \subsection{Proposed Engineering Improvement}\label{sec:4-4}
 
 A practical improvement is to use controlled milling or ECAP to increase grain-boundary and
-dislocation density, then select the processing intensity using both kinetics and hydrogen capacity.
-In the Ni-milled samples, 25 h of milling gave lower apparent activation energies and higher
-measured hydrogen capacities than 50 h, illustrating why milling time should be
-optimized~\cite{eleskandarany2016}. A small, well-dispersed Ni-based catalyst loading can facilitate
-H\textsubscript{2} dissociation during charging and recombination during discharge. Oxygen vacancies
-in the CeO\textsubscript{2} support can anchor NiPd nanoparticles and help maintain active
-interfaces for hydrogen transfer~\cite{xu2024,li2021}. The catalyst loading should balance faster
-cycling and lower operating temperatures with usable hydrogen capacity in wt\%. Catalyst mass can
-dilute the hydrogen-storing material, and any secondary hydrides that form may store less hydrogen
-per unit mass than MgH\textsubscript{2}~\cite{yartys2019,eleskandarany2016}. A proposed modification
-can be done by a controlled grain boundary modification through ECAP and ball mill which can shorten
-hydrogen diffusion travel range. The ball mill process can also be introduced a low loading of
-catalyst component that may have oxygen vacancy to maintain active interface.
+dislocation density, then select the processing intensity using both kinetics and hydrogen capacity. In the Ni-milled samples, 25 h of milling gave lower apparent activation energies and higher measured hydrogen capacities than 50 h, illustrating why milling time should be
+optimized~\cite{eleskandarany2016}. A small, well-dispersed Ni-based catalyst loading can facilitate H\textsubscript{2} dissociation during charging and recombination during discharge. Oxygen vacancies in the CeO\textsubscript{2} support can anchor NiPd nanoparticles and help maintain active interfaces for hydrogen transfer~\cite{xu2024,li2021}. The catalyst loading should balance faster cycling and lower operating temperatures with usable hydrogen capacity in wt\%. Catalyst mass can dilute the hydrogen-storing material, and any secondary hydrides that form may store less hydrogen per unit mass than MgH\textsubscript{2}~\cite{yartys2019,eleskandarany2016}. A proposed modification can be done by a controlled grain boundary modification through ECAP and ball mill which can shorten hydrogen diffusion travel range. The ball mill process can also be introduced a low loading of catalyst component that may have oxygen vacancy to maintain active interface.
 
 % ============================================================
 % 5 NaAlH4 Hydrogen Storage
@@ -2154,19 +2145,37 @@ absorption and desorption in LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsu
 NaAlH\textsubscript{4}. These effects have implications for the use of these materials in
 solid-state hydrogen storage for energy systems, which can be concluded as below.
 
-% Word draft prompt for LaNi5Hx: conclude by answering the research question.
+\begin{itemize}
+  \item In LaNi\textsubscript{5}H\textsubscript{X}, cycling-induced microstructural
+  changes have both beneficial and detrimental effects on hydrogen storage
+  performance. Activation reduces pressure hysteresis by 57.7\%, potentially
+  improving energy efficiency. Although hydrogen diffusivity decreases with cycling,
+  particle fragmentation partially compensates for this reduction by shortening
+  diffusion paths. Desorption kinetics remain relatively stable, favoring hydrogen
+  delivery to PEM fuel cells, whereas long-term capacity loss may compromise device
+  lifetime. Therefore, controlled activation, particle size optimization, and
+  effective thermal management are essential for low-temperature stationary hydrogen
+  storage. However, the individual contribution of dislocations cannot be isolated
+  from other cycling-induced microstructural changes.
 
-% Word draft prompt for MgH2: conclude by answering the research question.
-In LaNi\textsubscript{5}H\textsubscript{X}, cycling-induced microstructural changes have both beneficial and detrimental effects on hydrogen storage performance. Activation reduces pressure hysteresis by 57.7\%, potentially improving energy efficiency. Although hydrogen diffusivity decreases with cycling, particle fragmentation partially compensates for this reduction by shortening diffusion paths. Desorption kinetics remain relatively stable, favoring hydrogen delivery to PEM fuel cells, whereas long-term capacity loss may compromise device lifetime. Therefore, controlled activation, particle size optimization, and effective thermal management are essential for low-temperature stationary hydrogen storage. However, the individual contribution of dislocations cannot be isolated from other cycling-induced microstructural changes.
+  \item MgH\textsubscript{2} grain refinement can accelerate hydrogen absorption and
+  desorption by shortening diffusion distances and creating faster transport paths
+  along grain boundaries and dislocations. Controlled grain refinement can be done
+  with ECAP and ball milling although the process should be optimized as it can
+  cold-welds particles into larger clumps while the grain are getting finer. Combined
+  with additional catalyst that may have vacancy, could shorten charging and
+  discharging times and support hydrogen delivery at lower temperatures. This
+  approach must balance faster cycling with reversible hydrogen capacity, since
+  added catalyst mass can reduce the amount of hydrogen stored per unit mass.
 
-MgH\textsubscript{2} grain refinement can accelerate hydrogen absorption and desorption by shortening diffusion distances and creating faster transport paths along grain boundaries and dislocations. The shorter Ni-assisted milling treatment gave lower apparent activation energies and retained more hydrogen than prolonged milling, showing that processing intensity must be optimized. For solid-state storage in energy systems, controlled refinement by ECAP and ball milling, combined with a low loading of NiPd anchored to oxygen vacancies in CeO\textsubscript{2}, could shorten charging and discharging times and support hydrogen delivery at lower temperatures. This approach must balance faster cycling with reversible hydrogen capacity, since added catalyst mass can reduce the amount of hydrogen stored per unit mass.
-
-NaAlH\textsubscript{4} Ti doping introduces active surface sites and point defects, improving the reversibility of
-thermodynamically viable reactions. Practical performance is limited by slow solid-state transport
-of heavier metal species and phase separation during cycling. For energy systems, this material
-therefore requires elevated operating temperatures, microstructural refinement through co-doping and
-particle-size tuning, and integration with high-temperature fuel cells to shorten diffusion paths
-and sustain reaction reversibility.
+  \item NaAlH\textsubscript{4} Ti doping introduces active surface sites and point
+  defects, improving the reversibility of thermodynamically viable reactions.
+  Practical performance is limited by slow solid-state transport of heavier metal
+  species and phase separation during cycling. For energy systems, this material
+  therefore requires elevated operating temperatures, microstructural refinement
+  through co-doping and particle-size tuning, and integration with high-temperature
+  fuel cells to shorten diffusion paths and sustain reaction reversibility.
+\end{itemize}
 
 \clearpage
 
