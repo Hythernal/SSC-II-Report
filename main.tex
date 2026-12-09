@@ -2024,7 +2024,7 @@ hydrogen release around 10 \textdegree{}C at 0.1 MPa whereas MgH\textsubscript{2
 enthalpy that requires 300 \textdegree{}C and NaAlH\textsubscript{4} offers an intermediate two-step
 enthalpy corresponding to 33 \textdegree{}C and 110 \textdegree{}C. Other than, this thermodynamic
 advantage trades off directly against gravimetric capacity of 7.2\% in MgH\textsubscript{2} and
-4.91\% in NaAlH\textsubscript{4}, while LaNi\textsubscript{5}H\textsubscript{x} due to its heavy
+4.91\% in NaAlH\textsubscript{4}, while LaNi\textsubscript{5}H\textsubscript{x} presents a low gravimetric capacity due to its heavy
 metallic lattice. In terms of hysteresis, both LaNi\textsubscript{5}H\textsubscript{x} and
 MgH\textsubscript{2} exhibit absorption--desorption pressure gaps driven by lattice strain and
 surface defects that degrade cycling efficiency though modification in MgH\textsubscript{2}
@@ -2178,4 +2178,95 @@ H\textsubscript{2}, while 50 \ensuremath{\mu}m crystals released less than 1 wt\
 % ============================================================
 \printbibliography[heading=bibintoc,title={References}]
 
+% ==================================================
+% APPENDIX
+% ==================================================
+
+\clearpage
+\appendix
+
+\section*{Appendix}
+\addcontentsline{toc}{section}{Appendix}
+
+\section{Supporting calculations for LaNi$_5$H$_x$}
+
+% --------------------------------------------------
+% A.1. PRESSURE HYSTERESIS
+% --------------------------------------------------
+
+\subsection*{A.1. Pressure hysteresis}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth,height=0.65\textheight,keepaspectratio]{Images/Hystheresis LaNi5.png}
+    \caption{Pressure hysteresis calculations based on Millet et al. (2008).}
+    \label{fig:app_hysteresis}
+\end{figure}
+
+% --------------------------------------------------
+% A.2. VAN'T HOFF ANALYSIS
+% --------------------------------------------------
+
+\subsection*{A.2. Van 't Hoff analysis}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth,height=0.7\textheight,keepaspectratio]{Images/Vant Hoff LaNi5_1.png}
+    \caption{Van 't Hoff analysis based on Luo et al. (1998).}
+    \label{fig:app_vanthoff1}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth,height=0.8\textheight,keepaspectratio]{Images/Vant Hoff LaNi5_2.png}
+    \caption{Van 't Hoff analysis based on Luo et al. (2013).}
+    \label{fig:app_vanthoff2}
+\end{figure}
+
+
+% --------------------------------------------------
+% A.3. FICKIAN DIFFUSION MODEL
+% --------------------------------------------------
+
+\subsection*{A.3. Fickian diffusion model}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth,height=0.7\textheight,keepaspectratio]{Images/2nd Ficks law_1.png}
+    \centering
+\includegraphics[width=\linewidth,height=0.8\textheight,keepaspectratio]{Images/2nd Ficks law_2.png}
+    \caption{Fickian absorption and desorption curves and characteristic times.}
+    \label{fig:app_fick2}
+\end{figure}
+
+% --------------------------------------------------
+% A.4. JMAK KINETIC MODEL
+% --------------------------------------------------
+
+\subsection*{A.4. JMAK kinetic model}
+
+\subsubsection*{Hydrogen absorption}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth,height=0.7\textheight,keepaspectratio]{Images/JMAK LiNa5_abs.png}
+    \caption{JMAK model calculations and curve fitting for hydrogen absorption.}
+    \label{fig:app_jmak_abs}
+\end{figure}
+
+
+\subsubsection*{Hydrogen desorption}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth,height=0.7\textheight,keepaspectratio]{Images/JMAK LiNa5_des.png}
+    \caption{JMAK model calculations and curve fitting for hydrogen desorption.}
+    \label{fig:app_jmak_des}
+\end{figure}
+
+\end{landscape}
+
 \end{document}
+
+
