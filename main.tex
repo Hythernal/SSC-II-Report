@@ -168,7 +168,7 @@
   \vspace{1.5cm}
   {\Huge\bfseries Solid Hydrogen Energy Storage\par}
   \vspace{0.8cm}
-  {\Large How do structural defects influence hydrogen absorption and desorption kinetics and the use of hydrogen in energy systems?\par}
+  {\Large Influence of Structural Defects in Hydrogen Absorption and Desorption Kinetics for the Use of Hydrogen in Energy Systems\par}
   \vspace{0.6cm}
   {\large Materials: LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsubscript{2} and NaAlH\textsubscript{4}\par}
 
@@ -183,12 +183,58 @@
 % Blank page
 \pagenumbering{gobble}
 \thispagestyle{empty}
+
+
+\pagenumbering{gobble}
+% Blank page
+\pagenumbering{gobble}
+\thispagestyle{empty}
 \null
-\newpage
+
+
 
 \pagenumbering{gobble}
 
+% ============================================================
+% Abstract
+% ============================================================
+\section*{\centering Abstract}\label{sec:abstract}
+
+Solid-state hydrogen storage could be a compact alternative to conventional compressed or liquid
+hydrogen storage, but practical deployment is limited by thermodynamic stability and sluggish
+sorption kinetics, which are governed by microstructural defects and crystal chemistry. This study
+evaluates how point defects, dislocations, grain boundaries, and lattice strain influence hydrogen
+absorption and desorption across three representative hydrides: intermetallic
+LaNi\textsubscript{5}H\textsubscript{x}, binary ionic MgH\textsubscript{2}, and complex
+ionic--covalent NaAlH\textsubscript{4}. The main methods used are defect-chemistry analysis,
+van't Hoff thermodynamic modeling, Johnson--Mehl--Avrami--Kolmogorov (JMAK) and Fickian kinetic
+simulations, and Arrhenius activation-energy evaluations of experimental literature data.
+
+In LaNi\textsubscript{5}H\textsubscript{x} (1.4 wt\% theoretical capacity), particle size tuning and
+cycling-induced dislocations reduce hysteresis by 50.5\% at 298 K, shortening diffusion paths to
+sustain hydrogen delivery for low-temperature proton-exchange membrane (PEM) fuel cells. For
+high-capacity MgH\textsubscript{2} (7.6 wt\% theoretical capacity), mechanical grain refinement
+and catalytic additives preserve bulk equilibrium while introducing high-diffusivity grain
+boundaries and active catalyst interfaces that lower apparent absorption activation energies from
+86.5--98.7 to 11.4--56.7 kJ/mol, though excessive milling induces defect trapping. In
+NaAlH\textsubscript{4} (5.6 wt\% theoretical capacity), Ti doping yields an apparent first-step
+desorption activation energy of 35.8 kJ/mol, yet practical reversible capacity (3.7 wt\%) remains
+limited by long-range solid-state transport of Na- and Al-containing species and phase
+segregation, necessitating elevated operating temperatures (\ensuremath{>}120 \textdegree{}C).
+
+Overall, optimizing defect density, particle size, and catalyst loading is essential to accelerate
+hydrogen transport without sacrificing structural stability or gravimetric capacity in energy
+storage systems.
+
+\clearpage
+
 \tableofcontents
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\pagestyle{plain}
+\hypersetup{pageanchor=true}
+
 \clearpage
 
 \pagenumbering{arabic}
@@ -1466,12 +1512,11 @@ efficiency, and long-term stability.
 \section{MgH\textsubscript{2} Hydrogen Storage}\label{sec:4}
 
 MgH\textsubscript{2} theoretically can have a high hydrogen gravimetric capacity,
-although with it chemical structure and bonding of Mg-H may have slower kinetics or require more
-demanding operating condition. Pure MgH\textsubscript{2} in 1 bar usually requiring operating
-temperature of 280-300 C and still not reaching the theoretical capacity. Defects can be introduced
+although with it chemical structure and bonding of Mg-H may have slower kinetics or require
+demanding operation. Pure MgH\textsubscript{2} in 1 bar usually requiring operating
+temperature of 280-300 C and not reaching the theoretical capacity. Defects are introduced
 to obtain MgH\textsubscript{2} energy storage with better operating condition either to reduce the
-operating temperature or to obtain MgH\textsubscript{2} energy storage that can be reach closer to
-the theoretical gravimetric capacity. The analysis of the MgH\textsubscript{2} solid hydrogen
+operating temperature or to obtain MgH\textsubscript{2} storage that reach closer to theoretical gravimetric capacity. The analysis of the MgH\textsubscript{2} solid hydrogen
 storage can be done with the perspective from thermodynamics and kinetics, which is mandatory as the
 thermodynamics shows under what condition can the reaction be done and with the multistep barrier in
 the kinetics can limit performance. This shows why although pure Mg in thermodynamics theory can
@@ -1494,7 +1539,7 @@ Equation~\eqref{eq:van-t-hoff} to obtain the enthalpy and entropy formation acco
 Equation~\eqref{eq:desorption-enthalpy} and Equation~\eqref{eq:desorption-entropy}. The PCT consist
 of hydrogen composition curve vs pressure and done in various temperature. Through fitting of the
 curve in various temperature the van't hoff fitting, enthalpy, and entropy formation of the material
-can be provided. Each material may behave differently for adsorption and desorption reaction which
+can be provided. Each material may behave differently for absorption and desorption reaction which
 resulting in different thermodynamics variables between those reactions. The Van't hoff fitting and
 the thermodynamics result can bee seen in the figure~\ref{fig:mgh2-van-t-hoff} and
 table~\ref{tab:mgh2-van-t-hoff}
@@ -1663,20 +1708,26 @@ curves. Some curves, such as pure MgH\textsubscript{2} absorption at 230 \textde
 visible deviations at intermediate conversion. The fits describe the overall kinetics, while the
 physical interpretation of n depends on the assumptions about nucleation and growth~\cite{pang2016}.
 
-For pure MgH\textsubscript{2}, the absorption exponent decreased from 1.082 to 0.591 between 230 and
-270 \textdegree{}C. The Ni-milled samples gave n = 0.641--0.672 at 275 \textdegree{}C, close to the
-lower end of that range, even though their uptake was faster under the plotted conditions.
-MgH\textsubscript{2}/CaTiO\textsubscript{3} gave n = 1.042--1.092 at 250--300 \textdegree{}C, and
-MgH\textsubscript{2}/NiPd/CeO\textsubscript{2} gave n=0.881 at 100 \textdegree{}C.
-MgH\textsubscript{2} with ECAP changed n from 0.984 to 0.728 at approximately 280 \textdegree{}C and
-from 0.515 to 0.581 at approximately 320 \textdegree{}C. Grain refinement, dislocations, and
-catalyst interfaces can change the number and distribution of nucleation sites and the paths
-available for hydrogen diffusion, so faster uptake can occur across a range of n
-values~\cite{xu2024,eleskandarany2016,saini2025,mahmoudi2026}. For desorption, the Ni-milled values
-of 1.706--1.864 were close to the pure MgH\textsubscript{2} range of 1.724--1.787, while
-MgH\textsubscript{2}/NiPd/CeO\textsubscript{2} gave a lower value of 1.460. These values show
-differences in conversion-curve shape, with several combinations of nucleation and growth remaining
-consistent with the fits~\cite{pang2016}.
+Table~\ref{tab:mgh2-jmak} interprets all fits under the assumption of
+diffusion-controlled growth (\(m=2\)). For pure MgH\textsubscript{2}, the
+fitted growth dimension shifts from two-dimensional to one-dimensional as
+the hydrogenation temperature increases, and dehydrogenation is assigned
+three-dimensional growth throughout. The Ni-milled samples show
+one-dimensional growth during hydrogenation and retain the three-dimensional
+assignment during dehydrogenation. MgH\textsubscript{2}/CaTiO\textsubscript{3}
+shows two-dimensional growth during hydrogenation, and
+MgH\textsubscript{2}/NiPd/CeO\textsubscript{2} shifts from one-dimensional
+growth during hydrogenation to two-dimensional growth during dehydrogenation.
+All fitted nucleation indices fall within the inhibited range (\(0<a<1\)).
+The near-zero values for MgH\textsubscript{2}/CaTiO\textsubscript{3} suggest
+behavior close to site saturation, and ECAP changes \(a\) in opposite
+directions at the two temperatures while retaining one-dimensional growth
+in the extruded alloy. Grain boundaries, dislocations, and catalyst
+interfaces can redistribute nucleation sites and alter hydrogen diffusion
+paths, which may explain these differences between pure and modified
+materials~\cite{xu2024,eleskandarany2016,saini2025,mahmoudi2026}.
+The assignments of growth geometry and nucleation behavior remain
+conditional on the assumed growth mechanism~\cite{pang2016}.
 
 The apparent activation energy Ea was obtained using the Arrhenius equation in
 Equation~\eqref{eq:rate-arrhenius}. The JMAK rate constants were grouped by material, treatment, and
