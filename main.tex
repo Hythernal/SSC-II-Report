@@ -557,20 +557,11 @@ chemistry and diffusion mechanisms discussed in the following sections.
 % ============================================================
 \subsection{Introduction to Hydrogen Transport and Defect Chemistry}\label{sec:2-1}
 
-Hydrogen absorption and desorption in solid-state storage materials involve several interconnected
-processes, including surface reactions, atomic transport and hydride formation or decomposition.
-Although crystal structure determines the available hydrogen sites, the rate at which hydrogen moves
-through a material also depends on the concentration and mobility of defects. Vacancies,
-dislocations and grain boundaries can alter local migration energies and hydrogen binding,
-potentially facilitating diffusion or introducing trapping sites that restrict
-transport~\cite{pundt2006,park2009}.
-
-While crystal structure determines the sites available for hydrogen incorporation, understanding
-hydrogen absorption and desorption kinetics also requires examining how hydrogen moves through these
-materials. The mechanisms governing transport differ between
-LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsubscript{2} and NaAlH\textsubscript{4}, with
-defect formation, migration energetics and phase transformations influencing the processes that
-control their overall reaction rates~\cite{pundt2006,park2009,michel2014}.
+Hydrogen storage kinetics depend on surface reactions, atomic transport and phase
+transformations. Beyond crystal structure, defects influence hydrogen mobility through their
+concentration, migration energetics and trapping behaviour. These mechanisms differ across
+intermetallic, metal and complex hydrides, influencing their overall absorption and desorption
+kinetics~\cite{park2009,gunaydin2008,pundt2006,schonfeld1994}.
 
 % ============================================================
 % 2.2 Hydrogen Species and Migration Pathways in Hydride Materials
@@ -592,7 +583,7 @@ In MgH\textsubscript{2}, hydride ions migrate by moving into neighbouring hydrog
 First-principles calculations identified charged hydrogen vacancies as possible transport defects,
 while divacancy configurations offer alternative migration pathways~\cite{park2009,german2017}.
 Their contribution to overall diffusivity depends not only on migration barriers but also on defect
-formation energies, which determine their equilibrium populations.
+formation energies, which determine their equilibrium populations~\cite{park2009,german2017}.
 
 In NaAlH\textsubscript{4}, hydrogen release requires the redistribution of metal-containing species
 alongside hydrogen-related processes. Computational studies have proposed aluminium transport
@@ -625,7 +616,7 @@ determine individual trapping energies. Further studies of Sn-substituted LaNi\t
 identified persistent vacancy and dislocation populations during cycling~\cite{sakaki2006}. These
 defects may also influence pressure hysteresis by altering strain accommodation during the
 \ensuremath{\alpha}--\ensuremath{\beta} transformation, although their individual contributions
-cannot be isolated from other microstructural changes.
+cannot be isolated from other microstructural changes~\cite{joubert2002,cerny2000,sakaki2006}.
 
 In NaAlH\textsubscript{4}, vacancy availability may also influence decomposition by restricting the
 redistribution of metal-containing species, rather than hydrogen mobility alone~\cite{michel2014}.
@@ -669,8 +660,8 @@ performance.
 The concentration of point defects in hydride materials is governed by their formation free energy,
 which determines the thermodynamic favourability of creating a defect under specified conditions.
 For dilute, non-interacting defects in equilibrium, their concentration is approximately
-proportional to \(-\frac{\Delta {G}_{f}}{{k}_{B}T}\), where \ensuremath{\Delta}Gf represents the
-defect formation free energy.
+proportional to \(\exp(-\Delta G_f/(k_B T))\), where \(\Delta G_f\) represents the
+defect formation free energy~\cite{west2014}.
 
 \begin{equation}
   \frac{{c}_{def}}{{N}_{sites}}\approx \exp  \left( -\frac{\Delta {G}_{f}}{{k}_{B}T} \right)
@@ -678,12 +669,12 @@ defect formation free energy.
 \end{equation}
 
 Defect formation involves an energetic cost, while configurational entropy favours disorder at
-finite temperatures. Consequently, defect populations depend on temperature and chemical conditions.
+finite temperatures. Consequently, defect populations depend on temperature and chemical conditions~\cite{west2014}.
 However, defects generated during hydrogenation cycling or mechanical processing may persist outside
-thermodynamic equilibrium.
+thermodynamic equilibrium~\cite{huot1999,sakaki2006}.
 
 Kröger--Vink notation represents defects by their lattice site and effective charge relative to the
-perfect crystal. In MgH\textsubscript{2}, a hydrogen vacancy can be represented as
+perfect crystal~\cite{west2014}. In MgH\textsubscript{2}, a hydrogen vacancy can be represented as
 V\textsuperscript{\textbullet{}}\textsubscript{H} when a hydride ion
 (H\textsuperscript{\ensuremath{-}}) is removed from its normal lattice site. An idealised
 vacancy-formation reaction involving hydrogen release is:
@@ -722,12 +713,13 @@ charge neutrality does not require physical association, and the proposed comple
 established experimentally as a dominant defect configuration.
 
 Hydrogen pressure also affects defect equilibria by changing hydrogen chemical potential, thereby
-influencing vacancy formation energies and equilibrium populations. Oxygen partial pressure is not
-generally applicable to these oxygen-free hydrides.
+influencing vacancy formation energies and equilibrium populations~\cite{park2009,michel2011,atkins2018}.
+Oxygen partial pressure is not generally applicable to these oxygen-free hydrides.
 
 In contrast, LaNi\textsubscript{5}H\textsubscript{x} is a metallic interstitial hydride, making
 conventional ionic Kröger--Vink notation less appropriate because its constituent atoms cannot be
-assigned simple formal ionic charges. Hydrogen occupancy is influenced by hydrogen chemical
+assigned simple formal ionic charges~\cite{joubert2021,west2014}. Hydrogen occupancy is influenced
+by hydrogen chemical
 potential, temperature and the availability of interstitial sites, while hydrogenation-induced
 vacancies and dislocations may persist outside thermodynamic
 equilibrium~\cite{pundt2006,sakaki2006}. Consequently, equilibrium point-defect models developed for
@@ -746,9 +738,9 @@ overcoming a migration barrier (E\_m). However, the frequency of these jumps als
 availability, which is governed by defect formation energy (E\_f). Consequently, even a low
 migration barrier may produce slow diffusion if mobile vacancies are scarce. For dilute, equilibrium
 vacancies, the diffusion activation energy can therefore include contributions from both formation
-and migration energies.
+and migration energies~\cite{park2009,west2014}.
 
-The temperature dependence of diffusivity is commonly described by the Arrhenius relationship:
+The temperature dependence of diffusivity is commonly described by the Arrhenius relationship~\cite{west2014,atkins2018}:
 
 \begin{equation}
   {D=D}_{0}\exp  \left( -\frac{{E}_{a}}{{k}_{B}T} \right)
@@ -759,7 +751,7 @@ where (D) is the diffusion coefficient, (D\textsubscript{0}) the pre-exponential
 (E\textsubscript{a}) the activation energy for diffusion. Increasing temperature generally enhances
 atomic mobility by increasing the probability of overcoming migration barriers, while also
 influencing equilibrium defect concentrations. However, the contribution from vacancy formation may
-differ when defects are retained through nonequilibrium processing or cycling.
+differ when defects are retained through nonequilibrium processing or cycling~\cite{park2009,west2014}.
 
 First-principles calculations for MgH\textsubscript{2} predict a minimum hydrogen self-diffusion
 activation energy of approximately 1.48 eV under strongly hydrogen-poor conditions, accounting for
@@ -769,7 +761,7 @@ interstitial hydrogen jumps influenced by site occupancy, while NaAlH\textsubscr
 may be limited by transport of sodium- or aluminium-containing
 species~\cite{schonfeld1994,michel2014}.
 
-Hydrogen pressure affects defect equilibria by changing the hydrogen chemical potential:
+Hydrogen pressure affects defect equilibria by changing the hydrogen chemical potential~\cite{atkins2018}:
 
 \begin{equation}
   {\mu }_{H}=\frac{1}{2}\left[ {\mu }_{{H}_{2}}^{\circ}+RT\ln  \left( \frac{{P}_{{H}_{2}}}{{P}^{\circ}} \right) \right]
@@ -780,33 +772,29 @@ Increasing hydrogen pressure raises the hydrogen chemical potential, generally f
 incorporation and altering the formation energies of hydrogen-related defects. For example, the
 formation of hydrogen vacancies through hydrogen release becomes less favourable at higher hydrogen
 pressure, although the response depends on defect charge states and the relevant equilibrium
-conditions. Importantly, these changes in defect concentration do not necessarily imply equivalent
+conditions~\cite{park2009,michel2011}. Importantly, these changes in defect concentration do not
+necessarily imply equivalent
 changes in intrinsic migration barriers.
 
 Therefore, the temperature and pressure dependence of hydrogen transport must be interpreted through
 both defect thermodynamics and migration kinetics, rather than considering either independently.
 
 % ============================================================
-% 2.6 Diffusion Models and Rate-Limiting Mechanisms
+% 2.6 Thermodynamic and Kinetic Models of Hydrogen Storage
 % ============================================================
-\subsection{Diffusion Models and Rate-Limiting Mechanisms}\label{sec:2-6}
+\subsection{Thermodynamic and Kinetic Models of Hydrogen Storage}\label{sec:2-6}
 
-The kinetics of hydrogen absorption and desorption depend on several interconnected processes,
-including atomic diffusion, surface reactions and the nucleation and growth of hydride phases.
-Although these processes may occur simultaneously, their relative contributions vary with material
-composition, temperature, hydrogen pressure and microstructure. Mathematical models provide a means
-of describing these processes and extracting kinetic or thermodynamic parameters from experimental
-measurements. However, the physical assumptions underlying each model must be considered before
-using the fitted parameters to identify a controlling mechanism~\cite{pang2016,li2021}.
+Hydrogen absorption and desorption involve several interconnected processes, including atomic
+diffusion, surface reactions and hydride nucleation and growth. Mathematical models describe
+these processes and provide thermodynamic and kinetic parameters, although their assumptions
+must be considered when identifying rate-controlling mechanisms~\cite{pang2016,li2021}.
 
 % ============================================================
 % 2.6.1 Fickian Diffusion and Hydrogen Transport
 % ============================================================
 \subsubsection{Fickian Diffusion and Hydrogen Transport}\label{sec:2-6-1}
 
-Atomic diffusion describes the redistribution of hydrogen within a material in response to a
-concentration gradient. Under conditions where diffusivity is independent of concentration, Fick's
-first law expresses the hydrogen flux as:
+Fick's first law relates the hydrogen flux to the concentration gradient~\cite{crank1975}:
 
 \begin{equation}
   {J}_{H}=-{D}_{H}\frac{\partial {c}_{H}}{\partial x}
@@ -819,53 +807,27 @@ s\textsuperscript{\ensuremath{-}1}), (D\textsubscript{H}) is the hydrogen diffus
 concentration (mol m\textsuperscript{\ensuremath{-}3}) and (x) is the spatial coordinate. The
 negative sign indicates that diffusion occurs towards decreasing concentration.
 
-Combining Fick's first law with the conservation of hydrogen gives Fick's second law:
+Combining Fick's first law with the conservation of hydrogen gives Fick's second law~\cite{crank1975}:
 
 \begin{equation}
   \frac{\partial {c}_{H}}{\partial t}={D}_{H}\frac{{\partial }^{2}{c}_{H}}{\partial {x}^{2}}
   \label{eq:fick-second}
 \end{equation}
 
-This expression describes the evolution of hydrogen concentration with time for one-dimensional
-diffusion, assuming constant diffusivity and no additional sources or sinks. It provides the
-theoretical basis for analysing concentration profiles and the time required for hydrogen to
-penetrate a material.
+This describes time-dependent, one-dimensional diffusion assuming constant diffusivity and no
+sources or sinks. Hydrogen trapping, phase-dependent diffusivity and moving phase boundaries can
+limit its applicability to hydride systems~\cite{li2021}.
 
-However, real hydride systems may not satisfy these assumptions. Hydrogen diffusivity can differ
-significantly between metallic and hydride phases, while vacancies and other trapping sites can
-temporarily immobilise hydrogen. Furthermore, the movement of phase boundaries changes the geometry
-and concentration profiles during hydrogenation. Consequently, simple Fickian models may describe
-individual transport processes without fully representing the overall absorption or desorption
-reaction~\cite{li2021}.
+In Mg/MgH\textsubscript{2}, the growing hydride layer increases the hydrogen diffusion distance,
+potentially limiting further hydrogen absorption~\cite{lider2022,crank1975}.
 
 % ============================================================
-% 2.6.2 Diffusion-Controlled Hydride Growth
+% 2.6.2 Johnson--Mehl--Avrami--Kolmogorov (JMAK) Kinetic Model
 % ============================================================
-\subsubsection{Diffusion-Controlled Hydride Growth}\label{sec:2-6-2}
-
-During Mg hydrogenation, the formation of an MgH\textsubscript{2} product layer increases the
-distance hydrogen must diffuse to reach the remaining metallic Mg. For a given concentration
-difference, this reduces the concentration gradient and consequently the hydrogen flux, as described
-by Fick's first law. Under ideal diffusion-controlled conditions, the reaction rate therefore
-decreases as the hydride layer thickens, giving rise to a parabolic relationship between layer
-thickness and time.
-
-\begin{equation}
-  {L}^{2}\propto t
-  \label{eq:hydride-layer}
-\end{equation}
-
-For particulate materials, the Jander and Ginstling--Brounshtein models describe
-diffusion-controlled reactions while accounting for particle geometry and the progression of the
-reaction interface~\cite{pang2016}. However, these idealised models may not fully represent hydride
-systems undergoing significant volume expansion, cracking or nonuniform phase growth.
-
-% ============================================================
-% 2.6.3 Johnson--Mehl--Avrami--Kolmogorov (JMAK) Kinetic Model
-% ============================================================
+% The labels below retain their original keys for cross-references.
 \subsubsection{Johnson--Mehl--Avrami--Kolmogorov (JMAK) Kinetic Model}\label{sec:2-6-3}
 
-While diffusion models describe transport-controlled processes, hydrogen absorption and desorption
+While Fickian models describe transport-controlled processes, hydrogen absorption and desorption
 may also be governed by the nucleation and growth of new solid phases. These transformations can be
 analysed using the Johnson--Mehl--Avrami--Kolmogorov (JMAK) model, which incorporates nucleation,
 subsequent phase growth and impingement between growing regions~\cite{pang2016}.
@@ -907,12 +869,12 @@ assumes idealised nucleation and growth behaviour, and real hydride reactions ma
 growth rates, nonuniform reaction fronts or overlapping mechanisms~\cite{pang2016}.
 
 % ============================================================
-% 2.6.4 Temperature Dependence and Apparent Activation Energy
+% 2.6.3 Temperature Dependence and Apparent Activation Energy
 % ============================================================
 \subsubsection{Temperature Dependence and Apparent Activation Energy}\label{sec:2-6-4}
 
-The kinetic rate constant obtained from isothermal measurements can be examined as a function of
-temperature using the Arrhenius relationship:
+The temperature dependence of the kinetic rate constant can be evaluated using the Arrhenius
+relationship introduced in Section~\ref{sec:2-5}~\cite{pang2016,atkins2018}:
 
 \begin{equation}
   k=A\exp  \left( -\frac{{E}_{a}}{RT} \right)
@@ -935,7 +897,7 @@ Taking the natural logarithm gives:
 \end{equation}
 
 Therefore, an Arrhenius plot of (ln k) against (\(\frac{1}{T}\)) has a slope of
-(\(-\frac{{E}_{a}}{RT}\)), assuming the same mechanism and kinetic model remain applicable over the
+(\(-\frac{E_a}{R}\)), assuming the same mechanism and kinetic model remain applicable over the
 temperature range examined.
 
 However, the activation energy determined from an overall hydrogenation or dehydrogenation curve
@@ -945,13 +907,13 @@ atomistic hydrogen migration barrier obtained from first-principles
 calculations~\cite{pang2016,huang2023}.
 
 % ============================================================
-% 2.6.5 Van't Hoff Analysis and Thermodynamic Equilibrium
+% 2.6.4 Thermodynamic Equilibrium and Pressure Hysteresis
 % ============================================================
-\subsubsection{Van't Hoff Analysis and Thermodynamic Equilibrium}\label{sec:2-6-5}
+\subsubsection{Thermodynamic Equilibrium and Pressure Hysteresis}\label{sec:2-6-5}
 
-In contrast to kinetic models, van't Hoff analysis describes the temperature dependence of
-equilibrium hydrogen pressure. For a desorption reaction written as hydride decomposition with
-hydrogen gas as a product, the equilibrium relationship can be expressed as:
+Unlike kinetic models, van't Hoff analysis describes the temperature dependence of equilibrium
+hydrogen pressure. For hydrogen desorption, the relationship is expressed
+as~\cite{li2021,atkins2018}:
 
 \begin{equation}
   \ln  \left( \frac{{P}_{eq}}{{P}^{\circ}} \right)=-\frac{\Delta {H}_{des}^{\circ}}{RT}+\frac{\Delta {S}_{des}^{\circ}}{R}
@@ -972,10 +934,9 @@ standard enthalpy and entropy changes for hydrogen desorption per mole of H\text
   \label{eq:desorption-entropy}
 \end{equation}
 
-A plot of (\(\ln  \left( \frac{{P}_{eq}}{{P}^{\circ}} \right)\)) against (\(\frac{1}{T}\)) therefore
-gives a slope of (-\(\frac{\Delta {H}_{des}^{\circ}}{RT}\)) and an intercept of (\(\frac{\Delta
-{S}_{des}^{\circ}}{R}\)), assuming these quantities are approximately constant over the temperature
-interval~\cite{li2021}.
+A plot of \(\ln(P_{\mathrm{eq}}/P^\circ)\) against \(1/T\) therefore gives a slope of \(-\Delta
+H_{\mathrm{des}}^\circ/R\) and an intercept of \(\Delta
+S_{\mathrm{des}}^\circ/R\)~\cite{li2021}.
 
 These thermodynamic parameters describe equilibrium hydride stability rather than the rate of
 hydrogen transport. Consequently, a material may exhibit favourable equilibrium conditions for
@@ -983,35 +944,37 @@ hydrogen release while remaining kinetically limited by diffusion, phase growth 
 reactions. Van't Hoff and JMAK analyses therefore provide complementary information, but neither
 directly determines the concentration or migration barrier of an individual defect.
 
+In practice, the absorption and desorption plateau pressures may differ due to pressure
+hysteresis, which can be associated with structural transformations, lattice strain and
+microstructural changes~\cite{joubert2002,cerny2000,sakaki2006}. The logarithmic hysteresis
+index is expressed as:
+
+\begin{equation}
+  H=\ln\left(\frac{P_{\mathrm{abs}}}{P_{\mathrm{des}}}\right)
+  \label{eq:hysteresis-index}
+\end{equation}
+
+Although these thermodynamic considerations determine the conditions required for hydrogen
+storage and release, they do not directly describe the reaction rate. Thermodynamically
+favourable hydrogen release may therefore remain kinetically limited.
+
 % ============================================================
-% 2.6.6 Limitations and Identification of Rate-Controlling Processes
+% 2.6.5 Limitations and Identification of Rate-Controlling Processes
 % ============================================================
 \subsubsection{Limitations and Identification of Rate-Controlling Processes}\label{sec:2-6-6}
 
-The interpretation of hydrogen storage kinetics requires recognition that several mathematical
-models may adequately describe similar experimental curves. Diffusion-controlled,
-interface-controlled and nucleation-and-growth mechanisms can produce overlapping kinetic behaviour,
-particularly when multiple processes occur during the same reaction.
+Hydrogen storage kinetics cannot necessarily be attributed to a single rate-controlling
+mechanism. In LaNi\textsubscript{5}H\textsubscript{x}, interstitial diffusion and phase-boundary
+movement may influence reaction kinetics, whereas MgH\textsubscript{2} formation may become
+limited by diffusion through the growing hydride layer. NaAlH\textsubscript{4} decomposition may
+additionally depend on the redistribution of metal-containing
+species~\cite{park2009,schonfeld1994,michel2014,li2021}.
 
-For LaNi\textsubscript{5}H\textsubscript{x}, hydrogen migration and movement of the
-hydrogen-poor/hydrogen-rich phase boundary may contribute differently to the observed kinetics. In
-MgH\textsubscript{2}, diffusion through hydride regions may become increasingly important as the
-reaction progresses, whereas sodium alanate decomposition can additionally depend on the
-redistribution of metal-containing species~\cite{michel2014,li2021}.
-
-Fickian and JMAK models describe different aspects of hydrogen storage kinetics and therefore need
-not produce identical predictions. Fickian models relate hydrogen uptake to concentration gradients,
-diffusivity and transport geometry, whereas JMAK describes the overall evolution of the transformed
-fraction through nucleation and growth. Agreement between their characteristic reaction times may
-indicate compatible descriptions of the observed kinetics, but it does not establish that both
-models represent the same rate-controlling mechanism. Furthermore, comparisons based on different
-experimental datasets must account for differences in temperature, pressure, particle geometry and
-cycling history.
-
-Consequently, kinetic parameters should be interpreted alongside independent evidence, such as
-diffraction, microscopy, spectroscopy or atomistic calculations. Combining thermodynamic analysis
-with kinetic modelling and mechanistic observations provides a more reliable understanding of the
-processes controlling hydrogen absorption and desorption than mathematical fitting alone.
+Fickian and JMAK models describe different aspects of hydrogen storage kinetics, while van't
+Hoff analysis provides complementary thermodynamic information. Agreement between fitted models
+does not necessarily establish a common rate-controlling mechanism. Consequently, mathematical
+modelling should be supported by independent experimental or computational evidence to reliably
+identify the mechanisms governing hydrogen storage performance.
 
 Having established the theoretical background, the following sections focus on the thermodynamic and
 kinetic analysis of three hydrogen storage materials: LaNi\textsubscript{5}H\textsubscript{x},
