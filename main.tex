@@ -179,10 +179,21 @@
   \vfill
   {\large 10 December 2026\par}
 \end{titlepage}
-\hypersetup{pageanchor=true}
+% Blank page
+\pagenumbering{gobble}
+\thispagestyle{empty}
+\null
+\newpage
+
+\pagenumbering{gobble}
 
 \tableofcontents
 \clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\pagestyle{plain}
+\hypersetup{pageanchor=true}
 
 % ============================================================
 % 1 Crystal Chemistry of Hydrogen Storage Materials
