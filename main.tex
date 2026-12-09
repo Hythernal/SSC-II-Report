@@ -976,9 +976,57 @@ does not necessarily establish a common rate-controlling mechanism. Consequently
 modelling should be supported by independent experimental or computational evidence to reliably
 identify the mechanisms governing hydrogen storage performance.
 
-Having established the theoretical background, the following sections focus on the thermodynamic and
-kinetic analysis of three hydrogen storage materials: LaNi\textsubscript{5}H\textsubscript{x},
-MgH\textsubscript{2}, and NaAlH\textsubscript{4}.
+While not applicable as a complete non-empirical model, the JMAK can
+conceptualize in solid reaction which consist of nucleation, growth, and
+impingement. The Avrami exponent (\(n\)) in the model can conveys the
+fundamental mechanism of nucleation and growth to represent physical
+feature with the equation as below.
+
+\begin{equation}
+  n = \frac{d}{m} + a
+\end{equation}
+
+From the Avrami exponent can be obtained the parameter \(d\) showing
+dimensionality growth, \(m\) which shows growth mechanism, and the
+nucleation mode. This parameter can correspond to the value in the table
+as below.
+
+\begin{table}[H]
+  \centering
+  \small
+  \setlength{\tabcolsep}{.40em}
+  \renewcommand{\arraystretch}{1.13}
+  \caption{Avrami exponent (\(n\)).}
+  \label{tab:avrami-exponents}
+  \begin{tabularx}{\linewidth}{@{}
+    >{\hsize=.72\hsize\linewidth=\hsize\raggedright\arraybackslash}X
+    >{\hsize=1.05\hsize\linewidth=\hsize\raggedright\arraybackslash}X
+    >{\hsize=1.11\hsize\linewidth=\hsize\centering\arraybackslash}X
+    >{\hsize=1.12\hsize\linewidth=\hsize\centering\arraybackslash}X
+  @{}}
+    \toprule
+    \textbf{Growth dimension}\newline \((d)\) &
+    \textbf{Nucleation mode}\newline \((a)\) &
+    \textbf{Diffusion-controlled}\newline \((m = 2)\) &
+    \textbf{Interface-controlled}\newline \((m = 1)\) \\
+    \midrule
+    3D (\(d = 3\)) & Heterogeneous (\(a = 0\)) & \(n = 1.5\) & \(n = 3.0\) \\
+      & Inhibited (\(0 < a < 1\)) & \(n = 1.5\)--\(2.5\) & \(n = 3.0\)--\(4.0\) \\
+      & Homogeneous (\(a = 1\)) & \(n = 2.5\) & \(n = 4.0\) \\
+      & Accelerated (\(a > 1\)) & \(n > 2.5\) & \(n > 4.0\) \\
+    \addlinespace
+    2D (\(d = 2\)) & Heterogeneous (\(a = 0\)) & \(n = 1.0\) & \(n = 2.0\) \\
+      & Inhibited (\(0 < a < 1\)) & \(n = 1.0\)--\(2.0\) & \(n = 2.0\)--\(3.0\) \\
+      & Homogeneous (\(a = 1\)) & \(n = 2.0\) & \(n = 3.0\) \\
+      & Accelerated (\(a > 1\)) & \(n > 2.0\) & \(n > 3.0\) \\
+    \addlinespace
+    1D (\(d = 1\)) & Heterogeneous (\(a = 0\)) & \(n = 0.5\) & \(n = 1.0\) \\
+      & Inhibited (\(0 < a < 1\)) & \(n = 0.5\)--\(1.5\) & \(n = 1.0\)--\(2.0\) \\
+      & Homogeneous (\(a = 1\)) & \(n = 1.5\) & \(n = 2.0\) \\
+      & Accelerated (\(a > 1\)) & \(n > 1.5\) & \(n > 2.0\) \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
 
 % ============================================================
 % 3 Effect of Hydrogen Cycling on LaNi5Hx
@@ -1706,8 +1754,8 @@ varied with treatment (Table~\ref{tab:mgh2-activation-energy}). Grain refinement
 can shorten hydrogen diffusion distances, and grain boundaries and dislocations
 can provide faster transport paths although, excessive milling can offset this benefit when defects bind hydrogen strongly enough to trap it temporarily, slowing net diffusion~\cite{mahmoudi2026,li2021}. Adding a catalyst such as NiPd/CeO\textsubscript{2} catalyst can aid hydrogen transport through Mg\textsubscript{6}Ni and Mg\textsubscript{6}Pd
 phases that form in situ and provide pathways for hydrogen
-atoms~\cite{xu2024}. In a storage device, these changes could shorten charging
-and discharging times and support hydrogen delivery at lower bed temperatures.
+atoms~\cite{xu2024}. These changes could shorten hydrogenation
+and dehydrogenation, while support hydrogen delivery at lower temperatures.
 
 % ============================================================
 % 4.4 Proposed Engineering Improvement
