@@ -896,8 +896,7 @@ Rearranging the equation produces its linearised form:
 \end{equation}
 
 Accordingly, plotting (\(\ln  \left[ -\ln  \left( 1-\alpha  \right) \right]\)) against (ln t) gives
-a slope equal to (n) and an intercept equal to (\(n\ln  k\)), provided the classical model
-adequately describes the experimental data.
+a slope equal to (n) and an intercept equal to (\(n\ln  k\)).
 
 The Avrami exponent is associated with nucleation behaviour, growth dimensionality and growth
 kinetics. For example, different combinations of nucleation modes and interface- or
@@ -905,25 +904,6 @@ diffusion-controlled growth can produce different exponent values. However, a pa
 (n) cannot be interpreted uniquely without considering these assumptions. The classical model
 assumes idealised nucleation and growth behaviour, and real hydride reactions may involve changing
 growth rates, nonuniform reaction fronts or overlapping mechanisms~\cite{pang2016}.
-
-These limitations are particularly relevant to Mg-based hydrogen storage materials. During
-hydrogenation, the preferential formation of MgH\textsubscript{2} near the particle surface may
-progressively obstruct hydrogen transport into the remaining metallic regions. A modified surface
-diffusion-controlled JMAK model has therefore been proposed:
-
-\begin{equation}
-  \ln  \left[ -\ln  \left( 1-\alpha  \right) \right]=n\ln  k+n\ln  t-bt
-  \label{eq:jmak-surface-barrier}
-\end{equation}
-
-where (b) is a surface diffusion-barrier parameter representing the progressive restriction of
-effective hydrogen transport area during hydride growth. The modified model provides improved
-fitting for several Mg-based hydrogenation datasets compared with the classical JMAK
-expression~\cite{huang2023}.
-
-Nevertheless, improved fitting does not necessarily confirm that surface diffusion is the dominant
-rate-limiting mechanism, since an additional adjustable parameter may improve agreement without
-uniquely establishing the physical origin of the observed kinetic behaviour.
 
 % ============================================================
 % 2.6.4 Temperature Dependence and Apparent Activation Energy
@@ -1430,6 +1410,41 @@ device lifetime. However, the individual contribution of dislocations cannot be 
 cycling-induced microstructural changes.
 
 % ============================================================
+% 3.5 Influence of Diffusion on Device Performance
+% ============================================================
+\subsection{Influence of Diffusion on Device Performance}\label{sec:3-5}
+
+The Fickian model shows that, despite a 150-fold decrease in absorption diffusivity during
+activation, particle fragmentation limits the increase in characteristic absorption times to
+approximately 50\%. Both Fickian and JMAK models indicate slower absorption after activation,
+potentially limiting the tank charging rate.
+
+In contrast, desorption kinetics exhibit smaller variations, which is favorable for maintaining a
+stable hydrogen supply to the PEM fuel cell. However, the capacity loss observed after 1000 cycles
+may compromise device lifetime despite relatively stable normalized desorption kinetics.
+
+From a safety perspective, prolonged particle fragmentation may negatively affect gas permeability
+and heat transfer, potentially leading to nonuniform temperature and pressure distributions within
+the storage tank.
+
+% ============================================================
+% 3.6 Proposed engineering improvement
+% ============================================================
+\subsection{Proposed engineering improvement}\label{sec:3-6}
+
+Controlled activation and particle size optimization are proposed to improve hydrogen transport
+while preserving the thermodynamic benefits of activation.
+
+Based on the Fickian model, reducing the activated particle radius from 5 to approximately 4.08
+\ensuremath{\mu}m could recover the initial diffusion-controlled absorption times despite the
+150-fold decrease in diffusivity.
+
+However, excessive fragmentation should be avoided to preserve powder-bed permeability and heat
+transfer. This strategy could be combined with effective thermal management and the utilization of
+PEM fuel cell waste heat during desorption, improving the balance between sorption kinetics, energy
+efficiency, and long-term stability.
+
+% ============================================================
 % 4 MgH2 Hydrogen Storage with Several Modifications
 % ============================================================
 \section{MgH\textsubscript{2} Hydrogen Storage with Several Modifications}\label{sec:4}
@@ -1711,6 +1726,44 @@ thermal activation for H\textsubscript{2} dissociation, diffusion, and hydride
 nucleation~\cite{li2021}.
 
 % ============================================================
+% 4.3 Influence of Diffusion on Device Performance
+% ============================================================
+\subsection{Influence of Diffusion on Device Performance}\label{sec:4-3}
+
+Under the diffusion-controlled interpretation of the JMAK fits, the modified samples generally
+absorbed and released hydrogen faster than pure MgH\textsubscript{2} under the plotted conditions.
+Avrami exponents can show different kinetics process and rate limiting step that may occur, despite
+several modified samples had Avrami exponents close to those of pure MgH\textsubscript{2} which
+suggest that faster conversion can occur with a similar curve shape. All modified samples had lower
+apparent activation energies for absorption and desorption indicate defects and material
+modification role in the hydrogen diffusion process. Grain refinement shortens the distance hydrogen
+must travel, and grain boundaries and dislocations can provide faster diffusion paths through the
+material although, excessive milling can offset this benefit when defects bind hydrogen strongly
+enough to trap it temporarily, slowing net diffusion. In a storage device, these changes can shorten
+charging and discharging times and support hydrogen delivery at lower bed
+temperatures~\cite{xu2024,eleskandarany2016,pang2016,mahmoudi2026,li2021}
+
+% ============================================================
+% 4.4 Proposed engineering improvement
+% ============================================================
+\subsection{Proposed engineering improvement}\label{sec:4-4}
+
+A practical improvement is to use controlled milling or ECAP to increase grain-boundary and
+dislocation density, then select the processing intensity using both kinetics and hydrogen capacity.
+In the Ni-milled samples, 25 h of milling gave lower apparent activation energies and higher
+measured hydrogen capacities than 50 h, illustrating why milling time should be
+optimized~\cite{eleskandarany2016}. A small, well-dispersed Ni-based catalyst loading can facilitate
+H\textsubscript{2} dissociation during charging and recombination during discharge. Oxygen vacancies
+in the CeO\textsubscript{2} support can anchor NiPd nanoparticles and help maintain active
+interfaces for hydrogen transfer~\cite{xu2024,li2021}. The catalyst loading should balance faster
+cycling and lower operating temperatures with usable hydrogen capacity in wt\%. Catalyst mass can
+dilute the hydrogen-storing material, and any secondary hydrides that form may store less hydrogen
+per unit mass than MgH\textsubscript{2}~\cite{yartys2019,eleskandarany2016}. A proposed modification
+can be done by a controlled grain boundary modification through ECAP and ball mill which can shorten
+hydrogen diffusion travel range. The ball mill process can also be introduced a low loading of
+catalyst component that may have oxygen vacancy to maintain active interface.
+
+% ============================================================
 % 5 NaAlH4
 % ============================================================
 \section{NaAlH\textsubscript{4}}\label{sec:5}
@@ -1946,7 +1999,7 @@ The normalized kinetic curves were modeled using the Johnson--Mehl--Avrami--Kolm
 Equation~\eqref{eq:jmak}.
 
 The parameters K and n were determined via nonlinear least-squares optimization based on
-Equation~\eqref{eq:jmak-surface-barrier} subject to physical constraints; both the K and n should
+Equation~\eqref{eq:jmak} subject to physical constraints; both the K and n should
 end up positive numbers. Table~\ref{tab:naalh4-jmak} shows nonlinear approximation of K, n,
 R\textsuperscript{2}, and (SSE). The accuracy of found parameters is found by SSE and R-squared.
 
@@ -2002,6 +2055,54 @@ figure~\ref{fig:naalh4-kinetics} respectively.
 \end{figure}
 
 % ============================================================
+% 5.3 Influence of Diffusion on Device Performance
+% ============================================================
+\subsection{Influence of Diffusion on Device Performance}\label{sec:5-3}
+
+Hydrogen release from NaAlH\textsubscript{4} works differently from previous materials, it does not
+just move through host lattice, Na and Al containing species need to travel long distances to form
+separate Na\textsubscript{3}AlH\textsubscript{6}, NaH and Al phases. From the JMAK model we can see
+that at 120-160 \textdegree{}C Avrami exponents below 1 shown in table~\ref{tab:naalh4-jmak}, which
+corresponds to diffusion-controlled growth.
+
+The activation energy is calculated to be 35.8 kJ/mol and corresponds to a fourfold increase of
+desorption rate constant 120 to 180 \textdegree{}C, referring to the values from
+table~\ref{tab:naalh4-jmak-activation}. Thermodynamically, the first step already reaches 1 bar
+H\textsubscript{2} near 30 \textdegree{}C (starting H\textsubscript{2} release), meaning that the
+compound is already unstable at room temperature~\cite{bogdanovic2000}. But here kinetics also
+limits the reaction, since bulky solid Na and Al can barely move at ambient temperatures, it is
+proved by the fact that at 120 \textdegree{}C only about 3.14 wt\% H\textsubscript{2} is released.
+Now imagining real application of this material in PEM fuel cell operating at 80 \textdegree{}C,
+discharge of the tank will be too slow, showing the need to heat up the tank to more than 120
+\textdegree{}C. Hysteresis is 0.034 for the first step, corresponding to 125 J/mol Gibbs free
+energy, meaning that little energy lost during cycle, so the kinetics should be analyzed. Based on
+table~\ref{tab:naalh4-jmak} at 170 \textdegree{}C, absorption is faster than desorption (k = 0.0989
+vs k= 0.01973 at 160 \textdegree{}C, desorption). However, it needs 105 bar for the first step.
+Overall, charging the tank depends mostly on high pressure hydrogen supply and removing absorption
+heat (-35kJ/mol) rather than thermodynamics.
+
+Cycling makes transport harder. After cycling, the dehydrogenated material splits into separate NaH
+and Al regions about 3 \ensuremath{\mu}m in size, which lengthens the diffusion paths for the next
+absorption. Reversible capacity settles at about 3--4 wt\%, well below the theoretical 5.5
+wt\%~\cite{bogdanovic2000}, which would shorten the driving range of the device. On safety,
+NaAlH\textsubscript{4} and its decomposition products react with air and moisture, so tank sealing
+and how the system responds to a leak are critical design points.
+
+% ============================================================
+% 5.4 Proposed engineering improvement
+% ============================================================
+\subsection{Proposed engineering improvement}\label{sec:5-4}
+
+We propose Ti/Fe co-doping combined with particle size control to speed up the metal-species
+transport that limits NaAlH\textsubscript{4} kinetics. With 1 mol\% each of Ti(OBu)\textsubscript{4}
+and Fe(OEt)\textsubscript{2}, co-doped sample kept average capacity over 4 wt\% over 25 cycles. When
+comparing at 140 \textdegree{}C sample with 2 mol\% each of Ti(OBu)\textsubscript{4} and
+Fe(OEt)\textsubscript{2} with 4 mol\% Ti(OBu)\textsubscript{4}, co-doped sample tool 1.25 h for
+dehydrogenation, while Ti-doped sample took 3 h~\cite{bogdanovic2000}. Smaller particle size speeds
+the reaction further, at 120 \textdegree{}C 10-20 \ensuremath{\mu}m released about 3.3 wt\%
+H\textsubscript{2}, while 50 \ensuremath{\mu}m crystals released less than 1 wt\% within 20 h.
+
+% ============================================================
 % 6 Material comparison
 % ============================================================
 \section{Material comparison}\label{sec:6}
@@ -2044,140 +2145,29 @@ disproportionation between adsorption and desorption at the cost of requiring hi
 pressures.
 
 % ============================================================
-% 7 Engineering analysis of the materials
+% 7 Conclusion
 % ============================================================
-\section{Engineering analysis of the materials}\label{sec:7}
+\section{Conclusion}\label{sec:7}
 
-% ============================================================
-% 7.1 Influence of diffusion on device performance
-% ============================================================
-\subsection{Influence of diffusion on device performance}\label{sec:7-1}
+This study examined how structural defects influence the thermodynamics and kinetics of hydrogen
+absorption and desorption in LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsubscript{2}, and
+NaAlH\textsubscript{4}. These effects have implications for the use of these materials in
+solid-state hydrogen storage for energy systems.
 
-% ============================================================
-% LaNi5Hx
-% ============================================================
-\subsubsection*{LaNi\textsubscript{5}H\textsubscript{x}}
-
-The Fickian model shows that, despite a 150-fold decrease in absorption diffusivity during
-activation, particle fragmentation limits the increase in characteristic absorption times to
-approximately 50\%. Both Fickian and JMAK models indicate slower absorption after activation,
-potentially limiting the tank charging rate.
-
-In contrast, desorption kinetics exhibit smaller variations, which is favorable for maintaining a
-stable hydrogen supply to the PEM fuel cell. However, the capacity loss observed after 1000 cycles
-may compromise device lifetime despite relatively stable normalized desorption kinetics.
-
-From a safety perspective, prolonged particle fragmentation may negatively affect gas permeability
-and heat transfer, potentially leading to nonuniform temperature and pressure distributions within
-the storage tank.
-
-% ============================================================
-% MgH2
-% ============================================================
-\subsubsection*{MgH\textsubscript{2}}
-
-Under the diffusion-controlled interpretation of the JMAK fits, the modified samples generally
-absorbed and released hydrogen faster than pure MgH\textsubscript{2} under the plotted conditions.
-Avrami exponents can show different kinetics process and rate limiting step that may occur, despite
-several modified samples had Avrami exponents close to those of pure MgH\textsubscript{2} which
-suggest that faster conversion can occur with a similar curve shape. All modified samples had lower
-apparent activation energies for absorption and desorption indicate defects and material
-modification role in the hydrogen diffusion process. Grain refinement shortens the distance hydrogen
-must travel, and grain boundaries and dislocations can provide faster diffusion paths through the
-material although, excessive milling can offset this benefit when defects bind hydrogen strongly
-enough to trap it temporarily, slowing net diffusion. In a storage device, these changes can shorten
-charging and discharging times and support hydrogen delivery at lower bed
-temperatures~\cite{xu2024,eleskandarany2016,pang2016,mahmoudi2026,li2021}
+% Word draft prompt for LaNi5Hx: conclude by answering the research question.
+% Word draft prompt for MgH2: conclude by answering the research question.
 
 % ============================================================
 % NaAlH4
 % ============================================================
 \subsubsection*{NaAlH\textsubscript{4}}
 
-Hydrogen release from NaAlH\textsubscript{4} works differently from previous materials, it does not
-just move through host lattice, Na and Al containing species need to travel long distances to form
-separate Na\textsubscript{3}AlH\textsubscript{6}, NaH and Al phases. From the JMAK model we can see
-that at 120-160 \textdegree{}C Avrami exponents below 1 shown in table~\ref{tab:naalh4-jmak}, which
-corresponds to diffusion-controlled growth.
-
-The activation energy is calculated to be 35.8 kJ/mol and corresponds to a fourfold increase of
-desorption rate constant 120 to 180 \textdegree{}C, referring to the values from
-table~\ref{tab:naalh4-jmak-activation}. Thermodynamically, the first step already reaches 1 bar
-H\textsubscript{2} near 30 \textdegree{}C (starting H\textsubscript{2} release), meaning that the
-compound is already unstable at room temperature~\cite{bogdanovic2000}. But here kinetics also
-limits the reaction, since bulky solid Na and Al can barely move at ambient temperatures, it is
-proved by the fact that at 120 \textdegree{}C only about 3.14 wt\% H\textsubscript{2} is released.
-Now imagining real application of this material in PEM fuel cell operating at 80 \textdegree{}C,
-discharge of the tank will be too slow, showing the need to heat up the tank to more than 120
-\textdegree{}C. Hysteresis is 0.034 for the first step, corresponding to 125 J/mol Gibbs free
-energy, meaning that little energy lost during cycle, so the kinetics should be analyzed. Based on
-table~\ref{tab:naalh4-jmak} at 170 \textdegree{}C, absorption is faster than desorption (k = 0.0989
-vs k= 0.01973 at 160 \textdegree{}C, desorption). However, it needs 105 bar for the first step.
-Overall, charging the tank depends mostly on high pressure hydrogen supply and removing absorption
-heat (-35kJ/mol) rather than thermodynamics.
-
-Cycling makes transport harder. After cycling, the dehydrogenated material splits into separate NaH
-and Al regions about 3 \ensuremath{\mu}m in size, which lengthens the diffusion paths for the next
-absorption. Reversible capacity settles at about 3--4 wt\%, well below the theoretical 5.5
-wt\%~\cite{bogdanovic2000}, which would shorten the driving range of the device. On safety,
-NaAlH\textsubscript{4} and its decomposition products react with air and moisture, so tank sealing
-and how the system responds to a leak are critical design points.
-
-% ============================================================
-% 7.2 Proposed engineering improvement
-% ============================================================
-\subsection{Proposed engineering improvement}\label{sec:7-2}
-
-% ============================================================
-% LaNi5Hx
-% ============================================================
-\subsubsection*{LaNi\textsubscript{5}H\textsubscript{x}}
-
-Controlled activation and particle size optimization are proposed to improve hydrogen transport
-while preserving the thermodynamic benefits of activation.
-
-Based on the Fickian model, reducing the activated particle radius from 5 to approximately 4.08
-\ensuremath{\mu}m could recover the initial diffusion-controlled absorption times despite the
-150-fold decrease in diffusivity.
-
-However, excessive fragmentation should be avoided to preserve powder-bed permeability and heat
-transfer. This strategy could be combined with effective thermal management and the utilization of
-PEM fuel cell waste heat during desorption, improving the balance between sorption kinetics, energy
-efficiency, and long-term stability.
-
-% ============================================================
-% MgH2
-% ============================================================
-\subsubsection*{MgH\textsubscript{2}}
-
-A practical improvement is to use controlled milling or ECAP to increase grain-boundary and
-dislocation density, then select the processing intensity using both kinetics and hydrogen capacity.
-In the Ni-milled samples, 25 h of milling gave lower apparent activation energies and higher
-measured hydrogen capacities than 50 h, illustrating why milling time should be
-optimized~\cite{eleskandarany2016}. A small, well-dispersed Ni-based catalyst loading can facilitate
-H\textsubscript{2} dissociation during charging and recombination during discharge. Oxygen vacancies
-in the CeO\textsubscript{2} support can anchor NiPd nanoparticles and help maintain active
-interfaces for hydrogen transfer~\cite{xu2024,li2021}. The catalyst loading should balance faster
-cycling and lower operating temperatures with usable hydrogen capacity in wt\%. Catalyst mass can
-dilute the hydrogen-storing material, and any secondary hydrides that form may store less hydrogen
-per unit mass than MgH\textsubscript{2}~\cite{yartys2019,eleskandarany2016}. A proposed modification
-can be done by a controlled grain boundary modification through ECAP and ball mill which can shorten
-hydrogen diffusion travel range. The ball mill process can also be introduced a low loading of
-catalyst component that may have oxygen vacancy to maintain active interface.
-
-% ============================================================
-% NaAlH4
-% ============================================================
-\subsubsection*{NaAlH\textsubscript{4}}
-
-We propose Ti/Fe co-doping combined with particle size control to speed up the metal-species
-transport that limits NaAlH\textsubscript{4} kinetics. With 1 mol\% each of Ti(OBu)\textsubscript{4}
-and Fe(OEt)\textsubscript{2}, co-doped sample kept average capacity over 4 wt\% over 25 cycles. When
-comparing at 140 \textdegree{}C sample with 2 mol\% each of Ti(OBu)\textsubscript{4} and
-Fe(OEt)\textsubscript{2} with 4 mol\% Ti(OBu)\textsubscript{4}, co-doped sample tool 1.25 h for
-dehydrogenation, while Ti-doped sample took 3 h~\cite{bogdanovic2000}. Smaller particle size speeds
-the reaction further, at 120 \textdegree{}C 10-20 \ensuremath{\mu}m released about 3.3 wt\%
-H\textsubscript{2}, while 50 \ensuremath{\mu}m crystals released less than 1 wt\% within 20 h.
+Ti doping introduces active surface sites and point defects, improving the reversibility of
+thermodynamically viable reactions. Practical performance is limited by slow solid-state transport
+of heavier metal species and phase separation during cycling. For energy systems, this material
+therefore requires elevated operating temperatures, microstructural refinement through co-doping and
+particle-size tuning, and integration with high-temperature fuel cells to shorten diffusion paths
+and sustain reaction reversibility.
 
 \clearpage
 
@@ -2275,8 +2265,6 @@ H\textsubscript{2}, while 50 \ensuremath{\mu}m crystals released less than 1 wt\
     \caption{JMAK model calculations and curve fitting for hydrogen desorption.}
     \label{fig:app_jmak_des}
 \end{figure}
-
-\end{landscape}
 
 \end{document}
 
