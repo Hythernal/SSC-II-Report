@@ -85,11 +85,14 @@
 
 % Tables with adjustable column widths
 \usepackage{tabularx}
+\usepackage{longtable}
+\newlength{\continuedTableWidth}
 
 % Include table cell text in Overleaf Word Count.
 %TC:group table 0 text
 %TC:group tabular 1 text
 %TC:group tabularx 2 text
+%TC:group longtable 1 text
 
 
 % ============================================================
@@ -453,17 +456,34 @@ Table~\ref{tab:crystal-comparison} summarises the three storage mechanisms: inte
 a metallic framework (LaNi\textsubscript{5}), a new ionic hydride lattice (MgH\textsubscript{2}) and
 hydrogen bound in complex anions (NaAlH\textsubscript{4})~\cite{thompson1986,bortz1999,hauback2003}.
 
-\begin{table}[H]
-  \centering
+\begingroup
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
+  \setlength{\LTcapwidth}{\linewidth}
+  \setlength{\continuedTableWidth}{\dimexpr\linewidth-6\tabcolsep\relax}
+  \begin{longtable}{@{}
+    >{\raggedright\arraybackslash}p{0.25\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.25\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.25\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.25\continuedTableWidth}
+  @{}}
   \caption{Comparison of the crystal chemistry of LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsubscript{2} and NaAlH\textsubscript{4}.}
-  \label{tab:crystal-comparison}
-  \begin{tabularx}{\linewidth}{@{}>{\hsize=1.00000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.00000\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.00000\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.00000\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
+  \label{tab:crystal-comparison} \\
   \toprule
   \textbf{Property} & \textbf{LaNi\textsubscript{5}H\textsubscript{x}} & \textbf{Mg/MgH\textsubscript{2}} & \textbf{NaAlH\textsubscript{4}} \\
   \midrule
+  \endfirsthead
+%TC:ignore
+  \toprule
+  \textbf{Property} & \textbf{LaNi\textsubscript{5}H\textsubscript{x}} & \textbf{Mg/MgH\textsubscript{2}} & \textbf{NaAlH\textsubscript{4}} \\
+  \midrule
+%TC:endignore
+  \endhead
+
+  \bottomrule
+  \endfoot
+
   Hydride type & Intermetallic & Binary metal hydride & Complex hydride \\
   Crystal structure & Hexagonal CaCu\textsubscript{5}-type host structure & Hexagonal Mg; tetragonal MgH\textsubscript{2} & Tetragonal \\
   Space group & P6/mmm for LaNi\textsubscript{5} & P6\textsubscript{3}/mmc for Mg; P4\textsubscript{2}/mnm for \ensuremath{\alpha}-MgH\textsubscript{2} & I4\textsubscript{1}/a \\
@@ -475,9 +495,8 @@ hydrogen bound in complex anions (NaAlH\textsubscript{4})~\cite{thompson1986,bor
   Theoretical hydrogen capacity & Approximately 1.4 wt\% & Approximately 7.6 wt\% & Approximately 5.6 wt\% for the first two reactions \\
   Operating conditions & ~25 \textdegree{}C, ~2 bar~\cite{schlapbach2001} & ~300 \textdegree{}C at 1 bar~\cite{nogita2015} & 1 bar at 33 \textdegree{}C (first step)~\cite{gross2002}; recharging at ~150 bar, 170 \textdegree{}C~\cite{bogdanovic1997} \\
   Main structural limitations & Lattice strain and particle cracking & Hydride blocking layer and slow transport & Phase separation and material redistribution \\
-  \bottomrule
-  \end{tabularx}
-\end{table}
+  \end{longtable}
+\endgroup
 
 Although MgH\textsubscript{2} and NaAlH\textsubscript{4} have higher hydrogen storage capacities
 than LaNi\textsubscript{5}H\textsubscript{x}, they undergo more complex structural transformations.
@@ -1663,28 +1682,40 @@ and the maximum measured hydrogen content for comparison of materials and temper
   \label{fig:mgh2-avrami}
 \end{figure}
 
-\begin{table}[H]
-  \centering
+\begingroup
   \scriptsize
   \setlength{\tabcolsep}{.26em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{JMAK Kinetics Parameter from Fitting}
-  \label{tab:mgh2-jmak}
-  \begin{tabularx}{\linewidth}{@{}
-    >{\hsize=2.20812\hsize\linewidth=\hsize\raggedright\arraybackslash}X
-    >{\hsize=1.34518\hsize\linewidth=\hsize\centering\arraybackslash}X
-    >{\hsize=0.76142\hsize\linewidth=\hsize\centering\arraybackslash}X
-    >{\hsize=0.76142\hsize\linewidth=\hsize\centering\arraybackslash}X
-    >{\hsize=0.40609\hsize\linewidth=\hsize\centering\arraybackslash}X
-    >{\hsize=0.40609\hsize\linewidth=\hsize\centering\arraybackslash}X
-    >{\hsize=0.73604\hsize\linewidth=\hsize\centering\arraybackslash}X
-    >{\hsize=0.76142\hsize\linewidth=\hsize\centering\arraybackslash}X
-    >{\hsize=1.16751\hsize\linewidth=\hsize\centering\arraybackslash}X
-    >{\hsize=1.44670\hsize\linewidth=\hsize\centering\arraybackslash}X
+  \setlength{\LTcapwidth}{\linewidth}
+  \setlength{\continuedTableWidth}{\dimexpr\linewidth-18\tabcolsep\relax}
+  \begin{longtable}{@{}
+    >{\raggedright\arraybackslash}p{0.220812\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.134518\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.076142\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.076142\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.040609\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.040609\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.073604\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.076142\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.116751\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.14467\continuedTableWidth}
   @{}}
+  \caption{JMAK Kinetics Parameter from Fitting}
+  \label{tab:mgh2-jmak} \\
   \toprule
   \textbf{Material} & \textbf{Process} & \textbf{T (C)} & \textbf{n} & \textbf{d} & \textbf{m} & \textbf{a} & \textbf{\ensuremath{\alpha} R\textsuperscript{2}} & \textbf{Maximum H wt\%} & \textbf{Time Until Maximum (min)} \\
   \midrule
+  \endfirsthead
+%TC:ignore
+  \toprule
+  \textbf{Material} & \textbf{Process} & \textbf{T (C)} & \textbf{n} & \textbf{d} & \textbf{m} & \textbf{a} & \textbf{\ensuremath{\alpha} R\textsuperscript{2}} & \textbf{Maximum H wt\%} & \textbf{Time Until Maximum (min)} \\
+  \midrule
+%TC:endignore
+  \endhead
+
+  \bottomrule
+  \endfoot
+
   MgH\textsubscript{2} & Hydrogenation & 230.00 & 1.082 & 2 & 2 & 0.082 & 0.992 & 5.70 & 52.50 \\
   MgH\textsubscript{2} & Hydrogenation & 250.00 & 0.972 & 1 & 2 & 0.472 & 0.995 & 6.41 & 49.17 \\
   MgH\textsubscript{2} & Hydrogenation & 270.00 & 0.591 & 1 & 2 & 0.091 & 0.996 & 7.04 & 41.67 \\
@@ -1703,9 +1734,8 @@ and the maximum measured hydrogen content for comparison of materials and temper
   MgH\textsubscript{2} Extrude + ECAP & Hydrogenation & 319.85 & 0.722 & 1 & 2 & 0.222 & 0.998 & 7.49 & 24.00 \\
   MgH\textsubscript{2}/NiPd/CeO\textsubscript{2} & Hydrogenation & 100.00 & 0.881 & 1 & 2 & 0.381 & 0.996 & 4.04 & 41.52 \\
   MgH\textsubscript{2}/NiPd/CeO\textsubscript{2} & Dehydrogenation & 300.00 & 1.460 & 2 & 2 & 0.460 & 0.999 & 5.67 & 6.92 \\
-  \bottomrule
-  \end{tabularx}
-\end{table}
+  \end{longtable}
+\endgroup
 
 The JMAK curves generally follow the hydrogenation and dehydrogenation data in
 Figure~\ref{fig:mgh2-jmak-fits}, with conversion-space R\textsuperscript{2} values of 0.9876--0.9996
@@ -1925,26 +1955,44 @@ On table~\ref{tab:naalh4-pct-second}, the retrieved data, 1000/T, and ln(P/P\tex
 given. The graphs were plotted as a 1000/T vs Ln (P\textsubscript{des}/P\textsubscript{0})/ Ln
 (P\textsubscript{abs}/P\textsubscript{0}), then the slopes for each graph were calculated.
 
-\begin{table}[H]
-  \centering
+\begingroup
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
+  \setlength{\LTcapwidth}{\linewidth}
+  \setlength{\continuedTableWidth}{\dimexpr\linewidth-10\tabcolsep\relax}
+  \begin{longtable}{@{}
+    >{\centering\arraybackslash}p{0.1792117\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.14337\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.1881717\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.1505383\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.1881717\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.1505383\continuedTableWidth}
+  @{}}
   \caption{Data retrieved from PCT graphs for second step and calculated values for Vant-Hoff approximation}
-  \label{tab:naalh4-pct-second}
-  \begin{tabularx}{\linewidth}{@{}>{\hsize=1.07527\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.86022\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.12903\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.90323\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.12903\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.90323\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
+  \label{tab:naalh4-pct-second} \\
   \toprule
   \textbf{Temperature (K)} & \textbf{1000/T (1/K)} & \textbf{Pressure desorption (bar)} & \textbf{Ln (P\textsubscript{des}/P\textsubscript{0})} & \textbf{Pressure absorption (bar)} & \textbf{Ln (P\textsubscript{abs}/P\textsubscript{0})} \\
   \midrule
+  \endfirsthead
+%TC:ignore
+  \toprule
+  \textbf{Temperature (K)} & \textbf{1000/T (1/K)} & \textbf{Pressure desorption (bar)} & \textbf{Ln (P\textsubscript{des}/P\textsubscript{0})} & \textbf{Pressure absorption (bar)} & \textbf{Ln (P\textsubscript{abs}/P\textsubscript{0})} \\
+  \midrule
+%TC:endignore
+  \endhead
+
+  \bottomrule
+  \endfoot
+
   423.15 & 2.36 & 3.69 & 1.31 & 5.9 & 1.77 \\
   433.15 & 2.31 & 4.71 & 1.55 & 7.56 & 2.02 \\
   443.15 & 2.26 & 9.01 & 2.20 & 10.84 & 2.38 \\
   456.15 & 2.19 & 12.6 & 2.53 & 15 & 2.71 \\
   472.15 & 2.12 & 22.1 & 3.10 & 22.93 & 3.13 \\
   517.15 & 1.93 & 64.5 & 4.17 & 63.5 & 4.15 \\
-  \bottomrule
-  \end{tabularx}
-\end{table}
+  \end{longtable}
+\endgroup
 
 \begin{figure}[H]
   \centering
@@ -1959,25 +2007,42 @@ Figure~\ref{fig:naalh4-van-t-hoff-second} shows fitted data and linear fit. \ens
 (Section~\ref{sec:2-6-5}), with P\textsubscript{0} = 1 bar, values per mol H\textsubscript{2} and R
 = 8.314 (J/mol K).
 
-\begin{table}[H]
-  \centering
+\begingroup
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
+  \setlength{\LTcapwidth}{\linewidth}
+  \setlength{\continuedTableWidth}{\dimexpr\linewidth-8\tabcolsep\relax}
+  \begin{longtable}{@{}
+    >{\raggedright\arraybackslash}p{0.252336\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.186916\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.186916\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.186916\continuedTableWidth}
+    >{\centering\arraybackslash}p{0.186916\continuedTableWidth}
+  @{}}
   \caption{Van't Hoff plots summary table for hydrogen absorption and desorption in NaAlH\textsubscript{4}}
-  \label{tab:naalh4-van-t-hoff}
-  \begin{tabularx}{\linewidth}{@{}>{\hsize=1.26168\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.93458\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.93458\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.93458\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.93458\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
+  \label{tab:naalh4-van-t-hoff} \\
   \toprule
   \textbf{Parameter} & \textbf{Desorption R1} & \textbf{Absorption R1} & \textbf{Desorption R2} & \textbf{Absorption R2} \\
   \midrule
+  \endfirsthead
+%TC:ignore
+  \toprule
+  \textbf{Parameter} & \textbf{Desorption R1} & \textbf{Absorption R1} & \textbf{Desorption R2} & \textbf{Absorption R2} \\
+  \midrule
+%TC:endignore
+  \endhead
+
+  \bottomrule
+  \endfoot
+
   R\textsuperscript{2} & 0.99797 & 0.99699 & 0.98879 & 0.99924 \\
   x-intercept & 14.87209 & 14.1497 & 17.36899 & 14.93154 \\
   Slope & -4.54428 & -4.21183 & -6.78422 & -5.57353 \\
   Enthalpy (kJ/mol H\textsubscript{2}) & 37.78 & -35.02 & 56.40 & -46.34 \\
   Entropy (J/mol H\textsubscript{2} K) & 123.65 & 117.64 & 144.41 & 124.14 \\
-  \bottomrule
-  \end{tabularx}
-\end{table}
+  \end{longtable}
+\endgroup
 
 The absorption/desorption pairs should give same enthalpies, but for both steps of the reaction
 there is a difference in enthalpy implying that irreversible energy losses and structural barriers
