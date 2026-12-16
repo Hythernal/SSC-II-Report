@@ -667,35 +667,22 @@ kinetics~\cite{park2009,gunaydin2008,pundt2006,schonfeld1994}.
 % ============================================================
 \subsection{Hydrogen Species and Migration Pathways in Hydride Materials}\label{sec:3-2}
 
-Hydrogen transport differs between intermetallic, metal and complex hydrides, with distinct
-migration mechanisms influencing their absorption and desorption behaviour.
+In LaNi\textsubscript{5}H\textsubscript{x}, hydrogen migrates by thermally activated interstitial
+jumps. Neutron scattering in the hydrogen-poor \ensuremath{\alpha}-phase distinguished long-range
+diffusion from faster, spatially restricted motion~\cite{schonfeld1994}. Different site occupancies
+and migration pathways limit extrapolation to the hydrogen-rich \ensuremath{\beta}-phase.
 
-In LaNi\textsubscript{5}H\textsubscript{x}, hydrogen migrates through thermally activated jumps
-between interstitial sites. Neutron-scattering measurements in the hydrogen-poor
-\ensuremath{\alpha}-phase identified both long-range diffusion and faster, spatially restricted
-hydrogen motion~\cite{schonfeld1994}. These observations demonstrate that rapid local jumps do not
-necessarily contribute to macroscopic transport. However, the mechanisms identified in the
-\ensuremath{\alpha}-phase cannot be directly extended to the hydrogen-rich \ensuremath{\beta}-phase,
-where site occupancies and migration pathways differ.
+In MgH\textsubscript{2}, hydride ions can move into neighbouring hydrogen vacancies. First-principles
+calculations propose charged hydrogen vacancies and divacancies as transport pathways. Their
+contribution to diffusivity depends on both defect formation energies and migration
+barriers~\cite{park2009,german2017}.
 
-In MgH\textsubscript{2}, hydride ions migrate by moving into neighbouring hydrogen vacancies.
-First-principles calculations identified charged hydrogen vacancies as possible transport defects,
-while divacancy configurations offer alternative migration pathways~\cite{park2009,german2017}.
-Their contribution to overall diffusivity depends not only on migration barriers but also on defect
-formation energies, which determine their equilibrium populations~\cite{park2009,german2017}.
-
-In NaAlH\textsubscript{4}, hydrogen release requires the redistribution of metal-containing species
-alongside hydrogen-related processes. Computational studies have proposed aluminium transport
-through AlH\textsubscript{3}-related vacancies and sodium-vacancy migration through the
-Na\textsubscript{3}AlH\textsubscript{6} intermediate as possible rate-limiting
-mechanisms~\cite{gunaydin2008,michel2014}. These predictions indicate that hydrogen release may be
-constrained by metal-species transport rather than hydrogen diffusion alone. However, neither
-mechanism has been established as universally rate-limiting, and neutron-scattering measurements
-show that local hydrogen dynamics in Na\textsubscript{3}AlH\textsubscript{6} must be distinguished
-from overall decomposition kinetics~\cite{voss2007}.
-
-These differences highlight why identifying a mobile species or energetically favourable pathway
-alone is insufficient to establish the processes controlling hydrogen absorption and desorption.
+NaAlH\textsubscript{4} decomposition also requires metal-species redistribution. Proposed
+rate-limiting pathways include aluminium transport through AlH\textsubscript{3}-related vacancies and
+sodium-vacancy migration in the Na\textsubscript{3}AlH\textsubscript{6}
+intermediate~\cite{gunaydin2008,michel2014}. The rate-limiting mechanism remains uncertain, and
+neutron scattering probes local hydrogen motion in the intermediate separately from overall
+decomposition kinetics~\cite{voss2007}.
 
 % ============================================================
 % 3.3 Influence of Defects on Hydrogen Mobility and Trapping
@@ -2207,34 +2194,21 @@ figure~\ref{fig:naalh4-kinetics} respectively.
 % ============================================================
 \subsection{Influence of Diffusion on Device Performance}\label{sec:6-3}
 
-Hydrogen release from NaAlH\textsubscript{4} works differently from previous materials, it does not
-just move through host lattice, Na and Al containing species need to travel long distances to form
-separate Na\textsubscript{3}AlH\textsubscript{6}, NaH and Al phases. From the JMAK model we can see
-that at 120-160 \textdegree{}C Avrami exponents below 1 shown in table~\ref{tab:naalh4-jmak}, which
-corresponds to diffusion-controlled growth.
+Hydrogen release from NaAlH\textsubscript{4} requires Na and Al redistribution as
+Na\textsubscript{3}AlH\textsubscript{6}, NaH, and Al phases form. Avrami exponents below 1 at 120
+and 160~\textdegree{}C are consistent with diffusion-limited growth under the model assumptions
+(Table~\ref{tab:naalh4-jmak}). For fits to a common release of 3.14~wt\% H\textsubscript{2}, the
+desorption rate constant rose roughly fourfold from 120 to 180~\textdegree{}C. The apparent
+activation energy was 35.8~kJ/mol (Table~\ref{tab:naalh4-jmak-activation}).
 
-The activation energy is calculated to be 35.8 kJ/mol and corresponds to a fourfold increase of
-desorption rate constant 120 to 180 \textdegree{}C, referring to the values from
-table~\ref{tab:naalh4-jmak-activation}. Thermodynamically, the first step already reaches 1 bar
-H\textsubscript{2} near 30 \textdegree{}C (starting H\textsubscript{2} release), meaning that the
-compound is already unstable at room temperature~\cite{bogdanovic2000}. But here kinetics also
-limits the reaction, since bulky solid Na and Al can barely move at ambient temperatures, it is
-proved by the fact that at 120 \textdegree{}C only about 3.14 wt\% H\textsubscript{2} is released.
-Now imagining real application of this material in PEM fuel cell operating at 80 \textdegree{}C,
-discharge of the tank will be too slow, showing the need to heat up the tank to more than 120
-\textdegree{}C. Hysteresis is 0.034 for the first step, corresponding to 125 J/mol Gibbs free
-energy, meaning that little energy lost during cycle, so the kinetics should be analyzed. Based on
-table~\ref{tab:naalh4-jmak} at 170 \textdegree{}C, absorption is faster than desorption (k = 0.0989
-vs k= 0.01973 at 160 \textdegree{}C, desorption). However, it needs 105 bar for the first step.
-Overall, charging the tank depends mostly on high pressure hydrogen supply and removing absorption
-heat (-35kJ/mol) rather than thermodynamics.
+The first-step equilibrium pressure reaches 1~bar near 30~\textdegree{}C~\cite{bogdanovic2000}.
+Slow desorption at the 80~\textdegree{}C operating temperature of a PEM fuel cell may require
+heating the bed above 120~\textdegree{}C. At 170~\textdegree{}C, first-step hysteresis is 0.034,
+and recharging requires about 105~bar and heat removal.
 
-Cycling makes transport harder. After cycling, the dehydrogenated material splits into separate NaH
-and Al regions about 3 \ensuremath{\mu}m in size, which lengthens the diffusion paths for the next
-absorption. Reversible capacity settles at about 3--4 wt\%, well below the theoretical 5.5
-wt\%~\cite{bogdanovic2000}, which would shorten the driving range of the device. On safety,
-NaAlH\textsubscript{4} and its decomposition products react with air and moisture, so tank sealing
-and how the system responds to a leak are critical design points.
+Cycling separates NaH and Al into regions about 3~\ensuremath{\mu}m across, lengthening diffusion
+paths. Reversible capacity settles at 3--4~wt\% (5.5~wt\% theoretical)~\cite{bogdanovic2000}.
+Reactivity with air and moisture makes tank sealing and leak management important.
 
 % ============================================================
 % 6.4 Proposed Engineering Improvement
