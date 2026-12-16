@@ -93,6 +93,9 @@
 %TC:group tabular 1 text
 %TC:group tabularx 2 text
 %TC:group longtable 1 text
+% Count the full caption once in regular tables, longtables, and figure floats.
+%TC:macro \caption [option:ignore,text]
+%TC:floatinclude \caption [option:ignore,text]
 
 
 % ============================================================
@@ -344,7 +347,8 @@ LaNi\textsubscript{5} also has a relatively low hydrogen storage capacity of app
     \includegraphics[width=\linewidth,height=.53\textheight,keepaspectratio]{Images/lanid5-interstitial-sites.png}\par
     \small (b)
   \end{minipage}
-  \caption{(a) Crystal structure of LaNi\textsubscript{5}: La in 1a, Ni in 2c and 3g. (b) Structure of LaNi\textsubscript{5}D\textsubscript{5} showing the deuterium interstitial sites. Reproduced from~\cite{joubert2021}.}
+  \caption{(a) LaNi\textsubscript{5} structure (La in 1a, Ni in 2c and 3g). (b) Deuterium interstitial
+  sites in LaNi\textsubscript{5}D\textsubscript{5}. Reproduced from~\cite{joubert2021}.}
   \label{fig:lani5-crystal}
 \end{figure}
 
@@ -393,7 +397,8 @@ moderate operating conditions.
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.65\linewidth,height=.65\textheight,keepaspectratio]{Images/magnesium-deuteride-structures.png}
-  \caption{\ensuremath{\gamma}-MgD\textsubscript{2} (left) and \ensuremath{\alpha}-MgD\textsubscript{2} (right) structures shown as MgD\textsubscript{6} octahedra. Reproduced from~\cite{bortz1999}.}
+  \caption{\ensuremath{\gamma}-MgD\textsubscript{2} (left) and \ensuremath{\alpha}-MgD\textsubscript{2}
+  (right) as MgD\textsubscript{6} octahedra. Reproduced from~\cite{bortz1999}.}
   \label{fig:mgh2-crystal}
 \end{figure}
 
@@ -451,7 +456,9 @@ hydrogen absorption and desorption behaviour~\cite{bogdanovic1997}.
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.56\linewidth,height=.65\textheight,keepaspectratio]{Images/sodium-alanate-crystal.png}
-  \caption{Crystal structure of NaAlD\textsubscript{4} showing Na atoms and isolated [AlD\textsubscript{4}]\textsuperscript{\ensuremath{-}} tetrahedra. Reproduced from~\cite{hauback2003}.}
+  \caption{NaAlD\textsubscript{4} structure with Na atoms and isolated
+  [AlD\textsubscript{4}]\textsuperscript{\ensuremath{-}} tetrahedra. Reproduced
+  from~\cite{hauback2003}.}
   \label{fig:naalh4-crystal}
 \end{figure}
 
@@ -476,7 +483,8 @@ hydrogen bound in complex anions (NaAlH\textsubscript{4})~\cite{thompson1986,bor
     >{\centering\arraybackslash}p{0.25\continuedTableWidth}
     >{\centering\arraybackslash}p{0.25\continuedTableWidth}
   @{}}
-  \caption{Comparison of the crystal chemistry of LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsubscript{2} and NaAlH\textsubscript{4}.}
+  \caption{Crystal chemistry of LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsubscript{2} and
+  NaAlH\textsubscript{4}.}
   \label{tab:crystal-comparison} \\
   \toprule
   \textbf{Property} & \textbf{LaNi\textsubscript{5}H\textsubscript{x}} & \textbf{Mg/MgH\textsubscript{2}} & \textbf{NaAlH\textsubscript{4}} \\
@@ -721,14 +729,18 @@ performance.
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.60\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-residual-hydrogen.png}
-  \caption{Temperature-programmed desorption spectrum showing residual hydrogen release from LaNi\textsubscript{5} following the first hydrogen absorption--desorption cycle. The principal release peak occurs near 530 K, with an additional broader release region around 700 K. Reproduced from Sakaki et al.~\cite{sakaki2002}.}
+  \caption{Temperature-programmed desorption of residual hydrogen from LaNi\textsubscript{5} after one
+  absorption--desorption cycle. The main peak is near 530 K, with broader release around 700 K.
+  Reproduced from Sakaki et al.~\cite{sakaki2002}.}
   \label{fig:lani5-residual-hydrogen}
 \end{figure}
 
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.84\linewidth,height=.65\textheight,keepaspectratio]{Images/mg-hydride-propagation.png}
-  \caption{Time-resolved nanoscale images showing the formation and propagation of MgH\textsubscript{2} (red) within a magnesium thin film (blue) during hydrogen exposure. Grain boundaries are indicated by black lines. Karst et al.~\cite{karst2020}.}
+  \caption{Time-resolved nanoscale images of MgH\textsubscript{2} (red) forming and propagating in a Mg
+  thin film (blue) during hydrogen exposure. Black lines mark grain boundaries. Karst et
+  al.~\cite{karst2020}.}
   \label{fig:mgh2-propagation}
 \end{figure}
 
@@ -1159,7 +1171,8 @@ The mean logarithmic hysteresis index also decreased from 0.543 to 0.269
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-pct-hysteresis.png}
-  \caption{(a) PCT isotherms from Millet et al.~\cite{millet2008} and (b) calculated pressure hysteresis of LaNi\textsubscript{5}H\textsubscript{x} for the first and tenth cycles at 298 K.}
+  \caption{(a) PCT isotherms from Millet et al.~\cite{millet2008}. (b) Calculated
+  LaNi\textsubscript{5}H\textsubscript{x} pressure hysteresis for cycles 1 and 10 at 298 K.}
   \label{fig:lani5-pct-hysteresis}
 \end{figure}
 
@@ -1193,7 +1206,8 @@ hydrogen storage.
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.92\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-van-t-hoff.png}
-  \caption{(a) PCT isotherms from Luo et al.~\cite{luo2013} adapted and (b) calculated van't Hoff plots for hydrogen absorption and desorption in LaNi\textsubscript{5}.}
+  \caption{(a) PCT isotherms adapted from Luo et al.~\cite{luo2013}. (b) Calculated van't Hoff plots
+  for hydrogen absorption and desorption in LaNi\textsubscript{5}.}
   \label{fig:lani5-van-t-hoff}
 \end{figure}
 
@@ -1202,7 +1216,7 @@ hydrogen storage.
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Thermodynamic parameters obtained from van't Hoff analysis.}
+  \caption{Van't Hoff thermodynamic parameters.}
   \label{tab:lani5-van-t-hoff}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=1.00000\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.00000\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.00000\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.00000\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.00000\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -1270,7 +1284,8 @@ to unity for both absorption and desorption.
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-sorption-curves.png}
-  \caption{Experimental hydrogen (a) absorption and (b) desorption curves from Borzone et al.~\cite{borzone2014} and corresponding normalized curves (c, d) for the first, tenth, and thousandth cycles.}
+  \caption{Hydrogen (a) absorption and (b) desorption data from Borzone et al.~\cite{borzone2014}, with
+  (c, d) normalized curves for cycles 1, 10, and 1000.}
   \label{fig:lani5-sorption}
 \end{figure}
 
@@ -1282,7 +1297,8 @@ conversion values to avoid endpoint singularities.
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-linearized-jmak.png}
-  \caption{Linearized JMAK plots for hydrogen (a) absorption and (b) desorption for the first, tenth, and thousandth cycles.}
+  \caption{Linearized JMAK plots for hydrogen (a) absorption and (b) desorption in cycles 1, 10, and
+  1000.}
   \label{fig:lani5-linearized-jmak}
 \end{figure}
 
@@ -1302,7 +1318,8 @@ Figure~\ref{fig:lani5-jmak-fits}.
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-jmak-fits.png}
-  \caption{Experimental data and JMAK fits for hydrogen absorption (a--c) and desorption (d--f) during the 1st, 10th, and 1000th cycles of LaNi\textsubscript{5}H\textsubscript{x}.}
+  \caption{Hydrogen absorption (a--c) and desorption (d--f) data and JMAK fits for
+  LaNi\textsubscript{5}H\textsubscript{x} cycles 1, 10, and 1000.}
   \label{fig:lani5-jmak-fits}
 \end{figure}
 
@@ -1319,7 +1336,7 @@ The parameters obtained the JMAK model are presented in the Table~\ref{tab:lani5
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Fitted JMAK kinetic parameters for hydrogen absorption and desorption.}
+  \caption{Fitted JMAK parameters for hydrogen absorption and desorption.}
   \label{tab:lani5-jmak}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=1.37387\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.83333\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.83333\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.12613\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.83333\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -1358,7 +1375,8 @@ hydrogen composition of H/M \ensuremath{\approx} 1 and a temperature of 298 K
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.80\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-diffusivity.png}
-  \caption{Effective hydrogen diffusion coefficient as a function of hydrogen content during the first and tenth hydrogenation cycles. Source: Millet et al.~\cite{millet2008}.}
+  \caption{Effective hydrogen diffusivity versus hydrogen content for hydrogenation cycles 1 and 10.
+  Millet et al.~\cite{millet2008}.}
   \label{fig:lani5-diffusivity}
 \end{figure}
 
@@ -1388,7 +1406,7 @@ Table~\ref{tab:lani5-fickian-inputs}.
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Parameters used in the Fickian diffusion model.}
+  \caption{Fickian diffusion model inputs.}
   \label{tab:lani5-fickian-inputs}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=1.20896\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.89552\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.89552\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -1406,7 +1424,8 @@ The diffusion coefficients obtained are as follows:
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.63\linewidth,height=.65\textheight,keepaspectratio]{Images/lani5-diffusivity-temperature.png}
-  \caption{Calculated temperature dependence of the effective hydrogen diffusivity during absorption and desorption for the first and tenth cycles.}
+  \caption{Calculated temperature dependence of effective hydrogen diffusivity during absorption and
+  desorption in cycles 1 and 10.}
   \label{fig:lani5-diffusivity-temperature}
 \end{figure}
 
@@ -1426,7 +1445,8 @@ first and tenth cycles.
     \includegraphics[width=\linewidth,height=.53\textheight,keepaspectratio]{Images/lani5-fickian-desorption.png}\par
     \small (b)
   \end{minipage}
-  \caption{Simulated Fickian hydrogen (a) absorption and (b) desorption curves for the first and tenth cycles at 316 K.}
+  \caption{Fickian simulations of hydrogen (a) absorption and (b) desorption in cycles 1 and 10 at 316
+  K.}
   \label{fig:lani5-fickian}
 \end{figure}
 
@@ -1450,7 +1470,7 @@ calculated with respect to the JMAK values (Table~\ref{tab:lani5-characteristic-
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Comparison of characteristic hydrogen sorption times obtained from Fickian and JMAK models.}
+  \caption{Characteristic hydrogen sorption times from Fickian and JMAK models.}
   \label{tab:lani5-characteristic-times}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=1.24429\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.67487\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.87522\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.95958\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.95958\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.28647\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -1589,7 +1609,7 @@ table~\ref{tab:mgh2-van-t-hoff}
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Thermodynamics Parameter from Van't Hoff Fitting}
+  \caption{Van't Hoff thermodynamic parameters}
   \label{tab:mgh2-van-t-hoff}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=1.42096\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.02131\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.88810\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.92362\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.74600\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -1640,7 +1660,7 @@ The PCT data for absorption and desorption are use to distiguish the material pe
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.75\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-pct-hysteresis.png}
-  \caption{PCT Hysteresis in Various Material}
+  \caption{PCT hysteresis by material}
   \label{fig:mgh2-hysteresis}
 \end{figure}
 
@@ -1676,14 +1696,14 @@ and the maximum measured hydrogen content for comparison of materials and temper
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-jmak-fits.png}
-  \caption{Kinetics JMAK Fitting (a) Hydrogenation (b) Dehydrogenation}
+  \caption{JMAK fits (a) hydrogenation (b) dehydrogenation}
   \label{fig:mgh2-jmak-fits}
 \end{figure}
 
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-avrami-fits.png}
-  \caption{JMAK n Fitting (a) Hydrogenation (b) Dehydrogenation}
+  \caption{JMAK \(n\) fits (a) hydrogenation (b) dehydrogenation}
   \label{fig:mgh2-avrami}
 \end{figure}
 
@@ -1705,7 +1725,7 @@ and the maximum measured hydrogen content for comparison of materials and temper
     >{\centering\arraybackslash}p{0.116751\continuedTableWidth}
     >{\centering\arraybackslash}p{0.14467\continuedTableWidth}
   @{}}
-  \caption{JMAK Kinetics Parameter from Fitting}
+  \caption{Fitted JMAK kinetic parameters}
   \label{tab:mgh2-jmak} \\
   \toprule
   \textbf{Material} & \textbf{Process} & \textbf{T (C)} & \textbf{n} & \textbf{d} & \textbf{m} & \textbf{a} & \textbf{\ensuremath{\alpha} R\textsuperscript{2}} & \textbf{Maximum H wt\%} & \textbf{Time Until Maximum (min)} \\
@@ -1783,7 +1803,7 @@ inverse absolute temperature by grouping JMAK rate constants of material, proces
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Apparent activation energies from the Arrhenius fits}
+  \caption{Apparent activation energies from Arrhenius fits}
   \label{tab:mgh2-activation-energy}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=1.39388\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.98921\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.89928\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.94424\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.77338\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -1901,7 +1921,9 @@ Figure~\ref{fig:naalh4-pct}~\cite{bogdanovic2000}.
     \includegraphics[width=\linewidth,height=.53\textheight,keepaspectratio]{Images/naalh4-pct-second-step.png}\par
     \small (b)
   \end{minipage}
-  \caption{(a) Pressure-composition isotherms for Ti-doped NaAlH\textsubscript{4} at different temperatures (b) cropped Pressure-composition isotherms for Ti-doped NaAlH\textsubscript{4} at different temperatures for the second step of the reaction. Reproduced from Bogdanović et al.~\cite{bogdanovic2000}.}
+  \caption{Pressure--composition isotherms for Ti-doped NaAlH\textsubscript{4} at different
+  temperatures. (a) Full curves. (b) Second-step detail. Reproduced from Bogdanović et
+  al.~\cite{bogdanovic2000}.}
   \label{fig:naalh4-pct}
 \end{figure}
 
@@ -1919,7 +1941,7 @@ table~\ref{tab:naalh4-pct-first}
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/naalh4-van-t-hoff-first-step.png}
-  \caption{linear fit for Van t' Hoff approximation for the first step of reaction, (a) all data points, (b) 199 \textdegree{}C excluded}
+  \caption{First-step van't Hoff fits (a) all points, (b) excluding 199~\textdegree{}C}
   \label{fig:naalh4-van-t-hoff-first}
 \end{figure}
 
@@ -1928,7 +1950,7 @@ table~\ref{tab:naalh4-pct-first}
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Data retrieved from PCT graphs for first step and calculated values for Vant-Hoff approximation}
+  \caption{First-step PCT data and derived van't Hoff values}
   \label{tab:naalh4-pct-first}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=1.07527\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.86022\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.12903\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.90323\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.12903\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.90323\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -1973,7 +1995,7 @@ given. The graphs were plotted as a 1000/T vs Ln (P\textsubscript{des}/P\textsub
     >{\centering\arraybackslash}p{0.1881717\continuedTableWidth}
     >{\centering\arraybackslash}p{0.1505383\continuedTableWidth}
   @{}}
-  \caption{Data retrieved from PCT graphs for second step and calculated values for Vant-Hoff approximation}
+  \caption{Second-step PCT data and derived van't Hoff values}
   \label{tab:naalh4-pct-second} \\
   \toprule
   \textbf{Temperature (K)} & \textbf{1000/T (1/K)} & \textbf{Pressure desorption (bar)} & \textbf{Ln (P\textsubscript{des}/P\textsubscript{0})} & \textbf{Pressure absorption (bar)} & \textbf{Ln (P\textsubscript{abs}/P\textsubscript{0})} \\
@@ -2024,7 +2046,7 @@ Figure~\ref{fig:naalh4-van-t-hoff-second} shows fitted data and linear fit. \ens
     >{\centering\arraybackslash}p{0.186916\continuedTableWidth}
     >{\centering\arraybackslash}p{0.186916\continuedTableWidth}
   @{}}
-  \caption{Van't Hoff plots summary table for hydrogen absorption and desorption in NaAlH\textsubscript{4}}
+  \caption{Van't Hoff fit summary for hydrogen absorption and desorption in NaAlH\textsubscript{4}}
   \label{tab:naalh4-van-t-hoff} \\
   \toprule
   \textbf{Parameter} & \textbf{Desorption R1} & \textbf{Absorption R1} & \textbf{Desorption R2} & \textbf{Absorption R2} \\
@@ -2076,7 +2098,7 @@ energy calculation. Summary for different hydrogen content at 443.15 K is given 
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Hysteresis method summary for Reaction~\eqref{rxn:1}}
+  \caption{Hysteresis calculations for Reaction~\eqref{rxn:1}}
   \label{tab:naalh4-hysteresis-first}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=0.95009\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.03270\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.03270\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.90878\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.88812\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.18761\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -2095,7 +2117,7 @@ energy calculation. Summary for different hydrogen content at 443.15 K is given 
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Hysteresis method summary for Reaction~\eqref{rxn:2}}
+  \caption{Hysteresis calculations for Reaction~\eqref{rxn:2}}
   \label{tab:naalh4-hysteresis-second}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=0.95009\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.03270\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.03270\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.90878\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.88812\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.18761\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -2142,7 +2164,7 @@ R\textsuperscript{2}, and (SSE). The accuracy of found parameters is found by SS
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Nonlinear approximation of K and n for desorption and absorption in NaAlH\textsubscript{4}.}
+  \caption{Nonlinear fits of \(K\) and \(n\) for NaAlH\textsubscript{4} desorption and absorption.}
   \label{tab:naalh4-jmak}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=0.98936\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.01064\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.06383\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.92553\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.81915\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.19149\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -2168,7 +2190,8 @@ figure~\ref{fig:naalh4-kinetics} respectively.
   \small
   \setlength{\tabcolsep}{.26em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Nonlinear approximation of K and n at different temperatures for desorption in NaAlH\textsubscript{4}.}
+  \caption{Nonlinear fits of \(K\) and \(n\) for NaAlH\textsubscript{4} desorption at different
+  temperatures.}
   \label{tab:naalh4-jmak-activation}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=0.98042\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.05422\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.05422\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.91717\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.81175\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.18072\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.00151\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -2184,7 +2207,8 @@ figure~\ref{fig:naalh4-kinetics} respectively.
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/naalh4-kinetics.png}
-  \caption{(a) Nonlinear fits at different temperatures for desorption in NaAlH\textsubscript{4} (b) Arrhenius Plot for full range and step 1 of the reaction.}
+  \caption{(a) Nonlinear NaAlH\textsubscript{4} desorption fits at different temperatures. (b)
+  Arrhenius plots for the full range and step 1.}
   \label{fig:naalh4-kinetics}
 \end{figure}
 
@@ -2246,7 +2270,7 @@ H\textsubscript{2}, while 50 \ensuremath{\mu}m crystals released less than 1 wt\
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Comparison of hydrogen storage materials.}
+  \caption{Hydrogen storage material comparison.}
   \label{tab:material-comparison}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=1.6\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.74074\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.74074\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.74074\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -2277,41 +2301,23 @@ MgH), which may usefull for EV applications. Additionally, the lower pressure hy
 % ============================================================
 \section{Conclusion}\label{sec:8}
 
-This study examined how structural defects influence the thermodynamics and kinetics of hydrogen
-absorption and desorption in LaNi\textsubscript{5}H\textsubscript{x}, MgH\textsubscript{2}, and
-NaAlH\textsubscript{4}. These effects have implications for the use of these materials in
-solid-state hydrogen storage for energy systems, which can be concluded as below.
+Structural defects influence the thermodynamics and kinetics of hydrogen storage differently in each hydride.
 
 \begin{itemize}
-  \item In LaNi\textsubscript{5}H\textsubscript{X}, cycling-induced microstructural
-  changes have both beneficial and detrimental effects on hydrogen storage
-  performance. Activation reduces pressure hysteresis by 57.7\%, potentially
-  improving energy efficiency. Although hydrogen diffusivity decreases with cycling,
-  particle fragmentation partially compensates for this reduction by shortening
-  diffusion paths. Desorption kinetics remain relatively stable, favoring hydrogen
-  delivery to PEM fuel cells, whereas long-term capacity loss may compromise device
-  lifetime. Therefore, controlled activation, particle size optimization, and
-  effective thermal management are essential for low-temperature stationary hydrogen
-  storage. However, the individual contribution of dislocations cannot be isolated
-  from other cycling-induced microstructural changes.
+  \item In LaNi\textsubscript{5}H\textsubscript{x}, activation reduced pressure hysteresis by 57.7\%.
+  Fragmentation shortened diffusion paths and partly offset lower diffusivity. Relatively stable
+  desorption favors stationary PEM fuel cells, though capacity loss could limit lifetime. Controlled activation,
+  particle sizing, and thermal management can help. The individual effect of dislocations remains
+  unresolved.
 
-  \item MgH\textsubscript{2} grain refinement can accelerate hydrogen absorption and
-  desorption by shortening diffusion distances and creating faster transport paths
-  along grain boundaries and dislocations. Controlled grain refinement can be done
-  with ECAP and ball milling although the process should be optimized as it can
-  cold-welds particles into larger clumps while the grain are getting finer. Combined
-  with additional catalyst that may have vacancy, could shorten charging and
-  discharging times and support hydrogen delivery at lower temperatures. This
-  approach must balance faster cycling with reversible hydrogen capacity, since
-  added catalyst mass can reduce the amount of hydrogen stored per unit mass.
+  \item In MgH\textsubscript{2}, grain refinement shortens diffusion paths, while grain boundaries
+  and dislocations can speed hydrogen transport. ECAP and milling conditions should limit agglomeration.
+  Vacancy-bearing catalysts may accelerate cycling and allow hydrogen delivery at lower
+  temperatures, though catalyst mass can reduce gravimetric capacity.
 
-  \item NaAlH\textsubscript{4} Ti doping introduces active surface sites and point
-  defects, improving the reversibility of thermodynamically viable reactions.
-  Practical performance is limited by slow solid-state transport of heavier metal
-  species and phase separation during cycling. For energy systems, this material
-  therefore requires elevated operating temperatures, microstructural refinement
-  through co-doping and particle-size tuning, and integration with high-temperature
-  fuel cells to shorten diffusion paths and sustain reaction reversibility.
+  \item In NaAlH\textsubscript{4}, Ti doping improves reversibility by introducing active sites and
+  point defects. Slow Na and Al transport and phase separation still limit kinetics. Co-doping can improve transport, and smaller particles shorten diffusion paths. The operating
+  temperature favors integration with high-temperature fuel cells.
 \end{itemize}
 
 \clearpage
@@ -2425,7 +2431,7 @@ This report was prepared collaboratively, with each participant’s individual c
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth,height=0.7\textheight,keepaspectratio]{Images/JMAK LiNa5_abs.png}
-    \caption{JMAK model calculations and curve fitting for hydrogen absorption.}
+    \caption{JMAK calculations and fits for hydrogen absorption.}
     \label{fig:app_jmak_abs}
 \end{figure}
 
@@ -2435,7 +2441,7 @@ This report was prepared collaboratively, with each participant’s individual c
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth,height=0.7\textheight,keepaspectratio]{Images/JMAK LiNa5_des.png}
-    \caption{JMAK model calculations and curve fitting for hydrogen desorption.}
+    \caption{JMAK calculations and fits for hydrogen desorption.}
     \label{fig:app_jmak_des}
 \end{figure}
 
@@ -2448,8 +2454,8 @@ This report was prepared collaboratively, with each participant’s individual c
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth,height=0.2\textheight,keepaspectratio]{Images/mgh2-p13-hysteresis.png}
-    \caption{P13 pressure hysteresis calculation for Ni-milled MgH\textsubscript{2}
-    at 325~\textdegree{}C and hydrogen contents of 1, 3, and 5~wt\%.}
+    \caption{P13 pressure hysteresis for Ni-milled MgH\textsubscript{2} at 325~\textdegree{}C and 1, 3,
+    and 5~wt\% hydrogen.}
     \label{fig:app-mgh2-hysteresis}
 \end{figure}
 
@@ -2471,8 +2477,8 @@ This report was prepared collaboratively, with each participant’s individual c
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{Images/mgh2-p13-jmak-abs.png}
-    \caption{P13 JMAK calculations for hydrogen absorption at 275~\textdegree{}C
-    after 25 and 50~h of reactive ball milling with Ni.}
+    \caption{P13 hydrogen absorption JMAK calculations at 275~\textdegree{}C after 25 and 50~h of
+    reactive ball milling with Ni.}
     \label{fig:app-mgh2-jmak-abs}
 \end{figure}
 
@@ -2482,8 +2488,8 @@ This report was prepared collaboratively, with each participant’s individual c
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{Images/mgh2-p13-jmak-des.png}
-    \caption{P13 JMAK calculations for hydrogen desorption at 275~\textdegree{}C
-    after 25 and 50~h of reactive ball milling with Ni.}
+    \caption{P13 hydrogen desorption JMAK calculations at 275~\textdegree{}C after 25 and 50~h of
+    reactive ball milling with Ni.}
     \label{fig:app-mgh2-jmak-des}
 \end{figure}
 
@@ -2503,9 +2509,8 @@ The \href{https://drive.google.com/file/d/189BGIe51SwHOvGJplKvaQPiQ7IeRQGSz/view
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth,height=0.46\textheight,keepaspectratio]{Images/naalh4-appendix-hysteresis.png}
-    \caption{Pressure hysteresis calculations for both reaction steps of Ti-doped
-    NaAlH\textsubscript{4} at 443.15~K. The hysteresis factor is
-    \(H=\ln(P_{\mathrm{abs}}/P_{\mathrm{des}})\), and \(\Delta G=RTH\).}
+    \caption{Pressure hysteresis for both Ti-doped NaAlH\textsubscript{4} reaction steps at 443.15~K,
+    with \(H=\ln(P_{\mathrm{abs}}/P_{\mathrm{des}})\) and \(\Delta G=RTH\).}
     \label{fig:app-naalh4-hysteresis}
 \end{figure}
 
@@ -2515,9 +2520,8 @@ The \href{https://drive.google.com/file/d/189BGIe51SwHOvGJplKvaQPiQ7IeRQGSz/view
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{Images/naalh4-appendix-vant-hoff.png}
-    \caption{Digitised plateau pressures, logarithmic pressure ratios, and van't Hoff
-    fit parameters for the two reaction steps of Ti-doped NaAlH\textsubscript{4}.
-    The first-step fits exclude the 199~\textdegree{}C data point.}
+    \caption{Digitised plateau pressures, log pressure ratios, and van't Hoff fit parameters for both
+    Ti-doped NaAlH\textsubscript{4} reaction steps. First-step fits exclude 199~\textdegree{}C.}
     \label{fig:app-naalh4-vant-hoff}
 \end{figure}
 
@@ -2533,12 +2537,10 @@ The \href{https://drive.google.com/file/d/189BGIe51SwHOvGJplKvaQPiQ7IeRQGSz/view
     \includegraphics[width=0.48\linewidth,height=0.30\textheight,keepaspectratio]{Images/naalh4-appendix-jmak-120.png}
     \hfill
     \includegraphics[width=0.48\linewidth,height=0.30\textheight,keepaspectratio]{Images/naalh4-appendix-jmak-180.png}
-    \caption{Nonlinear JMAK fits for NaAlH\textsubscript{4} with
-    2~mol\% Ti(OBu)\textsubscript{4}. The upper panels show absorption at
-    170~\textdegree{}C and desorption at 160~\textdegree{}C. The lower panels
-    show desorption at 120~\textdegree{}C (left) and 180~\textdegree{}C (right).
-    Figure~\ref{fig:naalh4-kinetics} compares the Arrhenius fits for the full
-    desorption curves and the first reaction step.}
+    \caption{Nonlinear JMAK fits for NaAlH\textsubscript{4} with 2~mol\% Ti(OBu)\textsubscript{4}. Upper panels
+    show absorption (170~\textdegree{}C) and desorption (160~\textdegree{}C). Lower panels show
+    desorption at 120~\textdegree{}C (left) and 180~\textdegree{}C (right).
+    Figure~\ref{fig:naalh4-kinetics} shows Arrhenius fits for full desorption and step 1.}
     \label{fig:app-naalh4-jmak}
 \end{figure}
 
