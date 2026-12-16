@@ -238,14 +238,22 @@ storage systems.
 
 \clearpage
 
+\begingroup
+%TC:ignore
+\titleformat{name=\section,numberless}
+  {\normalfont\Large\bfseries\centering}{}{0pt}{}
+%TC:endignore
+\renewcommand{\contentsname}{Table of Contents}
 \tableofcontents
 
-\pagenumbering{arabic}
-\setcounter{page}{1}
-\pagestyle{plain}
-\hypersetup{pageanchor=true}
+\clearpage
+\listoffigures
 
 \clearpage
+\listoftables
+
+\clearpage
+\endgroup
 
 \pagenumbering{arabic}
 \setcounter{page}{1}
