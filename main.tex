@@ -1734,12 +1734,13 @@ and the maximum measured hydrogen content for comparison of materials and temper
   \end{longtable}
 \endgroup
 
-The JMAK curves generally follow the hydrogenation and dehydrogenation data in
-Figure~\ref{fig:mgh2-jmak-fits}, with conversion-space R\textsuperscript{2} values of 0.9876--0.9996
-for the fits reported in Table~\ref{tab:mgh2-jmak}. The model captures both the rapid initial uptake
-followed by a gradual approach to the plateau and the shape seen in several dehydrogenation curves. Some curves, such as pure MgH\textsubscript{2} hydrogenation at 230 \textdegree{}C, show
-visible deviations at intermediate conversion. The fits describe the overall kinetics, while
-physical interpretation of n depends on the assumptions about nucleation and growth~\cite{pang2016}.
+Overall, the JMAK curves are similar to the hydrogenation and dehydrogenation curves shown in
+Figure~\ref{fig:mgh2-jmak-fits}. According to Table~\ref{tab:mgh2-jmak}, the R\textsuperscript{2}
+values for the fits are 0.9876 to 0.9996 in terms of conversion. The curves illustrate that the
+initial hydrogenation is fast before slowly approaching the plateau, similar to many dehydrogenation
+curves. At specific conversion, some curves clearly do not match, such as at 230~\textdegree{}C for
+pure MgH\textsubscript{2} hydrogenation. While the fits represent the overall kinetics, the physical
+meaning of \(n\) is based on the assumptions of nucleation and growth~\cite{pang2016}.
 
 The fits in Table~\ref{tab:mgh2-jmak} assume diffusion-controlled growth
 (\(m = 2\)). For pure MgH\textsubscript{2}, the fits indicate a shift from
@@ -1752,26 +1753,22 @@ during hydrogenation. For MgH\textsubscript{2}/NiPd/CeO\textsubscript{2},
 the fitted growth is one-dimensional during hydrogenation and
 two-dimensional during dehydrogenation. 
 
-All fitted nucleation inhibitation
-fall within the range of (\(0 < a < 1\)). The near-zero values
-for MgH\textsubscript{2}/CaTiO\textsubscript{3} can indicate nucleation
-is close to site saturation. ECAP treatment may changes \(a\) in opposite
-directions at the two temperatures, although with one-dimensional growth for both
-cases. Grain boundaries, dislocations, and catalyst interfaces can change
-where nuclei is form and how hydrogen diffuses. This explain the
-differences between pure and modified
-materials~\cite{xu2024,eleskandarany2016,saini2025,mahmoudi2026}.
-The inferred growth geometry and nucleation behavior will depend on
-assumed growth mechanism~\cite{pang2016}.
+The fitted nucleation inhibition parameter \(a\) is between 0 and 1. Near zero for
+MgH\textsubscript{2}/CaTiO\textsubscript{3} suggests that nucleation may be near saturation. At both
+temperatures, ECAP may shift \(a\) in opposite directions, even though both grow in one dimension.
+Nucleation and hydrogen diffusion may both be altered by grain boundaries, dislocations, and catalyst
+interfaces, which accounts for the variation between pure and
+modified~\cite{xu2024,eleskandarany2016,saini2025,mahmoudi2026}. Based on the growth mechanism
+assumed, inferred nucleation and growth shape will be determined~\cite{pang2016}.
 
-The apparent activation energy Ea was obtained using the Arrhenius equation in
-Equation~\eqref{eq:rate-arrhenius}. The JMAK rate constants were grouped by material, treatment, and
-reaction direction, and ln(k) was fitted against reciprocal absolute temperature, as per
-Equation~\eqref{eq:rate-arrhenius-linear}. The slope was used to calculate Ea from
-Equation~\eqref{eq:activation-energy}, and the intercept gave the pre-exponential factor. One pure
-MgH\textsubscript{2} benchmark and both Ni-milled series used two temperatures per reaction
-direction, therefore their slopes are two-point estimates, and the displayed R\textsuperscript{2} =
-1.0000 gives no check of linearity.
+Using the Arrhenius equation (Eq.~\ref{eq:rate-arrhenius}), the apparent activation energy \(E_a\) was
+determined. Based on Equation~\eqref{eq:rate-arrhenius-linear}, \(\ln(k)\) was plotted versus the
+inverse absolute temperature by grouping JMAK rate constants by material, treatment, and reaction
+direction. \(E_a\) was determined using the slope according to Equation~\eqref{eq:activation-energy},
+while the intercept indicated the pre-exponential factor. Due to the fact that one pure
+MgH\textsubscript{2} sample and both Ni-milled samples were each tested at two temperatures per
+reaction direction, the slopes are two-point estimates and the reported R\textsuperscript{2} = 1.0000
+does not allow for verifying linearity.
 
 \begin{figure}[H]
   \centering
@@ -1829,29 +1826,41 @@ nucleation~\cite{li2021}.
 % ============================================================
 \subsection{Influence of Diffusion on Device Performance}\label{sec:5-3}
 
-From the plotted data, the modified samples generally absorbed and
-released hydrogen faster than pure MgH\textsubscript{2}
-(Figure~\ref{fig:mgh2-jmak-fits}). Several modified samples had Avrami exponents
-close to those of pure MgH\textsubscript{2}, shows that faster conversion can
-occur with a similar curve shape. Interpreting the Avrami exponent for the
-the rate-limiting step requires to consider the nucleation and growth mechanisms
-assumed in the JMAK model~\cite{pang2016}. The modified samples had lower
-apparent activation energies for hydrogenation, though the dehydrogenation results
-varied with treatment (Table~\ref{tab:mgh2-activation-energy}). Grain refinement
-can shorten hydrogen diffusion distances, and grain boundaries and dislocations
-can provide faster transport paths, although excessive milling can offset this benefit when defects bind hydrogen strongly enough to trap it temporarily which slows net diffusion~\cite{mahmoudi2026,li2021}. Adding a catalyst such as NiPd/CeO\textsubscript{2} catalyst can aid hydrogen transport through Mg\textsubscript{6}Ni and Mg\textsubscript{6}Pd
-phases as active sites that form in situ to provide pathways for hydrogen
-atoms~\cite{xu2024}. These changes could shorten hydrogenation
-and dehydrogenation, while support hydrogen delivery at lower temperatures.
+From the plotted data, the modified samples generally absorbed and released hydrogen faster than pure
+MgH\textsubscript{2} (Figure~\ref{fig:mgh2-jmak-fits}). Several modified samples had Avrami exponents
+close to those of pure MgH\textsubscript{2}, shows that faster conversion can occur with a similar
+curve shape. Interpreting the Avrami exponent for the the rate-limiting step requires to consider the
+nucleation and growth mechanisms assumed in the JMAK model~\cite{pang2016}. Overall, the modified
+samples showed reduced apparent activation energy during hydrogenation. However, during
+dehydrogenation, the effect varied depending on the modification
+(Table~\ref{tab:mgh2-activation-energy}). Grain refinement may reduce the distance that hydrogen
+travels, and both grain boundaries and dislocations can offer faster pathways for movement.
+Over-milling could have a counter-effect by causing hydrogen to be trapped at these defects due to
+strong bonding~\cite{mahmoudi2026,li2021}. By incorporating a catalyst like NiPd/CeO\textsubscript{2}
+catalyst, hydrogen could be further moved through the Mg\textsubscript{6}Ni and Mg\textsubscript{6}Pd
+active sites that are created in situ to improve hydrogen atom movement~\cite{xu2024}. These
+modifications could reduce both hydrogenation and dehydrogenation times and allow for hydrogen
+delivery at lower temperatures.
 
 % ============================================================
 % 5.4 Proposed Engineering Improvement
 % ============================================================
 \subsection{Proposed Engineering Improvement}\label{sec:5-4}
 
-A practical improvement is to use controlled milling or ECAP to increase grain-boundary and
-dislocation density, then select the processing intensity using both kinetics and hydrogen capacity. In the Ni-milled samples, 25 h of milling gave lower apparent activation energies and higher measured hydrogen capacities than 50 h, illustrating why milling time should be
-optimized~\cite{eleskandarany2016}. A small, well-dispersed Ni-based catalyst loading can facilitate H\textsubscript{2} dissociation during charging and recombination during discharge. Oxygen vacancies in the CeO\textsubscript{2} support can anchor NiPd nanoparticles and help maintain active interfaces for hydrogen transfer~\cite{xu2024,li2021}. The catalyst loading should balance faster cycling and lower operating temperatures with usable hydrogen capacity in wt\%. Catalyst mass can dilute the hydrogen-storing material, and any secondary hydrides that form may store less hydrogen per unit mass than MgH\textsubscript{2}~\cite{yartys2019,eleskandarany2016}. A proposed modification can be done by a controlled grain boundary modification through ECAP and ball mill which can shorten hydrogen diffusion travel range. The ball mill process can also be introduced a low loading of catalyst component that may have oxygen vacancy to maintain active interface.
+A practical improvement would be to use either ball milling or ECAP to control the grain and
+dislocation density, with determined amount of processing needed according to hydrogen capacity and
+kinetics. In the Ni-milled samples, 25 h of milling resulted in a lower apparent activation energy and
+higher hydrogen capacity compared to 50 h, demonstrating requirement of grain refinement
+optimization~\cite{eleskandarany2016}. A well-dispersed catalyst can help both with the dissociation
+of H\textsubscript{2} during charging and with its recombination during discharge. With the oxygen
+vacancies in the CeO\textsubscript{2} support, NiPd can stabilized as active interfaces for hydrogen
+transport~\cite{xu2024,li2021}. Determining the appropriate amount of catalyst should consider the
+weigth needed for usable hydrogen capacity in wt\% against the desire for lower operating temperatures
+and faster cycling, as dilution of the hydrogen-storing material by catalyst with former hydrides
+might hold less hydrogen~\cite{yartys2019,eleskandarany2016}. A suggested improvement would be to
+modify the grain boundary with either ECAP or milling to hydrogen pathway. Furthermore, a small amount
+of a catalyst component (potentially containing an oxygen vacancy to ensure an active interface) can
+be also added.
 
 % ============================================================
 % 6 NaAlH4 Hydrogen Storage
@@ -2252,23 +2261,20 @@ H\textsubscript{2}, while 50 \ensuremath{\mu}m crystals released less than 1 wt\
 
 \end{table}
 
-Thermodynamic and kinetic results show how hydrogen binding strength,
-gravimetric capacity, and pressure hysteresis shape the uses of solid-state
-storage materials. LaNi\textsubscript{5}H\textsubscript{x} can release hydrogen
-near 10~\textdegree{}C at 0.1~MPa, making it suitable for supplying stationary PEM fuel cells with little heating. Its heavy metallic lattice limits gravimetric
-capacity, a smaller concern in stationary systems. MgH\textsubscript{2} reached
-7.2~wt\% in the reported tests, making it attractive for containerized shipping
-where hydrogen payload matters. Its stronger hydrogen binding requires about
-300~\textdegree{}C for release at comparable pressure, so unloading at the
-destination needs a heat supply. NaAlH\textsubscript{4} offers 4.91~wt\% and two
-equilibrium release temperatures near 33~\textdegree{}C and 110~\textdegree{}C.
-Its higher material-level capacity than LaNi\textsubscript{5}H\textsubscript{x}
-reduces the hydride mass needed for onboard storage, and its smaller measured
-pressure hysteresis favours cycling. Refuelling still requires high hydrogen
-pressures. Lattice strain and surface defects contribute to pressure hysteresis
-in LaNi\textsubscript{5}H\textsubscript{x} and MgH\textsubscript{2}, increasing
-cycling losses. In selected Mg-based alloys, controlled refinement can eliminate
-this gap.
+The thermodynamic and kinetic studies shows pressure hysteresis, gravimetric capacity, and hydrogen
+sability which determine how the materials can be utilized. LaNi\textsubscript{5}H\textsubscript{x}
+can release hydrogen at 0.1~MPa near 10~\textdegree{}C, which can be used to power stationary PEM fuel
+cells with minimal heating. Alhtough a lower gravimetric capacity due to being a metal, though less of
+a factor for stationary applications. MgH\textsubscript{2} was able to achieve 7.2~wt\% and can be
+used for shipping transport as gravimetric capacity is important. Because iof high hydrogen stability,
+required to be heated at 300~\textdegree{}C with same pressure to release (require heating for
+unloading) NaAlH\textsubscript{4} has a 4.91~wt\% capacity (higher than LaNi\textsubscript{5}H) and
+can release at two different temperatures near 33~\textdegree{}C and 110~\textdegree{}C (Lower than
+MgH), which may alow for EV applications. Additionally, with it's lower pressure hysteresis, it would
+have less cycling energy loss. Due to surface defects and lattice strain, both
+LaNi\textsubscript{5}H\textsubscript{x} and MgH\textsubscript{2} have pressure hysteresis that leads
+to losses during cycling. Althoufh some Mg-based materials, can have low hysteresis through
+modification.
 
 % ============================================================
 % 8 Conclusion
