@@ -96,6 +96,17 @@
 % Count the full caption once in regular tables, longtables, and figure floats.
 %TC:macro \caption [option:ignore,text]
 %TC:floatinclude \caption [option:ignore,text]
+% Count section titles and one word per inline or displayed formula.
+% Use the math, equation, and equation* environments for TeXcount.
+%TC:macro \section [option:ignore,text]
+%TC:macro \subsection [option:ignore,text]
+%TC:macro \subsubsection [option:ignore,text]
+%TC:macrocount \section [header]
+%TC:macrocount \subsection [header]
+%TC:macrocount \subsubsection [header]
+%TC:macrocount beginmath 1
+%TC:macrocount beginequation 1
+%TC:macrocount beginequation* 1
 
 
 % ============================================================
@@ -752,7 +763,7 @@ performance.
 The concentration of point defects in hydride materials is governed by their formation free energy,
 which determines the thermodynamic favourability of creating a defect under specified conditions.
 For dilute, non-interacting defects in equilibrium, their concentration is approximately
-proportional to \(\exp(-\Delta G_f/(k_B T))\), where \(\Delta G_f\) represents the
+proportional to \begin{math}\exp(-\Delta G_f/(k_B T))\end{math}, where \begin{math}\Delta G_f\end{math} represents the
 defect formation free energy~\cite{west2014}.
 
 \begin{equation}
@@ -771,9 +782,9 @@ V\textsuperscript{\textbullet{}}\textsubscript{H} when a hydride ion
 (H\textsuperscript{\ensuremath{-}}) is removed from its normal lattice site. An idealised
 vacancy-formation reaction involving hydrogen release is:
 
-\[
+\begin{equation*}
   \mathrm{H}_{\mathrm{H}}^{\times}\rightleftharpoons V_{\mathrm{H}}^{\bullet} + \tfrac{1}{2}\,\ce{H2(g)} + e^{\prime}
-\]
+\end{equation*}
 
 The released electron maintains charge balance. However, first-principles calculations have
 identified multiple hydrogen-vacancy charge states, whose relative stability depends on hydrogen
@@ -791,9 +802,9 @@ In the Na\textsubscript{3}AlH\textsubscript{6} intermediate, negatively charged 
 important~\cite{michel2011}. Their charge-compensating relationship may be represented schematically
 as:
 
-\[
+\begin{equation*}
   V_{\mathrm{Na}}^{\prime} + V_{\mathrm{H}}^{\bullet}\rightleftharpoons (V_{\mathrm{Na}}-V_{\mathrm{H}})^{\times}
-\]
+\end{equation*}
 
 \begin{equation}
   {K}_{assoc}=\frac{\left[ {\left( {V}_{Na}-{V}_{H} \right)}^{\times} \right]}{\left[ {V}_{Na}' \right]\left[ {V}_{H}^{\bullet} \right]}
@@ -812,13 +823,13 @@ In contrast to ionic hydrides, LaNi\textsubscript{5}H\textsubscript{x} retains i
 character, making conventional ionic Kröger--Vink notation less appropriate. However, hydrogen
 incorporation can be represented by a simplified interstitial occupancy reaction:
 
-\[
+\begin{equation*}
   \tfrac{1}{2}\,\ce{H2(g)} + V_{\mathrm{i}}^{\times}
   \rightleftharpoons \mathrm{H}_{\mathrm{i}}^{\times}
-\]
+\end{equation*}
 
-where \(V_{\mathrm{i}}^{\times}\) represents an unoccupied interstitial site and
-\(\mathrm{H}_{\mathrm{i}}^{\times}\) represents an occupied hydrogen site. The neutral notation
+where \begin{math}V_{\mathrm{i}}^{\times}\end{math} represents an unoccupied interstitial site and
+\begin{math}\mathrm{H}_{\mathrm{i}}^{\times}\end{math} represents an occupied hydrogen site. The neutral notation
 is a simplification that does not explicitly account for electronic interactions within the
 metallic lattice. Hydrogen occupancy is influenced by temperature, hydrogen chemical potential
 and the availability of interstitial sites.
@@ -897,7 +908,7 @@ Fick's first law relates the hydrogen flux to the concentration gradient~\cite{c
   \label{eq:fick-first}
 \end{equation}
 
-where (\({J}_{H}\)) is the hydrogen flux (mol m\textsuperscript{\ensuremath{-}2}
+where (\begin{math}{J}_{H}\end{math}) is the hydrogen flux (mol m\textsuperscript{\ensuremath{-}2}
 s\textsuperscript{\ensuremath{-}1}), (D\textsubscript{H}) is the hydrogen diffusion coefficient
 (m\textsuperscript{2} s\textsuperscript{\ensuremath{-}1}), (C\textsubscript{H}) is the hydrogen
 concentration (mol m\textsuperscript{\ensuremath{-}3}) and (x) is the spatial coordinate. The
@@ -934,9 +945,9 @@ For an isothermal transformation, the classical JMAK equation is:
   \label{eq:jmak}
 \end{equation}
 
-Here, \(\alpha(t)\) is the transformed fraction at time \(t\), \(k\) is the rate constant, and
-\(n\) is the Avrami exponent. The reaction can start slowly during nucleation, accelerate as
-regions grow, and slow again as they impinge. Whether the curve is sigmoidal depends on \(n\).
+Here, \begin{math}\alpha(t)\end{math} is the transformed fraction at time \begin{math}t\end{math}, \begin{math}k\end{math} is the rate constant, and
+\begin{math}n\end{math} is the Avrami exponent. The reaction can start slowly during nucleation, accelerate as
+regions grow, and slow again as they impinge. Whether the curve is sigmoidal depends on \begin{math}n\end{math}.
 
 Rearranging the equation produces its linearised form:
 
@@ -945,11 +956,11 @@ Rearranging the equation produces its linearised form:
   \label{eq:jmak-linear}
 \end{equation}
 
-Accordingly, plotting (\(\ln  \left[ -\ln  \left( 1-\alpha  \right) \right]\)) against (ln t) gives
-a slope equal to (n) and an intercept equal to (\(n\ln  k\)).
+Accordingly, plotting (\begin{math}\ln  \left[ -\ln  \left( 1-\alpha  \right) \right]\end{math}) against (ln t) gives
+a slope equal to (n) and an intercept equal to (\begin{math}n\ln  k\end{math}).
 
 Different combinations of nucleation mode, growth dimensionality, and interface- or
-diffusion-controlled growth can produce the same \(n\). Changing growth rates, nonuniform reaction
+diffusion-controlled growth can produce the same \begin{math}n\end{math}. Changing growth rates, nonuniform reaction
 fronts, and overlapping mechanisms make the exponent harder to interpret~\cite{pang2016}.
 
 % ============================================================
@@ -980,8 +991,8 @@ Taking the natural logarithm gives:
   \label{eq:activation-energy}
 \end{equation}
 
-Therefore, an Arrhenius plot of (ln k) against (\(\frac{1}{T}\)) has a slope of
-(\(-\frac{E_a}{R}\)), assuming the same mechanism and kinetic model remain applicable over the
+Therefore, an Arrhenius plot of (ln k) against (\begin{math}\frac{1}{T}\end{math}) has a slope of
+(\begin{math}-\frac{E_a}{R}\end{math}), assuming the same mechanism and kinetic model remain applicable over the
 temperature range examined.
 
 However, the activation energy determined from an overall hydrogenation or dehydrogenation curve
@@ -1004,8 +1015,8 @@ as~\cite{li2021,atkins2018}:
   \label{eq:van-t-hoff}
 \end{equation}
 
-where (\({P}_{\mathrm{eq}}\)) is the equilibrium hydrogen pressure, (\({P}^{\circ}\)) is the
-standard pressure, and (\(\Delta {H}_{des}^{\circ}\)) and (\(\Delta {S}_{des}^{\circ}\)) are the
+where (\begin{math}{P}_{\mathrm{eq}}\end{math}) is the equilibrium hydrogen pressure, (\begin{math}{P}^{\circ}\end{math}) is the
+standard pressure, and (\begin{math}\Delta {H}_{des}^{\circ}\end{math}) and (\begin{math}\Delta {S}_{des}^{\circ}\end{math}) are the
 standard enthalpy and entropy changes for hydrogen desorption per mole of H\textsubscript{2}.
 
 \begin{equation}
@@ -1018,9 +1029,9 @@ standard enthalpy and entropy changes for hydrogen desorption per mole of H\text
   \label{eq:desorption-entropy}
 \end{equation}
 
-A plot of \(\ln(P_{\mathrm{eq}}/P^\circ)\) against \(1/T\) therefore gives a slope of \(-\Delta
-H_{\mathrm{des}}^\circ/R\) and an intercept of \(\Delta
-S_{\mathrm{des}}^\circ/R\)~\cite{li2021}.
+A plot of \begin{math}\ln(P_{\mathrm{eq}}/P^\circ)\end{math} against \begin{math}1/T\end{math} therefore gives a slope of \begin{math}-\Delta
+H_{\mathrm{des}}^\circ/R\end{math} and an intercept of \begin{math}\Delta
+S_{\mathrm{des}}^\circ/R\end{math}~\cite{li2021}.
 
 These thermodynamic parameters describe equilibrium hydride stability rather than the rate of
 hydrogen transport. Consequently, a material may exhibit favourable equilibrium conditions for
@@ -1062,7 +1073,7 @@ identify the mechanisms governing hydrogen storage performance.
 
 While not applicable as a complete non-empirical model, the JMAK can
 conceptualize in solid reaction which consist of nucleation, growth, and
-impingement. The Avrami exponent (\(n\)) in the model can conveys the
+impingement. The Avrami exponent (\begin{math}n\end{math}) in the model can conveys the
 fundamental mechanism of nucleation and growth to represent physical
 feature with the equation as below.
 
@@ -1070,8 +1081,8 @@ feature with the equation as below.
   n = \frac{d}{m} + a
 \end{equation}
 
-From the Avrami exponent can be obtained the parameter \(d\) showing
-dimensionality growth, \(m\) which shows growth mechanism, and the
+From the Avrami exponent can be obtained the parameter \begin{math}d\end{math} showing
+dimensionality growth, \begin{math}m\end{math} which shows growth mechanism, and the
 nucleation mode. This parameter can correspond to the value in the table
 as below.
 
@@ -1080,7 +1091,7 @@ as below.
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Avrami exponent (\(n\)).}
+  \caption{Avrami exponent (\begin{math}n\end{math}).}
   \label{tab:avrami-exponents}
   \begin{tabularx}{\linewidth}{@{}
     >{\hsize=.72\hsize\linewidth=\hsize\raggedright\arraybackslash}X
@@ -1089,25 +1100,25 @@ as below.
     >{\hsize=1.12\hsize\linewidth=\hsize\centering\arraybackslash}X
   @{}}
     \toprule
-    \textbf{Growth dimension}\newline \((d)\) &
-    \textbf{Nucleation mode}\newline \((a)\) &
-    \textbf{Diffusion-controlled}\newline \((m = 2)\) &
-    \textbf{Interface-controlled}\newline \((m = 1)\) \\
+    \textbf{Growth dimension}\newline \begin{math}(d)\end{math} &
+    \textbf{Nucleation mode}\newline \begin{math}(a)\end{math} &
+    \textbf{Diffusion-controlled}\newline \begin{math}(m = 2)\end{math} &
+    \textbf{Interface-controlled}\newline \begin{math}(m = 1)\end{math} \\
     \midrule
-    3D (\(d = 3\)) & Heterogeneous (\(a = 0\)) & \(n = 1.5\) & \(n = 3.0\) \\
-      & Inhibited (\(0 < a < 1\)) & \(n = 1.5\)--\(2.5\) & \(n = 3.0\)--\(4.0\) \\
-      & Homogeneous (\(a = 1\)) & \(n = 2.5\) & \(n = 4.0\) \\
-      & Accelerated (\(a > 1\)) & \(n > 2.5\) & \(n > 4.0\) \\
+    3D (\begin{math}d = 3\end{math}) & Heterogeneous (\begin{math}a = 0\end{math}) & \begin{math}n = 1.5\end{math} & \begin{math}n = 3.0\end{math} \\
+      & Inhibited (\begin{math}0 < a < 1\end{math}) & \begin{math}n = 1.5\end{math}--\begin{math}2.5\end{math} & \begin{math}n = 3.0\end{math}--\begin{math}4.0\end{math} \\
+      & Homogeneous (\begin{math}a = 1\end{math}) & \begin{math}n = 2.5\end{math} & \begin{math}n = 4.0\end{math} \\
+      & Accelerated (\begin{math}a > 1\end{math}) & \begin{math}n > 2.5\end{math} & \begin{math}n > 4.0\end{math} \\
     \addlinespace
-    2D (\(d = 2\)) & Heterogeneous (\(a = 0\)) & \(n = 1.0\) & \(n = 2.0\) \\
-      & Inhibited (\(0 < a < 1\)) & \(n = 1.0\)--\(2.0\) & \(n = 2.0\)--\(3.0\) \\
-      & Homogeneous (\(a = 1\)) & \(n = 2.0\) & \(n = 3.0\) \\
-      & Accelerated (\(a > 1\)) & \(n > 2.0\) & \(n > 3.0\) \\
+    2D (\begin{math}d = 2\end{math}) & Heterogeneous (\begin{math}a = 0\end{math}) & \begin{math}n = 1.0\end{math} & \begin{math}n = 2.0\end{math} \\
+      & Inhibited (\begin{math}0 < a < 1\end{math}) & \begin{math}n = 1.0\end{math}--\begin{math}2.0\end{math} & \begin{math}n = 2.0\end{math}--\begin{math}3.0\end{math} \\
+      & Homogeneous (\begin{math}a = 1\end{math}) & \begin{math}n = 2.0\end{math} & \begin{math}n = 3.0\end{math} \\
+      & Accelerated (\begin{math}a > 1\end{math}) & \begin{math}n > 2.0\end{math} & \begin{math}n > 3.0\end{math} \\
     \addlinespace
-    1D (\(d = 1\)) & Heterogeneous (\(a = 0\)) & \(n = 0.5\) & \(n = 1.0\) \\
-      & Inhibited (\(0 < a < 1\)) & \(n = 0.5\)--\(1.5\) & \(n = 1.0\)--\(2.0\) \\
-      & Homogeneous (\(a = 1\)) & \(n = 1.5\) & \(n = 2.0\) \\
-      & Accelerated (\(a > 1\)) & \(n > 1.5\) & \(n > 2.0\) \\
+    1D (\begin{math}d = 1\end{math}) & Heterogeneous (\begin{math}a = 0\end{math}) & \begin{math}n = 0.5\end{math} & \begin{math}n = 1.0\end{math} \\
+      & Inhibited (\begin{math}0 < a < 1\end{math}) & \begin{math}n = 0.5\end{math}--\begin{math}1.5\end{math} & \begin{math}n = 1.0\end{math}--\begin{math}2.0\end{math} \\
+      & Homogeneous (\begin{math}a = 1\end{math}) & \begin{math}n = 1.5\end{math} & \begin{math}n = 2.0\end{math} \\
+      & Accelerated (\begin{math}a > 1\end{math}) & \begin{math}n > 1.5\end{math} & \begin{math}n > 2.0\end{math} \\
     \bottomrule
   \end{tabularx}
 \end{table}
@@ -1149,9 +1160,9 @@ Absorption and desorption pressures were approximately extracted at three hydrog
 pressure hysteresis (\ensuremath{\Delta}P) and the dimensionless logarithmic hysteresis index (H)
 were calculated as:
 
-\[
+\begin{equation*}
   \Delta P={P}_{abs}-{P}_{des}\qquad H=\ln  \left( \frac{{P}_{abs}}{{P}_{des}} \right)
-\]
+\end{equation*}
 
 Mean pressure hysteresis decreased from 1173 to 497 mbar, corresponding to a reduction of 50.49\%.
 The mean logarithmic hysteresis index also decreased from 0.543 to 0.269
@@ -1263,9 +1274,9 @@ digitized from Borzone et al.~\cite{borzone2014} using PlotDigitizer.
 The hydrogen content was normalized to a dimensionless reaction fraction:
 
 
-\[
+\begin{equation*}
   \alpha \left( t \right)=\frac{C\left( t \right)-{C}_{0}}{{C}_{\infty}-{C}_{0}}
-\]
+\end{equation*}
 where C(t), C\textsubscript{0}, and C\ensuremath{\infty} are the instantaneous, initial, and final
 hydrogen contents, respectively. This expression allows the reaction fraction to increase from zero
 to unity for both absorption and desorption.
@@ -1295,9 +1306,9 @@ The parameters were subsequently refined using nonlinear curve fitting in Excel 
 the sum of squared errors (SSE).
 
 
-\[
+\begin{equation*}
   SSE=\sum_{i=1}^{N} {\left[ {\alpha }_{\mathrm{exp},i}-{\alpha }_{\mathrm{JMAK},i} \right]}^{2}
-\]
+\end{equation*}
 
 
 The fitting of the curves for the 1\textsuperscript{st}, 10\textsuperscript{th} and
@@ -1313,9 +1324,9 @@ Figure~\ref{fig:lani5-jmak-fits}.
 \end{figure}
 
 Goodness of fit was assessed using the coefficient of determination (R\textsuperscript{2}):
-\[
+\begin{equation*}
   {R}^{2}=1-\frac{\sum_{i=1}^{N} {\left( {\alpha }_{\mathrm{exp},i}-{\alpha }_{\mathrm{JMAK},i} \right)}^{2}}{\sum_{i=1}^{N} {\left( {\alpha }_{\mathrm{exp},i}-{\overline{\alpha }}_{\exp} \right)}^{2}}
-\]
+\end{equation*}
 
 
 The parameters obtained the JMAK model are presented in the Table~\ref{tab:lani5-jmak}.
@@ -1374,9 +1385,9 @@ effects, the analytical solution of Fick's second law (Equation~\eqref{eq:fick-s
 spherical particles~\cite{crank1975} was implemented in Scilab:
 
 
-\[
+\begin{equation*}
   F\left( t \right)=1-\frac{6}{{\pi }^{2}}\sum_{m=1}^{\infty } \frac{1}{{m}^{2}}\exp  \left( -\frac{{m}^{2}{\pi }^{2}{D}_{eff}t}{{L}^{2}} \right)
-\]
+\end{equation*}
 
 
 Here, F(t) is fractional hydrogen uptake, L is particle radius, and D\textsubscript{eff} is
@@ -1682,7 +1693,7 @@ and the maximum measured hydrogen content for comparison of materials and temper
 \begin{figure}[H]
   \centering
   \includegraphics[width=1.00\linewidth,height=.65\textheight,keepaspectratio]{Images/mgh2-avrami-fits.png}
-  \caption{JMAK \(n\) fits (a) hydrogenation (b) dehydrogenation}
+  \caption{JMAK \begin{math}n\end{math} fits (a) hydrogenation (b) dehydrogenation}
   \label{fig:mgh2-avrami}
 \end{figure}
 
@@ -1747,10 +1758,10 @@ values for the fits are 0.9876 to 0.9996 in terms of conversion. The curves illu
 initial hydrogenation is fast before slowly approaching the plateau, similar to dehydrogenation
 curves. At specific conversion, some curves didn't quite mach such as at 230~\textdegree{}C for
 pure MgH\textsubscript{2} hydrogenation. Although fitting can represent kinetics, the physical
-meaning of \(n\) is based on the assumptions of nucleation and growth~\cite{pang2016}.
+meaning of \begin{math}n\end{math} is based on the assumptions of nucleation and growth~\cite{pang2016}.
 
 The fits in Table~\ref{tab:mgh2-jmak} assume diffusion-controlled growth
-(\(m=2\)). For pure MgH\textsubscript{2}, the fits indicate a shift from
+(\begin{math}m=2\end{math}). For pure MgH\textsubscript{2}, the fits indicate a shift from
 two-dimensional to one-dimensional growth as hydrogenation temperature
 rises. During dehydrogenation, data consistently indicate three-dimensional
 growth. The Ni-milled samples show one-dimensional growth during
@@ -1760,15 +1771,15 @@ during hydrogenation. MgH\textsubscript{2}/NiPd/CeO\textsubscript{2} have
 the fitted growth is one-dimensional during hydrogenation and
 two-dimensional during dehydrogenation. Generally higher dimensional growth have higher energy barrier.
 
-The fitted nucleation inhibition parameter \(a\) is between 0 and 1. Near zero for
+The fitted nucleation inhibition parameter \begin{math}a\end{math} is between 0 and 1. Near zero for
 MgH\textsubscript{2}/CaTiO\textsubscript{3} suggests that nucleation may near saturation. At both
-temperatures, ECAP may shift \(a\) in opposite directions, even though both grow in one dimension.
+temperatures, ECAP may shift \begin{math}a\end{math} in opposite directions, even though both grow in one dimension.
 Nucleation and hydrogen diffusion may also altered by grain boundaries, dislocations, and catalyst interfaces, which accounts for the variation between pure and modified~\cite{xu2024,eleskandarany2016,saini2025,mahmoudi2026}. Based on growth mechanism
 assumetion, inferred nucleation and growth can be determined~\cite{pang2016}.
 
-Using the Arrhenius equation (Eq.~\ref{eq:rate-arrhenius}), the apparent activation energy \(E_a\) was
-determined. Based on Equation~\eqref{eq:rate-arrhenius-linear}, \(\ln(k)\) was plotted versus the
-inverse absolute temperature by grouping JMAK rate constants of material, process, and modification. \(E_a\) was determined using the slope according to Equation~\eqref{eq:activation-energy}, while the intercept indicated the pre-exponential factor. Pure MgH\textsubscript{2} sample and Ni-milled samples were tested at two temperatures per process, the slopes are two-point estimates with R\textsuperscript{2} = 1.0000, which not allow to verify linearity.
+Using the Arrhenius equation (Eq.~\ref{eq:rate-arrhenius}), the apparent activation energy \begin{math}E_a\end{math} was
+determined. Based on Equation~\eqref{eq:rate-arrhenius-linear}, \begin{math}\ln(k)\end{math} was plotted versus the
+inverse absolute temperature by grouping JMAK rate constants of material, process, and modification. \begin{math}E_a\end{math} was determined using the slope according to Equation~\eqref{eq:activation-energy}, while the intercept indicated the pre-exponential factor. Pure MgH\textsubscript{2} sample and Ni-milled samples were tested at two temperatures per process, the slopes are two-point estimates with R\textsuperscript{2} = 1.0000, which not allow to verify linearity.
 
 \begin{figure}[H]
   \centering
@@ -1913,9 +1924,9 @@ from the analysis because a phase transition occurs, making the linear fit not a
 in figure~\ref{fig:naalh4-van-t-hoff-second}. The data calculated is summarized in
 table~\ref{tab:naalh4-pct-first}
 
-\[
+\begin{equation*}
   \ce{NaAlH4 <=> 1/3 Na3AlH6 + 2/3 Al + H2}
-\]
+\end{equation*}
 
 \begin{figure}[H]
   \centering
@@ -1952,9 +1963,9 @@ Figure~\ref{fig:naalh4-pct} (a) and (b) contain isotherms at different temperatu
 values for desorption and absorption at a given isotherms were extracted at the midpoint of each
 flat two-phase coexistence region.
 
-\[
+\begin{equation*}
   \ce{Na3AlH6 <=> 3 NaH + Al + 3/2 H2}
-\]
+\end{equation*}
 
 On table~\ref{tab:naalh4-pct-second}, the retrieved data, 1000/T, and ln(P/P\textsubscript{0}) is
 given. The graphs were plotted as a 1000/T vs Ln (P\textsubscript{des}/P\textsubscript{0})/ Ln
@@ -2061,15 +2072,15 @@ The hysteresis factor H is found by eq\_. Further calculations to be done with e
 energy calculation. Summary for different hydrogen content at 443.15 K is given in table 5.1.3.
 
 
-\[
+\begin{equation*}
   H=\ln  \left( \frac{{P}_{abs}}{{P}_{des}} \right)
-\]
+\end{equation*}
 
 
 
-\[
+\begin{equation*}
   \Delta G=R\cdot T\cdot H
-\]
+\end{equation*}
 
 
 \begin{table}[H]
@@ -2127,8 +2138,8 @@ et al.~\cite{bogdanovic2000}.
   \label{eq:naalh4-conversion}
 \end{equation}
 
-where \(y_t\) is the measured pressure or hydrogen content, \(y_0\) is the initial value, and
-\(y_{\mathrm{final}}\) is the final value.
+where \begin{math}y_t\end{math} is the measured pressure or hydrogen content, \begin{math}y_0\end{math} is the initial value, and
+\begin{math}y_{\mathrm{final}}\end{math} is the final value.
 
 The normalized kinetic curves were modeled using the Johnson--Mehl--Avrami--Kolmogorov (JMAK)
 Equation~\eqref{eq:jmak}.
@@ -2143,7 +2154,7 @@ R\textsuperscript{2}, and (SSE). The accuracy of found parameters is found by SS
   \small
   \setlength{\tabcolsep}{.40em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Nonlinear fits of \(K\) and \(n\) for NaAlH\textsubscript{4} desorption and absorption.}
+  \caption{Nonlinear fits of \begin{math}K\end{math} and \begin{math}n\end{math} for NaAlH\textsubscript{4} desorption and absorption.}
   \label{tab:naalh4-jmak}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=0.98936\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.01064\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.06383\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.92553\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.81915\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.19149\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
   \toprule
@@ -2169,7 +2180,7 @@ figure~\ref{fig:naalh4-kinetics} respectively.
   \small
   \setlength{\tabcolsep}{.26em}
   \renewcommand{\arraystretch}{1.13}
-  \caption{Nonlinear fits of \(K\) and \(n\) for NaAlH\textsubscript{4} desorption at different
+  \caption{Nonlinear fits of \begin{math}K\end{math} and \begin{math}n\end{math} for NaAlH\textsubscript{4} desorption at different
   temperatures.}
   \label{tab:naalh4-jmak-activation}
   \begin{tabularx}{\linewidth}{@{}>{\hsize=0.98042\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.05422\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.05422\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.91717\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=0.81175\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.18072\hsize\linewidth=\hsize\centering\arraybackslash}X>{\hsize=1.00151\hsize\linewidth=\hsize\centering\arraybackslash}X@{}}
@@ -2303,6 +2314,7 @@ Structural defects influence the thermodynamics and kinetics of hydrogen storage
 % ============================================================
 % Declaration of Contributions
 % ============================================================
+%TC:ignore
 \section*{Work Contributions}
 \addcontentsline{toc}{section}{Work Contributions}
 
@@ -2347,7 +2359,7 @@ This report was prepared collaboratively, with each participant’s individual c
 \section*{Appendix}
 \addcontentsline{toc}{section}{Appendix}
 
-\section{Supporting Calculations for LaNi$_5$H$_x$}
+\section{Supporting Calculations for LaNi\begin{math}_5\end{math}H\begin{math}_x\end{math}}
 
 % --------------------------------------------------
 % A.1. PRESSURE HYSTERESIS
@@ -2489,7 +2501,7 @@ The \href{https://drive.google.com/file/d/189BGIe51SwHOvGJplKvaQPiQ7IeRQGSz/view
     \centering
     \includegraphics[width=\linewidth,height=0.46\textheight,keepaspectratio]{Images/naalh4-appendix-hysteresis.png}
     \caption{Pressure hysteresis for both Ti-doped NaAlH\textsubscript{4} reaction steps at 443.15~K,
-    with \(H=\ln(P_{\mathrm{abs}}/P_{\mathrm{des}})\) and \(\Delta G=RTH\).}
+    with \begin{math}H=\ln(P_{\mathrm{abs}}/P_{\mathrm{des}})\end{math} and \begin{math}\Delta G=RTH\end{math}.}
     \label{fig:app-naalh4-hysteresis}
 \end{figure}
 
